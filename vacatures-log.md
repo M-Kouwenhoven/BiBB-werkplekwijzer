@@ -1,7 +1,7 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T14:42+00:00 (UTC)  
-Gelukt: 55, mislukt: 0
+Laatste run: 2026-11-30T14:48+00:00 (UTC)  
+Gelukt: 67, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
@@ -12,7 +12,7 @@ Gelukt: 55, mislukt: 0
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 20 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 21 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -48,8 +48,8 @@ Gelukt: 55, mislukt: 0
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 47 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 47 (tno.nl)
+  - TNO: 46 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 46 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 4 getoond, totaal 4 (www.werkenbijdnb.nl)
 - OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
@@ -69,5 +69,24 @@ Gelukt: 55, mislukt: 0
 - OK  OESO: 6 getoond, totaal 13 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
-  - Pagina https://www.knaw.nl/werken-bij-de-knaw niet bereikbaar: 403 Client Error: Forbidden for url: https://www.knaw.nl/werken-bij-de-knaw
-- --  KNAW: geen vacatures gevonden; geen blok getoond.
+- OK  KNAW: 6 getoond, totaal onbekend (vacatures.knaw.nl)
+- --  Netherlands Space Office (NSO): geen vacatures gevonden; geen blok getoond.
+- OK  Permanente Vertegenwoordiging van Nederland bij de EU: 1 getoond, totaal 1 (werkenvoornederland.nl (zoeken))
+- --  Gasunie: geen vacatures gevonden; geen blok getoond.
+- OK  Deltares: 4 getoond, totaal 4 (careers.deltares.nl)
+- OK  Wageningen Research: 6 getoond, totaal onbekend (www.wur.nl)
+- OK  Europees Octrooibureau (EPO): 3 getoond, totaal onbekend (jobs.epo.org)
+- OK  ECMWF: 6 getoond, totaal 6 (jobs.ecmwf.int)
+- OK  EUSPA (Europees ruimtevaartprogramma): 6 getoond, totaal 12 (vacancies.euspa.europa.eu)
+- OK  ACER (Europese energietoezichthouders): 3 getoond, totaal 3 (oracle)
+- OK  Europese Commissie: 6 getoond, totaal 60 (eu-careers.europa.eu)
+- OK  Joint Research Centre (JRC): 1 getoond, totaal 1 (eu-careers.europa.eu)
+- --  EU AI Office (Europese Commissie): geen vacatures gevonden; geen blok getoond.
+- --  European Research Council (ERCEA): geen vacatures gevonden; geen blok getoond.
+- --  CINEA (klimaat, infrastructuur en milieu): geen vacatures gevonden; geen blok getoond.
+- OK  Europees Parlement: 5 getoond, totaal 5 (eu-careers.europa.eu)
+- --  STOA en EPRS (onderzoeksdienst Europees Parlement): geen vacatures gevonden; geen blok getoond.
+- --  ECDC (ziektepreventie en -bestrijding): geen vacatures gevonden; geen blok getoond.
+- OK  Europol: 1 getoond, totaal 1 (eu-careers.europa.eu)
+- --  Europees Agentschap voor chemische stoffen (ECHA): geen vacatures gevonden; geen blok getoond.
+- --  Fusion for Energy (F4E): geen vacatures gevonden; geen blok getoond.
