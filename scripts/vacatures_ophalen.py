@@ -389,7 +389,11 @@ def lijst_bron(cfg: dict) -> dict:
         if u in gezien:
             continue
         gezien.add(u)
-        html = haal(u)
+        try:
+            html = haal(u)
+        except Exception as e:  # noqa: BLE001
+            log(f"  - Pagina {u} niet bereikbaar: {e}")
+            continue
         if cfg.get("totaal") and totaal is None:
             m = re.search(cfg["totaal"], html, re.I)
             if m:
