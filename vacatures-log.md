@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T13:14+00:00 (UTC)  
+Laatste run: 2026-11-30T13:18+00:00 (UTC)  
 Gelukt: 31, mislukt: 11
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare pagina's.
