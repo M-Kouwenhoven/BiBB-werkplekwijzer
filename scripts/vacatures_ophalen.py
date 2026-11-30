@@ -310,6 +310,122 @@ def tno() -> dict:
     return {"totaal": len(vacs) or None, "alle": f"{TNO}/nl/werken-bij-tno/vacatures/", "lijst": lijst[:MAX_TONEN]}
 
 
+# ---------------------------------------------------------------- vacaturesystemen met een open lijst
+
+def smartrecruiters(bedrijf: str, alleen: str | None = None, taal: str | None = "en") -> dict:
+    """SmartRecruiters heeft een openbare lijst met vacatures per bedrijf."""
+    time.sleep(PAUZE)
+    r = sessie.get(f"https://api.smartrecruiters.com/v1/companies/{bedrijf}/postings", params={"limit": 100}, timeout=30)
+    r.raise_for_status()
+    items = r.json().get("content", [])
+    if taal:
+        items = [i for i in items if (i.get("language") or {}).get("code", taal).startswith(taal)]
+    if alleen:
+        pat = re.compile(alleen, re.I)
+        items = [i for i in items if pat.search(i.get("name", "") + " " + json.dumps(i.get("department") or {}))]
+    items.sort(key=lambda i: i.get("releasedDate") or "", reverse=True)
+    lijst = [{
+        "t": i.get("name", "Vacature"),
+        "url": f"https://jobs.smartrecruiters.com/{bedrijf}/{i.get('id')}",
+        "meta": ", ".join(x for x in [(i.get("location") or {}).get("city"), (i.get("location") or {}).get("country", "").upper()] if x),
+    } for i in items]
+    return {"totaal": len(items), "alle": f"https://careers.smartrecruiters.com/{bedrijf}", "lijst": lijst[:MAX_TONEN]}
+
+
+def recruitee(bedrijf: str) -> dict:
+    """Recruitee heeft een openbare lijst met vacatures per bedrijf."""
+    time.sleep(PAUZE)
+    r = sessie.get(f"https://{bedrijf}.recruitee.com/api/offers/", timeout=30)
+    r.raise_for_status()
+    items = [o for o in r.json().get("offers", []) if o.get("status", "published") == "published"]
+    items.sort(key=lambda o: o.get("published_at") or "", reverse=True)
+    lijst = [{
+        "t": o.get("title", "Vacature"),
+        "url": o.get("careers_url") or f"https://{bedrijf}.recruitee.com/o/{o.get('slug')}",
+        "meta": " · ".join(x for x in [o.get("city"), (o.get("education_code") or "").replace("_", " ") or None] if x),
+    } for o in items]
+    return {"totaal": len(items), "alle": f"https://{bedrijf}.recruitee.com/", "lijst": lijst[:MAX_TONEN]}
+
+
+# ---------------------------------------------------------------- algemene lezer voor vacaturepagina's
+
+def jobposting(soup: BeautifulSoup) -> dict:
+    """Leest schema.org JobPosting-gegevens uit een vacaturepagina, als die er zijn."""
+    for tag in soup.find_all("script", type="application/ld+json"):
+        try:
+            data = json.loads(tag.string or "")
+        except (json.JSONDecodeError, TypeError):
+            continue
+        for d in (data if isinstance(data, list) else data.get("@graph", [data]) if isinstance(data, dict) else []):
+            if isinstance(d, dict) and d.get("@type") == "JobPosting":
+                return d
+    return {}
+
+
+def lijst_bron(cfg: dict) -> dict:
+    """Verzamelt vacaturelinks van een of meer overzichtspagina's en leest de nieuwste in detail.
+
+    cfg: start (lijst van adressen), link (patroon voor vacaturelinks), niet (patroon om links over te slaan),
+         volg (patroon voor links naar volgende pagina's), totaal (patroon waarvan groep 1 het totaal is),
+         alle (adres voor 'Bekijk alle'), query (true = vraagteken-deel van links bewaren)
+    """
+    link = re.compile(cfg["link"], re.I)
+    niet = re.compile(cfg["niet"], re.I) if cfg.get("niet") else None
+    volg = re.compile(cfg["volg"], re.I) if cfg.get("volg") else None
+    te_doen = list(cfg["start"])
+    gezien: set[str] = set()
+    links: dict[str, str] = {}
+    totaal = None
+    while te_doen and len(gezien) < cfg.get("max_paginas", 6):
+        u = te_doen.pop(0)
+        if u in gezien:
+            continue
+        gezien.add(u)
+        html = haal(u)
+        if cfg.get("totaal") and totaal is None:
+            m = re.search(cfg["totaal"], html, re.I)
+            if m:
+                totaal = int(m.group(1).replace(".", ""))
+        soup = BeautifulSoup(html, "html.parser")
+        for a in soup.find_all("a", href=True):
+            vol = urljoin(u, a["href"]).split("#")[0]
+            if not cfg.get("query"):
+                vol = vol.split("?")[0]
+            if link.search(vol) and not (niet and niet.search(vol)):
+                tekst = " ".join(a.get_text(" ", strip=True).split())
+                if vol not in links or (not links[vol] and tekst):
+                    links[vol] = tekst
+            elif volg and volg.search(vol) and vol not in gezien:
+                te_doen.append(vol)
+    lijst = []
+    for u, tekst in list(links.items())[:MAX_TONEN]:
+        titel, meta, sluit = tekst, "", None
+        try:
+            soup = BeautifulSoup(haal(u), "html.parser")
+            jp = jobposting(soup)
+            h1 = soup.find("h1")
+            titel = (jp.get("title") or (h1.get_text(" ", strip=True) if h1 else "") or tekst).strip()
+            plaats = jp.get("jobLocation")
+            plaats = plaats[0] if isinstance(plaats, list) and plaats else plaats
+            if isinstance(plaats, dict):
+                meta = ((plaats.get("address") or {}) if isinstance(plaats.get("address"), dict) else {}).get("addressLocality", "")
+            if jp.get("validThrough"):
+                sluit = str(jp["validThrough"])[:10]
+        except Exception as e:  # noqa: BLE001
+            log(f"  - Vacature {u} niet te lezen: {e}")
+        if not titel:
+            continue
+        if re.search(r"\b(stage|internship|traineeship|trainee)\b", titel, re.I):
+            meta = (meta + " · stage") if meta else "stage"
+        lijst.append({"t": " ".join(titel.split())[:140], "url": u, "meta": meta, "sluit": sluit})
+    if cfg.get("geen_totaal"):
+        totaal = None
+    elif totaal is None:
+        totaal = len(links)
+    return {"totaal": totaal, "alle": cfg.get("alle") or cfg["start"][0],
+            "lijst": actueel(lijst)}
+
+
 # ---------------------------------------------------------------- algemeen
 
 def actueel(lijst: list[dict]) -> list[dict]:
@@ -344,6 +460,15 @@ def main() -> int:
             if bron.get("tno"):
                 data = tno()
                 data["bron"] = "tno.nl"
+            elif bron.get("smartrecruiters"):
+                data = smartrecruiters(bron["smartrecruiters"], bron.get("alleen"))
+                data["bron"] = "smartrecruiters"
+            elif bron.get("recruitee"):
+                data = recruitee(bron["recruitee"])
+                data["bron"] = "recruitee"
+            elif bron.get("lijst"):
+                data = lijst_bron(bron["lijst"])
+                data["bron"] = urlparse(bron["lijst"]["start"][0]).netloc
             elif bron.get("wvn"):
                 if api and not bron.get("alleen"):
                     data = api.vacatures(bron["wvn"], None)
@@ -354,9 +479,9 @@ def main() -> int:
                     data["bron"] = "werkenvoornederland.nl"
             if data is None:
                 continue
-            if bron.get("alleen") and not data["lijst"]:
+            if (bron.get("alleen") or bron.get("lijst")) and not data["lijst"]:
                 # Bij een gefilterde bron weten we niet zeker of de organisatie elders werft: dan tonen we niets.
-                log(f"- --  {naam}: geen vacatures gevonden bij {bron['wvn']}; geen blok getoond.")
+                log(f"- --  {naam}: geen vacatures gevonden; geen blok getoond.")
                 continue
             data["opgehaald"] = nu
             resultaat[naam] = data

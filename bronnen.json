@@ -7,57 +7,372 @@
     "     Handig voor ministeries (zonder hun agentschappen) en voor raden die onder een ministerie vallen.",
     "     Vindt het script dan niets, dan krijgt de organisatie geen vacatureblok.",
     "tno: true voor de vacaturesite van TNO.",
-    "Organisaties die hier niet staan, krijgen geen vacatureblok in de tool."
+    "Organisaties die hier niet staan, krijgen geen vacatureblok in de tool.",
+    "smartrecruiters / recruitee: naam van het bedrijf in dat vacaturesysteem.",
+    "lijst: algemene lezer. start = overzichtspagina's, link = patroon van links naar vacatures, niet = links overslaan,",
+    "     volg = patroon voor volgende pagina's, totaal = patroon voor het totaal, geen_totaal = geen aantal tonen.",
+    "     Vindt de lezer niets, dan krijgt de organisatie geen vacatureblok (de site kan veranderd zijn)."
   ],
   "organisaties": {
-    "Ministerie van Klimaat en Groene Groei": { "wvn": "Ministerie van Klimaat en Groene Groei", "alleen": "^Ministerie" },
-    "Ministerie van Economische Zaken": { "wvn": "Ministerie van Economische Zaken|Ministerie van Economische Zaken en Klimaat", "alleen": "^Ministerie" },
-    "Ministerie van Infrastructuur en Waterstaat": { "wvn": "Ministerie van Infrastructuur en Waterstaat", "alleen": "^Ministerie" },
-    "Ministerie van Onderwijs, Cultuur en Wetenschap": { "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap", "alleen": "^Ministerie" },
-    "Ministerie van Volksgezondheid, Welzijn en Sport": { "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport", "alleen": "^Ministerie" },
-    "Ministerie van Defensie": { "wvn": "Ministerie van Defensie", "alleen": "^Ministerie" },
-    "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur": { "wvn": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur", "alleen": "^Ministerie" },
-    "Ministerie van Binnenlandse Zaken (digitale overheid)": { "wvn": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties", "alleen": "^Ministerie" },
-    "Ministerie van Financiën": { "wvn": "Ministerie van Financiën", "alleen": "^Ministerie" },
-    "Ministerie van Buitenlandse Zaken": { "wvn": "Ministerie van Buitenlandse Zaken", "alleen": "^Ministerie" },
-    "Ministerie van Justitie en Veiligheid (o.a. NCTV)": { "wvn": "Ministerie van Justitie en Veiligheid", "alleen": "^Ministerie|NCTV|Terrorisme" },
-    "Rijkstraineeprogramma": { "wvn": "Rijkstraineeprogramma" },
-    "Tweede Kamer (ambtelijke organisatie)": { "wvn": "Tweede Kamer der Staten-Generaal" },
-    "Eerste Kamer": { "wvn": "Eerste Kamer der Staten-Generaal" },
-
-    "RIVM": { "wvn": "Rijksinstituut voor Volksgezondheid en Milieu" },
-    "KNMI": { "wvn": "Koninklijk Nederlands Meteorologisch Instituut" },
-    "Planbureau voor de Leefomgeving (PBL)": { "wvn": "Planbureau voor de Leefomgeving" },
-    "Centraal Planbureau (CPB)": { "wvn": "Centraal Planbureau" },
-    "Centraal Bureau voor de Statistiek (CBS)": { "wvn": "Centraal Bureau voor de Statistiek" },
-    "Nederlands Forensisch Instituut (NFI)": { "wvn": "Nederlands Forensisch Instituut" },
-
-    "Wetenschappelijke Raad voor het Regeringsbeleid (WRR)": { "wvn": "Ministerie van Algemene Zaken", "alleen": "WRR|Wetenschappelijke Raad" },
-    "Gezondheidsraad": { "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport", "alleen": "Gezondheidsraad" },
-    "Wetenschappelijke Klimaatraad": { "wvn": "Ministerie van Klimaat en Groene Groei", "alleen": "Klimaatraad" },
-    "Raad voor de leefomgeving en infrastructuur (Rli)": { "wvn": "Ministerie van Infrastructuur en Waterstaat", "alleen": "Rli|Raad voor de leefomgeving" },
-    "Adviesraad voor wetenschap, technologie en innovatie (AWTI)": { "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap", "alleen": "AWTI|Adviesraad voor wetenschap" },
-    "Algemene Rekenkamer": { "wvn": "Algemene Rekenkamer" },
-    "Adviescollege ICT-toetsing": { "wvn": "Bureau ICT Toetsing" },
-    "Onderzoeksraad voor Veiligheid": { "wvn": "Onderzoeksraad voor Veiligheid" },
-
-    "Autoriteit Consument & Markt (ACM)": { "wvn": "Autoriteit Consument & Markt" },
-    "Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS)": { "wvn": "Autoriteit Nucleaire Veiligheid en Stralingsbescherming" },
-    "Autoriteit Persoonsgegevens": { "wvn": "Autoriteit Persoonsgegevens" },
-    "Rijksinspectie Digitale Infrastructuur (RDI)": { "wvn": "Rijksinspectie Digitale Infrastructuur" },
-    "Nederlandse Voedsel- en Warenautoriteit (NVWA)": { "wvn": "NVWA" },
-    "Inspectie Leefomgeving en Transport (ILT)": { "wvn": "Inspectie Leefomgeving en Transport" },
-    "College ter Beoordeling van Geneesmiddelen (CBG)": { "wvn": "College ter Beoordeling van Geneesmiddelen" },
-    "Staatstoezicht op de Mijnen (SodM)": { "wvn": "Ministerie van Klimaat en Groene Groei+Ministerie van Economische Zaken en Klimaat", "alleen": "Staatstoezicht|SodM" },
-    "Nederlandse Emissieautoriteit (NEa)": { "wvn": "Nederlandse Emissieautoriteit" },
-
-    "Rijkswaterstaat": { "wvn": "Rijkswaterstaat" },
-    "Rijksdienst voor Ondernemend Nederland (RVO)": { "wvn": "Rijksdienst voor Ondernemend Nederland" },
-    "Nationaal Cyber Security Centrum (NCSC)": { "wvn": "Nationaal Cyber Security Centrum" },
-    "AIVD en MIVD": { "wvn": "Algemene Inlichtingen- en Veiligheidsdienst+Militaire Inlichtingen- en Veiligheidsdienst (MIVD)" },
-    "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI)": { "wvn": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties", "alleen": "ODI|Ontwikkeling, Digitalisering" },
-    "ZonMw": { "wvn": "ZonMw" },
-
-    "TNO": { "tno": true }
+    "Ministerie van Klimaat en Groene Groei": {
+      "wvn": "Ministerie van Klimaat en Groene Groei",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Economische Zaken": {
+      "wvn": "Ministerie van Economische Zaken|Ministerie van Economische Zaken en Klimaat",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Infrastructuur en Waterstaat": {
+      "wvn": "Ministerie van Infrastructuur en Waterstaat",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Onderwijs, Cultuur en Wetenschap": {
+      "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Volksgezondheid, Welzijn en Sport": {
+      "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Defensie": {
+      "wvn": "Ministerie van Defensie",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur": {
+      "wvn": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Binnenlandse Zaken (digitale overheid)": {
+      "wvn": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Financiën": {
+      "wvn": "Ministerie van Financiën",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Buitenlandse Zaken": {
+      "wvn": "Ministerie van Buitenlandse Zaken",
+      "alleen": "^Ministerie"
+    },
+    "Ministerie van Justitie en Veiligheid (o.a. NCTV)": {
+      "wvn": "Ministerie van Justitie en Veiligheid",
+      "alleen": "^Ministerie|NCTV|Terrorisme"
+    },
+    "Rijkstraineeprogramma": {
+      "wvn": "Rijkstraineeprogramma"
+    },
+    "Tweede Kamer (ambtelijke organisatie)": {
+      "wvn": "Tweede Kamer der Staten-Generaal"
+    },
+    "Eerste Kamer": {
+      "wvn": "Eerste Kamer der Staten-Generaal"
+    },
+    "RIVM": {
+      "wvn": "Rijksinstituut voor Volksgezondheid en Milieu"
+    },
+    "KNMI": {
+      "wvn": "Koninklijk Nederlands Meteorologisch Instituut"
+    },
+    "Planbureau voor de Leefomgeving (PBL)": {
+      "wvn": "Planbureau voor de Leefomgeving"
+    },
+    "Centraal Planbureau (CPB)": {
+      "wvn": "Centraal Planbureau"
+    },
+    "Centraal Bureau voor de Statistiek (CBS)": {
+      "wvn": "Centraal Bureau voor de Statistiek"
+    },
+    "Nederlands Forensisch Instituut (NFI)": {
+      "wvn": "Nederlands Forensisch Instituut"
+    },
+    "Wetenschappelijke Raad voor het Regeringsbeleid (WRR)": {
+      "wvn": "Ministerie van Algemene Zaken",
+      "alleen": "WRR|Wetenschappelijke Raad"
+    },
+    "Gezondheidsraad": {
+      "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport",
+      "alleen": "Gezondheidsraad"
+    },
+    "Wetenschappelijke Klimaatraad": {
+      "wvn": "Ministerie van Klimaat en Groene Groei",
+      "alleen": "Klimaatraad"
+    },
+    "Raad voor de leefomgeving en infrastructuur (Rli)": {
+      "wvn": "Ministerie van Infrastructuur en Waterstaat",
+      "alleen": "Rli|Raad voor de leefomgeving"
+    },
+    "Adviesraad voor wetenschap, technologie en innovatie (AWTI)": {
+      "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap",
+      "alleen": "AWTI|Adviesraad voor wetenschap"
+    },
+    "Algemene Rekenkamer": {
+      "wvn": "Algemene Rekenkamer"
+    },
+    "Adviescollege ICT-toetsing": {
+      "wvn": "Bureau ICT Toetsing"
+    },
+    "Onderzoeksraad voor Veiligheid": {
+      "wvn": "Onderzoeksraad voor Veiligheid"
+    },
+    "Autoriteit Consument & Markt (ACM)": {
+      "wvn": "Autoriteit Consument & Markt"
+    },
+    "Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS)": {
+      "wvn": "Autoriteit Nucleaire Veiligheid en Stralingsbescherming"
+    },
+    "Autoriteit Persoonsgegevens": {
+      "wvn": "Autoriteit Persoonsgegevens"
+    },
+    "Rijksinspectie Digitale Infrastructuur (RDI)": {
+      "wvn": "Rijksinspectie Digitale Infrastructuur"
+    },
+    "Nederlandse Voedsel- en Warenautoriteit (NVWA)": {
+      "wvn": "NVWA"
+    },
+    "Inspectie Leefomgeving en Transport (ILT)": {
+      "wvn": "Inspectie Leefomgeving en Transport"
+    },
+    "College ter Beoordeling van Geneesmiddelen (CBG)": {
+      "wvn": "College ter Beoordeling van Geneesmiddelen"
+    },
+    "Staatstoezicht op de Mijnen (SodM)": {
+      "wvn": "Ministerie van Klimaat en Groene Groei+Ministerie van Economische Zaken en Klimaat",
+      "alleen": "Staatstoezicht|SodM"
+    },
+    "Nederlandse Emissieautoriteit (NEa)": {
+      "wvn": "Nederlandse Emissieautoriteit"
+    },
+    "Rijkswaterstaat": {
+      "wvn": "Rijkswaterstaat"
+    },
+    "Rijksdienst voor Ondernemend Nederland (RVO)": {
+      "wvn": "Rijksdienst voor Ondernemend Nederland"
+    },
+    "Nationaal Cyber Security Centrum (NCSC)": {
+      "wvn": "Nationaal Cyber Security Centrum"
+    },
+    "AIVD en MIVD": {
+      "wvn": "Algemene Inlichtingen- en Veiligheidsdienst+Militaire Inlichtingen- en Veiligheidsdienst (MIVD)"
+    },
+    "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI)": {
+      "wvn": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties",
+      "alleen": "ODI|Ontwikkeling, Digitalisering"
+    },
+    "ZonMw": {
+      "wvn": "ZonMw"
+    },
+    "TNO": {
+      "tno": true
+    },
+    "De Nederlandsche Bank (DNB)": {
+      "lijst": {
+        "start": [
+          "https://www.werkenbijdnb.nl/nl/vacatures-zoeken"
+        ],
+        "link": "werkenbijdnb\\.nl/nl/banen/[^/]+/[^/]+/\\d+/\\d+$"
+      }
+    },
+    "NWO": {
+      "lijst": {
+        "start": [
+          "https://www.werkenbijnwo.nl/vacatures"
+        ],
+        "link": "werkenbijnwo\\.nl/vacatures/[a-z0-9-]+$",
+        "niet": "/vacatures/(open-sollicitaties|stages)$"
+      }
+    },
+    "Kadaster": {
+      "lijst": {
+        "start": [
+          "https://werkenbijhetkadaster.nl/vacatures/"
+        ],
+        "link": "werkenbijhetkadaster\\.nl/vacatures/[a-z0-9-]+-\\d{5,}/?$",
+        "volg": "werkenbijhetkadaster\\.nl/vacatures/page/\\d+/?$"
+      }
+    },
+    "Vereniging van Nederlandse Gemeenten (VNG)": {
+      "lijst": {
+        "start": [
+          "https://werkenbij.vng.nl/vacatures/"
+        ],
+        "link": "werkenbij\\.vng\\.nl/vacatures/[a-z0-9-]+-\\d{5,}/?$",
+        "volg": "werkenbij\\.vng\\.nl/vacatures/page/\\d+/?$"
+      }
+    },
+    "Energie Beheer Nederland (EBN)": {
+      "lijst": {
+        "start": [
+          "https://www.ebn.nl/werken-bij-ebn/vacatures/"
+        ],
+        "link": "ebn\\.nl/werken-bij-ebn/vacatures/[a-z0-9-]+/?$",
+        "niet": "open-sollicitatie"
+      }
+    },
+    "Gasunie": {
+      "lijst": {
+        "start": [
+          "https://www.werkenbijgasunie.nl/vacatures"
+        ],
+        "link": "werkenbijgasunie\\.nl/(?:vacature|vacatures)/[a-z0-9-]{8,}/?$"
+      }
+    },
+    "Sociaal-Economische Raad (SER)": {
+      "lijst": {
+        "start": [
+          "https://www.ser.nl/nl/ser/werken-bij-ser/vacatures"
+        ],
+        "link": "ser\\.nl/nl/ser/werken-bij-ser/vacatures/[a-z0-9-]+$"
+      }
+    },
+    "Universiteiten van Nederland (UNL)": {
+      "lijst": {
+        "start": [
+          "https://www.universiteitenvannederland.nl/overzicht-vacatures"
+        ],
+        "link": "universiteitenvannederland\\.nl/(?:vacature|vacatures)/[a-z0-9-]{6,}$"
+      }
+    },
+    "Neth-ER": {
+      "lijst": {
+        "start": [
+          "https://www.neth-er.eu/nether/vacatures-stage-lopen"
+        ],
+        "link": "neth-er\\.eu/nether/vacatures-stage-lopen/[a-z0-9-]+$",
+        "niet": "ervaringen"
+      }
+    },
+    "Deltares": {
+      "lijst": {
+        "start": [
+          "https://careers.deltares.nl/nl/vacatures",
+          "https://careers.deltares.nl/nl/homepagina"
+        ],
+        "link": "careers\\.deltares\\.nl/.*(?:vacature|vacancy|job)s?/[a-z0-9-]{6,}"
+      }
+    },
+    "Rathenau Instituut": {
+      "lijst": {
+        "start": [
+          "https://www.rathenau.nl/nl/werken-bij"
+        ],
+        "link": "rathenau\\.nl/nl/werken-bij/(?:vacature|vacatures)/[a-z0-9-]+$"
+      }
+    },
+    "TenneT": {
+      "lijst": {
+        "start": [
+          "https://careers.tennet.eu/nl_NL/careers/SearchJobs"
+        ],
+        "link": "/careers/JobDetail/",
+        "volg": "SearchJobs/?\\?.*jobOffset=\\d+",
+        "query": true,
+        "geen_totaal": true,
+        "max_paginas": 2
+      }
+    },
+    "Europese Centrale Bank (ECB)": {
+      "lijst": {
+        "start": [
+          "https://talent.ecb.europa.eu/careers/SearchJobs"
+        ],
+        "link": "/careers/JobDetail/",
+        "volg": "SearchJobs/?\\?.*jobOffset=\\d+",
+        "query": true,
+        "max_paginas": 5
+      }
+    },
+    "ENISA (Europees cybersecurity-agentschap)": {
+      "lijst": {
+        "start": [
+          "https://www.enisa.europa.eu/careers"
+        ],
+        "link": "enisa\\.europa\\.eu/recruitment/vacancies/[a-z0-9-]+$",
+        "niet": "seconded-national-experts",
+        "geen_totaal": true,
+        "max_paginas": 1
+      }
+    },
+    "Europees Milieuagentschap (EEA)": {
+      "lijst": {
+        "start": [
+          "https://jobs.eea.europa.eu/jobs/search",
+          "https://jobs.eea.europa.eu/"
+        ],
+        "link": "jobs\\.eea\\.europa\\.eu/jobs/[a-z0-9-]+-\\d+$"
+      }
+    },
+    "Europese Autoriteit voor Voedselveiligheid (EFSA)": {
+      "lijst": {
+        "start": [
+          "https://careers.efsa.europa.eu/jobs/search"
+        ],
+        "link": "careers\\.efsa\\.europa\\.eu/jobs/[a-z0-9-]+-\\d+$"
+      }
+    },
+    "European Space Agency (ESA/ESTEC)": {
+      "lijst": {
+        "start": [
+          "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc"
+        ],
+        "link": "jobs\\.esa\\.int/job/[^/]+/\\d+/?$",
+        "volg": "/search/\\?.*startrow=\\d+",
+        "query": true,
+        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "max_paginas": 3,
+        "alle": "https://jobs.esa.int/search/"
+      }
+    },
+    "Europees Octrooibureau (EPO)": {
+      "lijst": {
+        "start": [
+          "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc"
+        ],
+        "link": "jobs\\.epo\\.org/job/[^/]+/\\d+/?$",
+        "volg": "/search/\\?.*startrow=\\d+",
+        "query": true,
+        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "max_paginas": 3,
+        "alle": "https://jobs.epo.org/search/"
+      }
+    },
+    "Europees Geneesmiddelenbureau (EMA)": {
+      "lijst": {
+        "start": [
+          "https://careers.ema.europa.eu/search/?q=&sortColumn=referencedate&sortDirection=desc"
+        ],
+        "link": "careers\\.ema\\.europa\\.eu/job/[^/]+/\\d+/?$",
+        "volg": "/search/\\?.*startrow=\\d+",
+        "query": true,
+        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "max_paginas": 3,
+        "alle": "https://careers.ema.europa.eu/search/"
+      }
+    },
+    "Fusion for Energy (F4E)": {
+      "lijst": {
+        "start": [
+          "https://fusionforenergy.europa.eu/vacancies/"
+        ],
+        "link": "fusionforenergy\\.europa\\.eu/vacanc(?:y|ies)/[a-z0-9-]{6,}/?$"
+      }
+    },
+    "ECDC (ziektepreventie en -bestrijding)": {
+      "lijst": {
+        "start": [
+          "https://www.ecdc.europa.eu/en/vacancies?f%5B0%5D=deadline_date%3A1"
+        ],
+        "link": "ecdc\\.europa\\.eu/en/(?:about-us/(?:work-with-us/)?)?vacancies/[a-z0-9-]{6,}$"
+      }
+    },
+    "OESO": {
+      "smartrecruiters": "OECD"
+    },
+    "Internationaal Energieagentschap (IEA)": {
+      "smartrecruiters": "OECD",
+      "alleen": "\\bIEA\\b"
+    },
+    "NLR (lucht- en ruimtevaartcentrum)": {
+      "recruitee": "werkenbijnlr"
+    }
   }
 }
