@@ -3,6 +3,7 @@
     "Per organisatie (de naam precies zoals in de tool) staat hier waar de vacatures vandaan komen.",
     "wvn: naam van de werkgever zoals in het filter 'Werkgever' op werkenvoornederland.nl/vacatures.",
     "     Met | geef je alternatieven (de eerste die bestaat wordt gebruikt), met + voeg je werkgevers samen.",
+    "wvn_zoek: trefwoord voor de zoekfunctie van werkenvoornederland.nl; alleen vacatures waarin 'alleen' (of anders het trefwoord) voorkomt.",
     "alleen: toon alleen vacatures waarvan de werkgever op dit patroon lijkt (reguliere expressie).",
     "     Handig voor ministeries (zonder hun agentschappen) en voor raden die onder een ministerie vallen.",
     "     Vindt het script dan niets, dan krijgt de organisatie geen vacatureblok.",
@@ -11,12 +12,15 @@
     "smartrecruiters / recruitee: naam van het bedrijf in dat vacaturesysteem.",
     "lijst: algemene lezer. start = overzichtspagina's, link = patroon van links naar vacatures, niet = links overslaan,",
     "     volg = patroon voor volgende pagina's, totaal = patroon voor het totaal, geen_totaal = geen aantal tonen.",
-    "     Vindt de lezer niets, dan krijgt de organisatie geen vacatureblok (de site kan veranderd zijn)."
+    "     Vindt de lezer niets, dan krijgt de organisatie geen vacatureblok (de site kan veranderd zijn).",
+    "browser: true = pagina openen in een echte browser (voor sites die hun lijst met JavaScript opbouwen).",
+    "detail_filter: alleen vacatures waarvan de vacaturepagina dit patroon bevat (bijv. de naam van de instelling op EU Careers).",
+    "oracle: adres van een Oracle Recruiting-site, met site = de sitecode."
   ],
   "organisaties": {
     "Ministerie van Klimaat en Groene Groei": {
-      "wvn": "Ministerie van Klimaat en Groene Groei",
-      "alleen": "^Ministerie"
+      "wvn_zoek": "Klimaat en Groene Groei",
+      "alleen": "Klimaat en Groene Groei|\\bKGG\\b"
     },
     "Ministerie van Economische Zaken": {
       "wvn": "Ministerie van Economische Zaken|Ministerie van Economische Zaken en Klimaat",
@@ -86,24 +90,23 @@
       "wvn": "Nederlands Forensisch Instituut"
     },
     "Wetenschappelijke Raad voor het Regeringsbeleid (WRR)": {
-      "wvn": "Ministerie van Algemene Zaken",
-      "alleen": "WRR|Wetenschappelijke Raad"
+      "wvn_zoek": "WRR",
+      "alleen": "\\bWRR\\b|Wetenschappelijke Raad voor het Regeringsbeleid"
     },
     "Gezondheidsraad": {
-      "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport",
-      "alleen": "Gezondheidsraad"
+      "wvn_zoek": "Gezondheidsraad"
     },
     "Wetenschappelijke Klimaatraad": {
-      "wvn": "Ministerie van Klimaat en Groene Groei",
+      "wvn_zoek": "Klimaatraad",
       "alleen": "Klimaatraad"
     },
     "Raad voor de leefomgeving en infrastructuur (Rli)": {
-      "wvn": "Ministerie van Infrastructuur en Waterstaat",
-      "alleen": "Rli|Raad voor de leefomgeving"
+      "wvn_zoek": "Rli",
+      "alleen": "\\bRli\\b|Raad voor de leefomgeving"
     },
     "Adviesraad voor wetenschap, technologie en innovatie (AWTI)": {
-      "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap",
-      "alleen": "AWTI|Adviesraad voor wetenschap"
+      "wvn_zoek": "AWTI",
+      "alleen": "\\bAWTI\\b|Adviesraad voor wetenschap"
     },
     "Algemene Rekenkamer": {
       "wvn": "Algemene Rekenkamer"
@@ -136,8 +139,8 @@
       "wvn": "College ter Beoordeling van Geneesmiddelen"
     },
     "Staatstoezicht op de Mijnen (SodM)": {
-      "wvn": "Ministerie van Klimaat en Groene Groei+Ministerie van Economische Zaken en Klimaat",
-      "alleen": "Staatstoezicht|SodM"
+      "wvn_zoek": "Staatstoezicht op de Mijnen",
+      "alleen": "Staatstoezicht op de Mijnen|\\bSodM\\b"
     },
     "Nederlandse Emissieautoriteit (NEa)": {
       "wvn": "Nederlandse Emissieautoriteit"
@@ -322,14 +325,253 @@
     },
     "KNAW": {
       "lijst": {
+        "browser": true,
         "start": [
-          "https://vacatures.knaw.nl/",
-          "https://vacatures.knaw.nl/search/?q=&sortColumn=referencedate&sortDirection=desc",
-          "https://www.knaw.nl/werken-bij-de-knaw"
+          "https://vacatures.knaw.nl/go/Alle-vacatures/8934155/?sortBy=date"
         ],
-        "link": "vacatures\\.knaw\\.nl/job/[^/]+/\\d+/?$",
+        "link": "vacatures\\.knaw\\.nl/job/[^/]+/\\d+-nl_NL$",
         "geen_totaal": true,
-        "alle": "https://vacatures.knaw.nl/"
+        "max_paginas": 1,
+        "alle": "https://vacatures.knaw.nl/go/Alle-vacatures/8934155/"
+      }
+    },
+    "Netherlands Space Office (NSO)": {
+      "wvn_zoek": "Netherlands Space Office",
+      "alleen": "Netherlands Space Office|\\bNSO\\b"
+    },
+    "Permanente Vertegenwoordiging van Nederland bij de EU": {
+      "wvn_zoek": "Permanente Vertegenwoordiging",
+      "alleen": "Permanente Vertegenwoordiging"
+    },
+    "Gasunie": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://www.werkenbijgasunie.nl/vacatures"
+        ],
+        "link": "werkenbijgasunie\\.nl/vacature/\\d+/[a-z0-9-]+$"
+      }
+    },
+    "Deltares": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://careers.deltares.nl/nl/vacatures"
+        ],
+        "link": "careers\\.deltares\\.nl/nl/ad/[^/]+/[a-z0-9]+$"
+      }
+    },
+    "Wageningen Research": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://www.wur.nl/en/jobs/jobs-wageningen-university-research"
+        ],
+        "link": "wur\\.nl/en/vacancy/[a-z0-9-]+$",
+        "geen_totaal": true,
+        "max_paginas": 1
+      }
+    },
+    "Europees Octrooibureau (EPO)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc"
+        ],
+        "link": "jobs\\.epo\\.org/job/[^/]+/\\d+-en_GB$",
+        "geen_totaal": true,
+        "max_paginas": 1,
+        "alle": "https://jobs.epo.org/search/"
+      }
+    },
+    "ECMWF": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://jobs.ecmwf.int/Home/Job"
+        ],
+        "link": "jobs\\.ecmwf\\.int/Job/JobDetail\\?JobId=\\d+$",
+        "query": true,
+        "max_paginas": 1
+      }
+    },
+    "EUSPA (Europees ruimtevaartprogramma)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://vacancies.euspa.europa.eu/"
+        ],
+        "link": "vacancies\\.euspa\\.europa\\.eu/Jobs/VacancyDetails/\\d+$",
+        "max_paginas": 1
+      }
+    },
+    "ACER (Europese energietoezichthouders)": {
+      "oracle": "iaaltu.fa.ocs.oraclecloud.eu",
+      "site": "CX_1"
+    },
+    "Europese Commissie": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "European Commission"
+      }
+    },
+    "Joint Research Centre (JRC)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "Joint Research Centre"
+      }
+    },
+    "EU AI Office (Europese Commissie)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "\\bAI Office\\b"
+      }
+    },
+    "European Research Council (ERCEA)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "European Research Council|\\bERCEA\\b"
+      }
+    },
+    "CINEA (klimaat, infrastructuur en milieu)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "\\bCINEA\\b|Climate, Infrastructure and Environment Executive Agency"
+      }
+    },
+    "Europees Parlement": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "European Parliament"
+      }
+    },
+    "STOA en EPRS (onderzoeksdienst Europees Parlement)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "Parliamentary Research Service|\\bEPRS\\b|\\bSTOA\\b"
+      }
+    },
+    "ECDC (ziektepreventie en -bestrijding)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "European Centre for Disease Prevention|\\bECDC\\b"
+      }
+    },
+    "Europol": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "\\bEuropol\\b"
+      }
+    },
+    "Europees Agentschap voor chemische stoffen (ECHA)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "European Chemicals Agency|\\bECHA\\b"
+      }
+    },
+    "Fusion for Energy (F4E)": {
+      "lijst": {
+        "browser": true,
+        "start": [
+          "https://eu-careers.europa.eu/jobs_en"
+        ],
+        "link": "eu-careers\\.europa\\.eu/jobs/[a-z0-9-]+_en$",
+        "volg": "eu-careers\\.europa\\.eu/jobs_en\\?page=\\d+$",
+        "query": true,
+        "max_paginas": 10,
+        "max_details": 120,
+        "alle": "https://eu-careers.europa.eu/jobs_en",
+        "detail_filter": "Fusion for Energy|\\bF4E\\b"
       }
     }
   }

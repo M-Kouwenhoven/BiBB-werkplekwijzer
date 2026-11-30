@@ -134,6 +134,7 @@
   .vac-alle { display: inline-block; margin-top: 8px; border: 1.5px solid var(--navy); border-radius: 8px; padding: 6px 12px; font-size: 14px; font-weight: 500; text-decoration: none; }
   .vac-alle:hover { background: var(--navy); color: #fff; }
   .vac-alle:focus-visible, .vac li a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
+  .vac-geen { background: var(--panel); border-style: dashed; }
   .vac-leeg { margin: 6px 0 0 !important; font-size: 14.5px; font-weight: 400; }
   .vac-datum { margin: 8px 0 0 !important; font-size: 12.5px; font-weight: 400; color: var(--muted); }
   .search { margin: 4px 0 14px; position: relative; }
@@ -896,8 +897,18 @@ function dots(orgVal, youVal) {
 
 const datum = iso => new Date(iso + "T12:00:00").toLocaleDateString("nl-NL", { day: "numeric", month: "long", year: "numeric" });
 
+let VACATURES_GELADEN = false;
+
 function vacHtml(o) {
-  const v = VACATURES[o.n]; if (!v) return "";
+  const v = VACATURES[o.n];
+  if (!v) {
+    // Organisaties waarvoor we geen vacatures automatisch kunnen ophalen
+    if (!VACATURES_GELADEN || vormVan(o) !== "baan") return "";
+    return `<section class="vac vac-geen" aria-label="Vacatures bij ${esc(o.n)}">
+      <h4>Open vacatures</h4>
+      <p class="vac-leeg">Niet mogelijk om automatisch vacatures op te halen. Check de site voor vacatures.${o.url ? ` <a href="${esc(o.url)}" target="_blank" rel="noopener">Naar de website →</a>` : ""}</p>
+    </section>`;
+  }
   const vandaag = new Date().toISOString().slice(0, 10);
   const lijst = v.lijst.filter(x => !x.sluit || x.sluit >= vandaag);
   const totaal = v.totaal ?? lijst.length;
@@ -1131,7 +1142,7 @@ if (gedeeld) { $("intro").hidden = true; $("app").hidden = false; }
 
 fetch(VACATURES_URL, { cache: "no-cache" })
   .then(r => r.ok ? r.json() : Promise.reject(r.status))
-  .then(d => { VACATURES = d.organisaties || {}; VACATURES_BIJGEWERKT = d.bijgewerkt || ""; render(); })
+  .then(d => { VACATURES = d.organisaties || {}; VACATURES_BIJGEWERKT = d.bijgewerkt || ""; VACATURES_GELADEN = true; render(); })
   .catch(() => { /* geen vacatures beschikbaar: de tool werkt gewoon zonder */ });
 </script>
 </body>

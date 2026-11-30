@@ -63,6 +63,40 @@ def haal(url: str) -> str:
     return ""
 
 
+_browser = None
+
+
+def haal_browser(url: str) -> str:
+    """Opent een pagina in een echte (onzichtbare) browser, voor sites die hun lijst met JavaScript opbouwen."""
+    global _browser
+    if _browser is None:
+        from playwright.sync_api import sync_playwright
+        pw = sync_playwright().start()
+        _browser = (pw, pw.chromium.launch())
+    ctx = _browser[1].new_context(user_agent=sessie.headers["User-Agent"], locale="nl-NL")
+    pg = ctx.new_page()
+    try:
+        pg.goto(url, timeout=60000, wait_until="networkidle")
+        pg.wait_for_timeout(2500)
+        return pg.content()
+    finally:
+        ctx.close()
+
+
+def sluit_browser() -> None:
+    if _browser:
+        _browser[1].close()
+        _browser[0].stop()
+
+
+def titel_uit_link(u: str) -> str:
+    delen = [d for d in urlparse(u).path.split("/") if "-" in d and not re.fullmatch(r"[\d-]+", d)]
+    if not delen:
+        return ""
+    t = max(delen, key=len).replace("-", " ")
+    return t[:1].upper() + t[1:]
+
+
 def slug(t: str) -> str:
     t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
     t = t.replace("&", "en")
@@ -167,6 +201,8 @@ def wvn_lees(html: str) -> tuple[list[dict], int | None]:
             "sluit": nl_datum(sluit.get_text(" ", strip=True)) if sluit else None,
             "geplaatst": nl_datum(geplaatst.get_text(" ", strip=True)) if geplaatst else None,
             "werkgever": werkgever.get_text(" ", strip=True) if werkgever else "",
+            "tekst": (sec.select_one(".vacancy__description").get_text(" ", strip=True)
+                      if sec.select_one(".vacancy__description") else ""),
         })
     if totaal is None and len(lijst) < PER_PAGINA:
         totaal = len(lijst)   # alles past op één pagina, dus dit is het totaal
@@ -194,7 +230,27 @@ def wvn(namen: str, alleen: str | None = None) -> dict:
     lijst.sort(key=lambda v: v.get("geplaatst") or "", reverse=True)
     for v in lijst:
         v.pop("werkgever", None)
+        v.pop("tekst", None)
     return {"totaal": totaal, "alle": f"{WVN}/vacatures?werkgever={code}", "lijst": lijst[:MAX_TONEN]}
+
+
+def wvn_zoek(term: str, alleen: str) -> dict:
+    """Zoekt op een trefwoord, voor organisaties die onder een ministerie werven (zoals adviesraden)."""
+    from urllib.parse import quote
+    basis = wvn_basis()
+    adres = f"{WVN}/vacatures?_hn:type=component-rendering&_hn:ref={basis['ref']}&term={quote(term)}"
+    lijst, totaal = wvn_lees(haal(adres))
+    for p in range(2, min(4, -(-(totaal or 0) // PER_PAGINA)) + 1):
+        meer, _ = wvn_lees(haal(f"{adres}&pagina={p}"))
+        lijst += meer
+    patroon = re.compile(alleen, re.I)
+    lijst = [v for v in lijst if patroon.search(" ".join([v["t"], v["werkgever"], v["tekst"]]))]
+    lijst = actueel(lijst)
+    lijst.sort(key=lambda v: v.get("geplaatst") or "", reverse=True)
+    for v in lijst:
+        v.pop("werkgever", None)
+        v.pop("tekst", None)
+    return {"totaal": len(lijst), "alle": f"{WVN}/vacatures?term={quote(term)}", "lijst": lijst[:MAX_TONEN]}
 
 
 # ---------------------------------------------------------------- Werken voor Nederland: API
@@ -355,6 +411,24 @@ def recruitee(bedrijf: str) -> dict:
     return {"totaal": len(items), "alle": f"https://{bedrijf}.recruitee.com/", "lijst": lijst[:MAX_TONEN]}
 
 
+def oracle(host: str, site: str) -> dict:
+    """Oracle Recruiting Cloud heeft een openbare lijst met vacatures per site."""
+    time.sleep(PAUZE)
+    url = (f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+           f"&expand=requisitionList&finder=findReqs;siteNumber={site},limit=25,sortBy=POSTING_DATES_DESC")
+    r = sessie.get(url, timeout=30)
+    r.raise_for_status()
+    item = (r.json().get("items") or [{}])[0]
+    reqs = item.get("requisitionList") or []
+    lijst = [{
+        "t": q.get("Title", "Vacature"),
+        "url": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{q.get('Id')}",
+        "meta": q.get("PrimaryLocation") or "",
+    } for q in reqs]
+    return {"totaal": item.get("TotalJobsCount", len(reqs)), "alle": f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/jobs",
+            "lijst": lijst[:MAX_TONEN]}
+
+
 # ---------------------------------------------------------------- algemene lezer voor vacaturepagina's
 
 def jobposting(soup: BeautifulSoup) -> dict:
@@ -368,6 +442,10 @@ def jobposting(soup: BeautifulSoup) -> dict:
             if isinstance(d, dict) and d.get("@type") == "JobPosting":
                 return d
     return {}
+
+
+_detail_cache: dict[str, str] = {}
+_pagina_cache: dict[tuple, str] = {}
 
 
 def lijst_bron(cfg: dict) -> dict:
@@ -390,7 +468,10 @@ def lijst_bron(cfg: dict) -> dict:
             continue
         gezien.add(u)
         try:
-            html = haal(u)
+            sleutel = (u, bool(cfg.get("browser")))
+            if sleutel not in _pagina_cache:   # meerdere organisaties kunnen dezelfde lijst gebruiken
+                _pagina_cache[sleutel] = haal_browser(u) if cfg.get("browser") else haal(u)
+            html = _pagina_cache[sleutel]
         except Exception as e:  # noqa: BLE001
             log(f"  - Pagina {u} niet bereikbaar: {e}")
             continue
@@ -411,11 +492,29 @@ def lijst_bron(cfg: dict) -> dict:
                     links[vol] = tekst
             elif volg and volg.search(vol) and vol not in gezien:
                 te_doen.append(vol)
+    filt = re.compile(cfg["detail_filter"], re.I) if cfg.get("detail_filter") else None
+    if filt:
+        # Alleen vacatures waarvan de detailpagina op het patroon lijkt (bijv. de naam van de instelling).
+        gefilterd = {}
+        for u, tekst in list(links.items())[: cfg.get("max_details", 120)]:
+            html = _detail_cache.get(u)
+            if html is None:
+                try:
+                    html = haal(u)
+                except Exception:  # noqa: BLE001
+                    html = ""
+                _detail_cache[u] = html
+            if filt.search(BeautifulSoup(html, "html.parser").get_text(" ")):
+                gefilterd[u] = tekst
+        links = gefilterd
     lijst = []
     for u, tekst in list(links.items())[:MAX_TONEN]:
         titel, meta, sluit = tekst, "", None
         try:
-            soup = BeautifulSoup(haal(u), "html.parser")
+            html = _detail_cache.get(u)
+            if html is None:
+                html = _detail_cache[u] = haal(u)
+            soup = BeautifulSoup(html, "html.parser")
             jp = jobposting(soup)
             h1 = soup.find("h1")
             titel = (jp.get("title") or (h1.get_text(" ", strip=True) if h1 else "") or tekst).strip()
@@ -427,6 +526,7 @@ def lijst_bron(cfg: dict) -> dict:
                 sluit = str(jp["validThrough"])[:10]
         except Exception as e:  # noqa: BLE001
             log(f"  - Vacature {u} niet te lezen: {e}")
+        titel = titel or titel_uit_link(u)
         if not titel:
             continue
         if re.search(r"\b(stage|internship|traineeship|trainee)\b", titel, re.I):
@@ -481,9 +581,15 @@ def main() -> int:
             elif bron.get("recruitee"):
                 data = recruitee(bron["recruitee"])
                 data["bron"] = "recruitee"
+            elif bron.get("oracle"):
+                data = oracle(bron["oracle"], bron.get("site", "CX_1"))
+                data["bron"] = "oracle"
             elif bron.get("lijst"):
                 data = lijst_bron(bron["lijst"])
                 data["bron"] = urlparse(bron["lijst"]["start"][0]).netloc
+            elif bron.get("wvn_zoek"):
+                data = wvn_zoek(bron["wvn_zoek"], bron.get("alleen") or re.escape(bron["wvn_zoek"]))
+                data["bron"] = "werkenvoornederland.nl (zoeken)"
             elif bron.get("wvn"):
                 if api and not bron.get("alleen"):
                     data = api.vacatures(bron["wvn"], None)
@@ -494,7 +600,7 @@ def main() -> int:
                     data["bron"] = "werkenvoornederland.nl"
             if data is None:
                 continue
-            if (bron.get("alleen") or bron.get("lijst")) and not data["lijst"]:
+            if (bron.get("alleen") or bron.get("lijst") or bron.get("wvn_zoek")) and not data["lijst"]:
                 # Bij een gefilterde bron weten we niet zeker of de organisatie elders werft: dan tonen we niets.
                 log(f"- --  {naam}: geen vacatures gevonden; geen blok getoond.")
                 continue
@@ -510,6 +616,7 @@ def main() -> int:
             else:
                 log(f"- MIS {naam}: {e}")
 
+    sluit_browser()
     UITVOER.write_text(json.dumps({"bijgewerkt": nu, "organisaties": resultaat}, ensure_ascii=False, indent=1),
                        encoding="utf-8")
     LOG.write_text(
