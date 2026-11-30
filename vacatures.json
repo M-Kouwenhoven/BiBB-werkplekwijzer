@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-30T13:53+00:00",
+ "bijgewerkt": "2026-11-30T13:58+00:00",
  "organisaties": {
   "Ministerie van Economische Zaken": {
    "totaal": 4,
@@ -35,7 +35,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Infrastructuur en Waterstaat": {
    "totaal": 9,
@@ -85,10 +85,10 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Onderwijs, Cultuur en Wetenschap": {
-   "totaal": 2,
+   "totaal": 3,
    "alle": "https://www.werkenvoornederland.nl/vacatures?werkgever=01630",
    "lijst": [
     {
@@ -99,6 +99,13 @@
      "geplaatst": "2026-11-27"
     },
     {
+     "t": "Privacy Officer Bestuursdepartement",
+     "url": "https://www.werkenvoornederland.nl/vacatures/privacy-officer-bestuursdepartement-OCW-2026-7992",
+     "meta": "Den Haag · wo · schaal 12",
+     "sluit": "2026-12-07",
+     "geplaatst": "2026-11-23"
+    },
+    {
      "t": "Financieel beleidsmedewerker Arbeidszaken",
      "url": "https://www.werkenvoornederland.nl/vacatures/financieel-beleidsmedewerker-arbeidszaken-OCW-2026-7212",
      "meta": "Den Haag · wo · schaal 12",
@@ -107,7 +114,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Volksgezondheid, Welzijn en Sport": {
    "totaal": 19,
@@ -142,22 +149,22 @@
      "geplaatst": "2026-11-26"
     },
     {
-     "t": "Beleidsmedewerker aanpak geweld in afhankelijkheidsrelaties",
-     "url": "https://www.werkenvoornederland.nl/vacatures/beleidsmedewerker-aanpak-geweld-in-afhankelijkheidsrelaties-VWS-2026-8685",
-     "meta": "Den Haag · wo · schaal 11",
-     "sluit": "2026-12-09",
-     "geplaatst": "2026-11-26"
-    },
-    {
      "t": "Managementondersteuner",
      "url": "https://www.werkenvoornederland.nl/vacatures/managementondersteuner-VWS-2026-4381",
      "meta": "Den Haag · mbo · schaal 7",
      "sluit": "2026-12-05",
      "geplaatst": "2026-11-26"
+    },
+    {
+     "t": "Beleidsmedewerker aanpak geweld in afhankelijkheidsrelaties",
+     "url": "https://www.werkenvoornederland.nl/vacatures/beleidsmedewerker-aanpak-geweld-in-afhankelijkheidsrelaties-VWS-2026-8685",
+     "meta": "Den Haag · wo · schaal 11",
+     "sluit": "2026-12-09",
+     "geplaatst": "2026-11-26"
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Defensie": {
    "totaal": null,
@@ -185,6 +192,13 @@
      "geplaatst": "2026-11-28"
     },
     {
+     "t": "Sectiehoofd Veiligheid, Kwaliteit, Arbo en Milieu (VKAM)",
+     "url": "https://www.werkenvoornederland.nl/vacatures/sectiehoofd-veiligheid-kwaliteit-arbo-en-milieu-vkam-KMAR-2026-5490",
+     "meta": "Den Haag · wo · schaal 12",
+     "sluit": "2026-12-18",
+     "geplaatst": "2026-11-27"
+    },
+    {
      "t": "Instructeur Leerdock Logistiek",
      "url": "https://www.werkenvoornederland.nl/vacatures/instructeur-leerdock-logistiek-KLU-2026-5598",
      "meta": "Hoogerheide · mbo · schaal 6",
@@ -192,22 +206,15 @@
      "geplaatst": "2026-11-27"
     },
     {
-     "t": "Operationeel Coordinator Logistiek & Materieelbevoorrading",
-     "url": "https://www.werkenvoornederland.nl/vacatures/operationeel-coordinator-logistiek-materieelbevoorrading-KL-2026-9549",
-     "meta": "Utrecht · hbo · schaal 10",
-     "sluit": "2026-12-20",
-     "geplaatst": "2026-11-27"
-    },
-    {
-     "t": "Operations Coordinator Techniek & Materieellogistiek",
-     "url": "https://www.werkenvoornederland.nl/vacatures/operations-coordinator-techniek-materieellogistiek-KL-2026-4646",
-     "meta": "Utrecht · hbo · schaal 10",
+     "t": "Business Office Coordinator (615907)",
+     "url": "https://www.werkenvoornederland.nl/vacatures/business-office-coordinator-615907-DEF-2026-4654",
+     "meta": "Den Haag · hbo · schaal 8",
      "sluit": "2026-12-20",
      "geplaatst": "2026-11-27"
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur": {
    "totaal": 3,
@@ -236,10 +243,10 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Binnenlandse Zaken (digitale overheid)": {
-   "totaal": 19,
+   "totaal": 21,
    "alle": "https://www.werkenvoornederland.nl/vacatures?werkgever=01060",
    "lijst": [
     {
@@ -271,22 +278,22 @@
      "geplaatst": "2026-11-27"
     },
     {
+     "t": "Managementondersteuner Nationaal Programma Leefbaarheid en Veiligheid (duo funct",
+     "url": "https://www.werkenvoornederland.nl/vacatures/managementondersteuner-nationaal-programma-leefbaarheid-en-veiligheid-duo-funct-BZK-2026-6544",
+     "meta": "Den Haag · mbo · schaal 7",
+     "sluit": "2026-12-08",
+     "geplaatst": "2026-11-26"
+    },
+    {
      "t": "Senior beleidsmedewerker woningcorporaties met affiniteit voor financiën",
      "url": "https://www.werkenvoornederland.nl/vacatures/senior-beleidsmedewerker-woningcorporaties-met-affiniteit-voor-financien-BZK-2026-3033",
      "meta": "Den Haag · wo · schaal 12",
      "sluit": "2027-01-06",
      "geplaatst": "2026-11-26"
-    },
-    {
-     "t": "Stage ‘Drinkwaterbeschikbaarheid en woningbouw’",
-     "url": "https://www.werkenvoornederland.nl/vacatures/stage-drinkwaterbeschikbaarheid-en-woningbouw-BZK-2026-5558",
-     "meta": "Den Haag · wo, gepromoveerd · stage",
-     "sluit": "2027-01-05",
-     "geplaatst": "2026-11-25"
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Financiën": {
    "totaal": 7,
@@ -336,7 +343,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Buitenlandse Zaken": {
    "totaal": 41,
@@ -386,7 +393,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Ministerie van Justitie en Veiligheid (o.a. NCTV)": {
    "totaal": null,
@@ -436,14 +443,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Rijkstraineeprogramma": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/vacatures?werkgever=01770",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Tweede Kamer (ambtelijke organisatie)": {
    "totaal": 2,
@@ -465,7 +472,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Eerste Kamer": {
    "totaal": 1,
@@ -480,7 +487,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "RIVM": {
    "totaal": 12,
@@ -530,7 +537,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "KNMI": {
    "totaal": 2,
@@ -552,7 +559,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Planbureau voor de Leefomgeving (PBL)": {
    "totaal": 1,
@@ -567,7 +574,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Centraal Planbureau (CPB)": {
    "totaal": 1,
@@ -582,7 +589,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Centraal Bureau voor de Statistiek (CBS)": {
    "totaal": 2,
@@ -604,7 +611,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Nederlands Forensisch Instituut (NFI)": {
    "totaal": 7,
@@ -654,7 +661,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Algemene Rekenkamer": {
    "totaal": 1,
@@ -669,14 +676,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Adviescollege ICT-toetsing": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/vacatures?werkgever=01063",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Onderzoeksraad voor Veiligheid": {
    "totaal": 1,
@@ -691,7 +698,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Autoriteit Consument & Markt (ACM)": {
    "totaal": 1,
@@ -706,14 +713,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/vacatures?werkgever=50051",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Autoriteit Persoonsgegevens": {
    "totaal": 9,
@@ -763,7 +770,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Rijksinspectie Digitale Infrastructuur (RDI)": {
    "totaal": 2,
@@ -785,7 +792,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Nederlandse Voedsel- en Warenautoriteit (NVWA)": {
    "totaal": 25,
@@ -835,7 +842,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Inspectie Leefomgeving en Transport (ILT)": {
    "totaal": 6,
@@ -885,7 +892,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "College ter Beoordeling van Geneesmiddelen (CBG)": {
    "totaal": 1,
@@ -900,7 +907,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Nederlandse Emissieautoriteit (NEa)": {
    "totaal": 1,
@@ -915,7 +922,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Rijkswaterstaat": {
    "totaal": 24,
@@ -965,7 +972,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Rijksdienst voor Ondernemend Nederland (RVO)": {
    "totaal": 29,
@@ -986,15 +993,15 @@
      "geplaatst": "2026-11-30"
     },
     {
-     "t": "Transformatieleider Agile werken",
-     "url": "https://www.werkenvoornederland.nl/vacatures/transformatieleider-agile-werken-RVO-2026-2054",
+     "t": "Transformatie Coach Agile werken 1",
+     "url": "https://www.werkenvoornederland.nl/vacatures/transformatie-coach-agile-werken-1-RVO-2026-7080",
      "meta": "Den Haag · wo · schaal 13",
      "sluit": "2027-01-04",
      "geplaatst": "2026-11-30"
     },
     {
-     "t": "Transformatie Coach Agile werken 1",
-     "url": "https://www.werkenvoornederland.nl/vacatures/transformatie-coach-agile-werken-1-RVO-2026-7080",
+     "t": "Transformatieleider Agile werken",
+     "url": "https://www.werkenvoornederland.nl/vacatures/transformatieleider-agile-werken-RVO-2026-2054",
      "meta": "Den Haag · wo · schaal 13",
      "sluit": "2027-01-04",
      "geplaatst": "2026-11-30"
@@ -1015,7 +1022,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Nationaal Cyber Security Centrum (NCSC)": {
    "totaal": 1,
@@ -1030,7 +1037,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "AIVD en MIVD": {
    "totaal": 16,
@@ -1080,7 +1087,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI)": {
    "totaal": 1,
@@ -1095,7 +1102,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "ZonMw": {
    "totaal": 4,
@@ -1131,10 +1138,10 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
   },
   "TNO": {
-   "totaal": 47,
+   "totaal": 46,
    "alle": "https://www.tno.nl/nl/werken-bij-tno/vacatures/",
    "lijst": [
     {
@@ -1169,7 +1176,420 @@
     }
    ],
    "bron": "tno.nl",
-   "opgehaald": "2026-11-30T13:53+00:00"
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "De Nederlandsche Bank (DNB)": {
+   "totaal": 4,
+   "alle": "https://www.werkenbijdnb.nl/nl/vacatures-zoeken",
+   "lijst": [
+    {
+     "t": "Beveiliger",
+     "url": "https://www.werkenbijdnb.nl/nl/banen/amsterdam/beveiliger/3875/44416810752",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Junior jurist",
+     "url": "https://www.werkenbijdnb.nl/nl/banen/amsterdam/junior-jurist/3875/47022321344",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Senior Security Engineer",
+     "url": "https://www.werkenbijdnb.nl/nl/banen/amsterdam/senior-security-engineer/3875/46955455872",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "eDiscovery specialist met expertise Purview",
+     "url": "https://www.werkenbijdnb.nl/nl/banen/amsterdam/ediscovery-specialist-met-expertise-purview/3875/46809578240",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "www.werkenbijdnb.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "NWO": {
+   "totaal": 2,
+   "alle": "https://www.werkenbijnwo.nl/vacatures",
+   "lijst": [
+    {
+     "t": "Chief Privacy Officer",
+     "url": "https://www.werkenbijnwo.nl/vacatures/chief-privacy-officer",
+     "meta": "Den Haag",
+     "sluit": "2026-12-11"
+    },
+    {
+     "t": "Management assistent voor het MT, afdeling Financiën",
+     "url": "https://www.werkenbijnwo.nl/vacatures/management-assistent-voor-het-mt-afdeling-financien",
+     "meta": "Den Haag",
+     "sluit": "2026-12-02"
+    }
+   ],
+   "bron": "www.werkenbijnwo.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Kadaster": {
+   "totaal": 4,
+   "alle": "https://werkenbijhetkadaster.nl/vacatures/",
+   "lijst": [
+    {
+     "t": "Juridisch Registratie Medewerker – 5 fte (JRM)",
+     "url": "https://werkenbijhetkadaster.nl/vacatures/juridisch-registratie-medewerker-5-fte-jrm-1362451/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Software Architect Klantinteractie",
+     "url": "https://werkenbijhetkadaster.nl/vacatures/software-architect-klantinteractie-1363033/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Planner – Rechtszekerheid",
+     "url": "https://werkenbijhetkadaster.nl/vacatures/planner-rechtszekerheid-1362385/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Stage Duurzaamheid, ESG en Organisatieontwikkeling",
+     "url": "https://werkenbijhetkadaster.nl/vacatures/stage-duurzaamheid-esg-en-organisatieontwikkeling-1359358/",
+     "meta": "stage",
+     "sluit": null
+    }
+   ],
+   "bron": "werkenbijhetkadaster.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Vereniging van Nederlandse Gemeenten (VNG)": {
+   "totaal": 3,
+   "alle": "https://werkenbij.vng.nl/vacatures/",
+   "lijst": [
+    {
+     "t": "Afstudeerstage: onderzoek naar de rol van gemeenten bij een waardig levenseinde",
+     "url": "https://werkenbij.vng.nl/vacatures/afstudeerstage-onderzoek-naar-de-rol-van-gemeenten-bij-een-waardig-levenseinde-1360556/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Senior beleidsadviseur ruimtelijke economie",
+     "url": "https://werkenbij.vng.nl/vacatures/senior-beleidsadviseur-ruimtelijke-economie-1354038/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Senior beleidsadviseur natuur, landbouw en landelijk gebied",
+     "url": "https://werkenbij.vng.nl/vacatures/senior-beleidsadviseur-natuur-landbouw-en-landelijk-gebied-1354175/",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "werkenbij.vng.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Sociaal-Economische Raad (SER)": {
+   "totaal": 2,
+   "alle": "https://www.ser.nl/nl/ser/werken-bij-ser/vacatures",
+   "lijst": [
+    {
+     "t": "Vacature: Communicatieadviseur DiB",
+     "url": "https://www.ser.nl/nl/ser/werken-bij-ser/vacatures/communicatieadviseur-dib",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Open sollicitatie",
+     "url": "https://www.ser.nl/nl/ser/werken-bij-ser/vacatures/open-sollicitatie",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "www.ser.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Universiteiten van Nederland (UNL)": {
+   "totaal": 1,
+   "alle": "https://www.universiteitenvannederland.nl/overzicht-vacatures",
+   "lijst": [
+    {
+     "t": "Junior Beleidsadviseur (Jong UNL)",
+     "url": "https://www.universiteitenvannederland.nl/vacatures/junior-beleidsadviseur-jong-unl",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "www.universiteitenvannederland.nl",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Europese Centrale Bank (ECB)": {
+   "totaal": 26,
+   "alle": "https://talent.ecb.europa.eu/careers/SearchJobs",
+   "lijst": [
+    {
+     "t": "Economist Graduate Programme 2027",
+     "url": "https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "European Internal Audit Trainee Programme",
+     "url": "https://talent.ecb.europa.eu/careers/JobDetail/European-Internal-Audit-Trainee-Programme/15531",
+     "meta": "stage",
+     "sluit": null
+    },
+    {
+     "t": "Finance analysts in budgeting and controlling",
+     "url": "https://talent.ecb.europa.eu/careers/JobDetail/Finance-analysts-in-budgeting-and-controlling/15500",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "talent.ecb.europa.eu",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "ENISA (Europees cybersecurity-agentschap)": {
+   "totaal": null,
+   "alle": "https://www.enisa.europa.eu/careers",
+   "lijst": [
+    {
+     "t": "Administrative Assistant",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/administrative-assistant-0",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Administrative Coordinator",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/administrative-coordinator",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Senior Cybersecurity Expert",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/senior-cybersecurity-expert",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "ICT & Security Coordinator",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator-0",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "HR Coordinator",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/hr-coordinator-0",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "ICT & Security Coordinator",
+     "url": "https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "www.enisa.europa.eu",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Europees Milieuagentschap (EEA)": {
+   "totaal": 2,
+   "alle": "https://jobs.eea.europa.eu/jobs/search",
+   "lijst": [
+    {
+     "t": "Expert - IT Project Management",
+     "url": "https://jobs.eea.europa.eu/jobs/expert-it-project-management-142",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Call for Expression of Interest for Remunerated Experts",
+     "url": "https://jobs.eea.europa.eu/jobs/call-for-expression-of-interest-for-remunerated-experts-136",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "jobs.eea.europa.eu",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Europese Autoriteit voor Voedselveiligheid (EFSA)": {
+   "totaal": 4,
+   "alle": "https://careers.efsa.europa.eu/jobs/search",
+   "lijst": [
+    {
+     "t": "Notice of call for expressions of interest - Expert advice in the area of Communication, Digital and Social Science",
+     "url": "https://careers.efsa.europa.eu/jobs/notice-of-call-for-expressions-of-interest-expert-advice-in-the-area-of-communication-digital-and-social-science-453",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "EFSA Guest Programme Call 2026/2027",
+     "url": "https://careers.efsa.europa.eu/jobs/efsa-guest-programme-call-2026-2027-443",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "EFSA Seconded National Experts Call 2025-2027",
+     "url": "https://careers.efsa.europa.eu/jobs/efsa-seconded-national-experts-call-2025-2027-421",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Notice of call for expressions of interest - Scientific and Technical Support - Various Scientific Profiles",
+     "url": "https://careers.efsa.europa.eu/jobs/notice-of-call-for-expressions-of-interest-scientific-and-technical-support-various-scientific-profiles-392",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "careers.efsa.europa.eu",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "European Space Agency (ESA/ESTEC)": {
+   "totaal": 25,
+   "alle": "https://jobs.esa.int/search/",
+   "lijst": [
+    {
+     "t": "Head of the Product Assurance & Safety Management Division",
+     "url": "https://jobs.esa.int/job/Noordwijk-Head-of-the-Product-Assurance-&-Safety-Management-Division/1461793033/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Intern in the Projects Department - EnVision Project: Thermo-Elastic Modelling",
+     "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Projects-Department-EnVision-Project-Thermo-Elastic-Modelling/1452872933/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Intern in the Intellectual Assets Strategic Management Office",
+     "url": "https://jobs.esa.int/job/Villigen-Intern-in-the-Intellectual-Assets-Strategic-Management-Office/1452920333/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Intern in the Space Resilience Office - Space Security and Geopolitical Analysis",
+     "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Space-Resilience-Office-Space-Security-and-Geopolitical-Analysis/1452920833/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Intern in the Future Missions Department - Market Intelligence and Data Infrastructure",
+     "url": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-Department-Market-Intelligence-and-Data-Infrastructure/1452921033/",
+     "meta": "",
+     "sluit": null
+    },
+    {
+     "t": "Intern in the Communication Department - Outreach Activities for Italian Audiences",
+     "url": "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "jobs.esa.int",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Europees Geneesmiddelenbureau (EMA)": {
+   "totaal": 1,
+   "alle": "https://careers.ema.europa.eu/search/",
+   "lijst": [
+    {
+     "t": "SNE/Scientific Specialist (Vaccinology, immunology and inflammation)",
+     "url": "https://careers.ema.europa.eu/job/EMA-Amsterdam-SNEScientific-Specialist-%28Vaccinology%2C-immunology-and-inflammation%29/1455968333/",
+     "meta": "",
+     "sluit": null
+    }
+   ],
+   "bron": "careers.ema.europa.eu",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "OESO": {
+   "totaal": 16,
+   "alle": "https://careers.smartrecruiters.com/OECD",
+   "lijst": [
+    {
+     "t": "Economist/Policy Analyst – Digital Policy - Connectivity Services and Infrastructures ",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000164260919",
+     "meta": "Paris, FR"
+    },
+    {
+     "t": "Coordinateur/trice de la communication interne de l’AIE ",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000164259839",
+     "meta": "Paris, FR"
+    },
+    {
+     "t": "Junior Economist",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000164253829",
+     "meta": "Paris, FR"
+    },
+    {
+     "t": "Procurement Officer - Temporary Assignment",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000163889539",
+     "meta": "Paris, FR"
+    },
+    {
+     "t": "Internal Communications Co-ordinator - Temporary ",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000163634279",
+     "meta": "Paris, FR"
+    },
+    {
+     "t": "Transport Policy Analysts",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000163524534",
+     "meta": "Paris, FR"
+    }
+   ],
+   "bron": "smartrecruiters",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "Internationaal Energieagentschap (IEA)": {
+   "totaal": 1,
+   "alle": "https://careers.smartrecruiters.com/OECD",
+   "lijst": [
+    {
+     "t": "IEA Chief Statistician",
+     "url": "https://jobs.smartrecruiters.com/OECD/744000160264644",
+     "meta": "Paris, FR"
+    }
+   ],
+   "bron": "smartrecruiters",
+   "opgehaald": "2026-11-30T13:58+00:00"
+  },
+  "NLR (lucht- en ruimtevaartcentrum)": {
+   "totaal": 25,
+   "alle": "https://werkenbijnlr.recruitee.com/",
+   "lijst": [
+    {
+     "t": "Test Engineer Windtunnels (m/v/x)",
+     "url": "https://werkenbijnlr.recruitee.com/o/test-engineer-windtunnels-mvx",
+     "meta": "Marknesse · bachelor degree"
+    },
+    {
+     "t": "Medewerker Expeditie",
+     "url": "https://werkenbijnlr.recruitee.com/o/medewerker-expeditie",
+     "meta": "Amsterdam · vocational"
+    },
+    {
+     "t": "Afdelingsmanager Information Capabilities (m/v/x)",
+     "url": "https://werkenbijnlr.recruitee.com/o/afdelingsmanager-information-capabilities-mvx",
+     "meta": "Amsterdam · master degree"
+    },
+    {
+     "t": "Staffunctionaris Aerospace Operations (m/v/x)",
+     "url": "https://werkenbijnlr.recruitee.com/o/staffunctionaris-aerospace-operations-mvx",
+     "meta": "Amsterdam · bachelor degree"
+    },
+    {
+     "t": "Werkplekbeheerder (m/v/x)",
+     "url": "https://werkenbijnlr.recruitee.com/o/werkplekbeheerder-mvx",
+     "meta": "Amsterdam · vocational"
+    },
+    {
+     "t": "CLRS Projectleider Luchtvaart, beleid en leefomgeving (m/v/x)",
+     "url": "https://werkenbijnlr.recruitee.com/o/clrs-projectleider-luchtvaart-beleid-en-leefomgeving-mvx",
+     "meta": "Amsterdam · master degree"
+    }
+   ],
+   "bron": "recruitee",
+   "opgehaald": "2026-11-30T13:58+00:00"
   }
  }
 }

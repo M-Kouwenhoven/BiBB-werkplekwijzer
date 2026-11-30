@@ -1,18 +1,18 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T13:53+00:00 (UTC)  
-Gelukt: 37, mislukt: 0
+Laatste run: 2026-11-30T13:58+00:00 (UTC)  
+Gelukt: 52, mislukt: 1
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
-- --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden bij Ministerie van Klimaat en Groene Groei; geen blok getoond.
+- --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden; geen blok getoond.
 - OK  Ministerie van Economische Zaken: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 19 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 21 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -25,11 +25,11 @@ Gelukt: 37, mislukt: 0
 - OK  Centraal Planbureau (CPB): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Centraal Bureau voor de Statistiek (CBS): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Nederlands Forensisch Instituut (NFI): 6 getoond, totaal 7 (werkenvoornederland.nl)
-- --  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): geen vacatures gevonden bij Ministerie van Algemene Zaken; geen blok getoond.
-- --  Gezondheidsraad: geen vacatures gevonden bij Ministerie van Volksgezondheid, Welzijn en Sport; geen blok getoond.
-- --  Wetenschappelijke Klimaatraad: geen vacatures gevonden bij Ministerie van Klimaat en Groene Groei; geen blok getoond.
-- --  Raad voor de leefomgeving en infrastructuur (Rli): geen vacatures gevonden bij Ministerie van Infrastructuur en Waterstaat; geen blok getoond.
-- --  Adviesraad voor wetenschap, technologie en innovatie (AWTI): geen vacatures gevonden bij Ministerie van Onderwijs, Cultuur en Wetenschap; geen blok getoond.
+- --  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): geen vacatures gevonden; geen blok getoond.
+- --  Gezondheidsraad: geen vacatures gevonden; geen blok getoond.
+- --  Wetenschappelijke Klimaatraad: geen vacatures gevonden; geen blok getoond.
+- --  Raad voor de leefomgeving en infrastructuur (Rli): geen vacatures gevonden; geen blok getoond.
+- --  Adviesraad voor wetenschap, technologie en innovatie (AWTI): geen vacatures gevonden; geen blok getoond.
 - OK  Algemene Rekenkamer: 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Adviescollege ICT-toetsing: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Onderzoeksraad voor Veiligheid: 1 getoond, totaal 1 (werkenvoornederland.nl)
@@ -40,7 +40,7 @@ Gelukt: 37, mislukt: 0
 - OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 25 (werkenvoornederland.nl)
 - OK  Inspectie Leefomgeving en Transport (ILT): 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 1 getoond, totaal 1 (werkenvoornederland.nl)
-- --  Staatstoezicht op de Mijnen (SodM): geen vacatures gevonden bij Ministerie van Klimaat en Groene Groei+Ministerie van Economische Zaken en Klimaat; geen blok getoond.
+- --  Staatstoezicht op de Mijnen (SodM): geen vacatures gevonden; geen blok getoond.
 - OK  Nederlandse Emissieautoriteit (NEa): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Rijkswaterstaat: 6 getoond, totaal 24 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 29 (werkenvoornederland.nl)
@@ -48,5 +48,33 @@ Gelukt: 37, mislukt: 0
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 47 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 47 (tno.nl)
+  - TNO: 46 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 46 (tno.nl)
+- OK  De Nederlandsche Bank (DNB): 4 getoond, totaal 4 (www.werkenbijdnb.nl)
+- OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
+- OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
+- OK  Vereniging van Nederlandse Gemeenten (VNG): 3 getoond, totaal 3 (werkenbij.vng.nl)
+- --  Energie Beheer Nederland (EBN): geen vacatures gevonden; geen blok getoond.
+- --  Gasunie: geen vacatures gevonden; geen blok getoond.
+- OK  Sociaal-Economische Raad (SER): 2 getoond, totaal 2 (www.ser.nl)
+- OK  Universiteiten van Nederland (UNL): 1 getoond, totaal 1 (www.universiteitenvannederland.nl)
+- --  Neth-ER: geen vacatures gevonden; geen blok getoond.
+- --  Deltares: geen vacatures gevonden; geen blok getoond.
+- --  Rathenau Instituut: geen vacatures gevonden; geen blok getoond.
+- --  TenneT: geen vacatures gevonden; geen blok getoond.
+  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594?source=email'
+  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/European-Internal-Audit-Trainee-Programme/15531?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/European-Internal-Audit-Trainee-Programme/15531?source=email'
+  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Finance-analysts-in-budgeting-and-controlling/15500?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Finance-analysts-in-budgeting-and-controlling/15500?source=email'
+- OK  Europese Centrale Bank (ECB): 3 getoond, totaal 26 (talent.ecb.europa.eu)
+  - Vacature https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator niet te lezen: 429 Client Error: Too Many Requests for url: https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator
+- OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
+- OK  Europees Milieuagentschap (EEA): 2 getoond, totaal 2 (jobs.eea.europa.eu)
+- OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
+- OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal 25 (jobs.esa.int)
+- --  Europees Octrooibureau (EPO): geen vacatures gevonden; geen blok getoond.
+- OK  Europees Geneesmiddelenbureau (EMA): 1 getoond, totaal 1 (careers.ema.europa.eu)
+- --  Fusion for Energy (F4E): geen vacatures gevonden; geen blok getoond.
+- MIS ECDC (ziektepreventie en -bestrijding): 403 Client Error: Forbidden for url: https://www.ecdc.europa.eu/en/vacancies?f%5B0%5D=deadline_date%3A1
+- OK  OESO: 6 getoond, totaal 16 (smartrecruiters)
+- OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
+- OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
