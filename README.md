@@ -30,7 +30,7 @@ Ga naar **Settings** → **Pages**. Kies bij *Source* "Deploy from a branch", bi
 `https://m-kouwenhoven.github.io/bibb-werkplekwijzer/`.
 
 ### Inloggegevens voor de vacature-API (optioneel, later)
-Zonder deze gegevens leest het script de openbare pagina's van Werken voor Nederland. Met een account voor de officiële vacature-API wordt het betrouwbaarder.
+Zonder deze gegevens leest het script de openbare zoekresultaten van Werken voor Nederland. Dat werkt, maar kan stoppen als de site verandert. Met een account voor de officiële vacature-API wordt het betrouwbaarder.
 
 1. Vraag een account aan via helpdesk@werkenvoornederland.nl.
 2. Ga naar **Settings** → **Secrets and variables** → **Actions** → **New repository secret**.
@@ -46,4 +46,5 @@ Deel deze gegevens nooit in een bestand of bericht; als secret zijn ze afgescher
 ## Een organisatie toevoegen
 
 1. Voeg de organisatie toe aan de lijst `ORGANISATIES` in `index.html`.
-2. Wil je ook vacatures tonen, voeg haar dan toe aan `bronnen.json` met precies dezelfde naam. Staat ze op werkenvoornederland.nl, dan is `{ "wvn": "Officiële naam" }` genoeg.
+2. Wil je ook vacatures tonen, voeg haar dan toe aan `bronnen.json` met precies dezelfde naam. Staat ze op werkenvoornederland.nl, dan is `{ "wvn": "Naam van de werkgever" }` genoeg. Gebruik de naam zoals die in het filter *Werkgever* op werkenvoornederland.nl/vacatures staat. Bovenin `bronnen.json` staat uitgelegd hoe je meerdere werkgevers samenvoegt of alleen een onderdeel toont.
+3. Na het opslaan draait het script vanzelf. In `vacatures-log.md` zie je of het gelukt is.
