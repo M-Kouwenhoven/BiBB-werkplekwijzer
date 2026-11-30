@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T13:10+00:00 (UTC)  
+Laatste run: 2026-11-30T13:14+00:00 (UTC)  
 Gelukt: 31, mislukt: 11
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare pagina's.
@@ -46,5 +46,5 @@ Gelukt: 31, mislukt: 11
 - OK  Nationaal Cyber Security Centrum (NCSC): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - MIS AIVD en MIVD: geen pagina gevonden op werkenvoornederland.nl voor 'Algemene Inlichtingen- en Veiligheidsdienst'
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 0 getoond, totaal 0 (werkenvoornederland.nl)
-  - TNO: 46 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 46 (tno.nl)
+  - TNO: 47 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 47 (tno.nl)
