@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T13:58+00:00 (UTC)  
+Laatste run: 2026-11-30T14:03+00:00 (UTC)  
 Gelukt: 52, mislukt: 1
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
@@ -48,33 +48,29 @@ Gelukt: 52, mislukt: 1
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 46 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 46 (tno.nl)
+  - TNO: 47 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 47 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 4 getoond, totaal 4 (www.werkenbijdnb.nl)
 - OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
 - OK  Vereniging van Nederlandse Gemeenten (VNG): 3 getoond, totaal 3 (werkenbij.vng.nl)
 - --  Energie Beheer Nederland (EBN): geen vacatures gevonden; geen blok getoond.
 - --  Gasunie: geen vacatures gevonden; geen blok getoond.
-- OK  Sociaal-Economische Raad (SER): 2 getoond, totaal 2 (www.ser.nl)
+- OK  Sociaal-Economische Raad (SER): 1 getoond, totaal 1 (www.ser.nl)
 - OK  Universiteiten van Nederland (UNL): 1 getoond, totaal 1 (www.universiteitenvannederland.nl)
 - --  Neth-ER: geen vacatures gevonden; geen blok getoond.
 - --  Deltares: geen vacatures gevonden; geen blok getoond.
 - --  Rathenau Instituut: geen vacatures gevonden; geen blok getoond.
 - --  TenneT: geen vacatures gevonden; geen blok getoond.
-  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Economist-Graduate-Programme-2027/15594?source=email'
-  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/European-Internal-Audit-Trainee-Programme/15531?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/European-Internal-Audit-Trainee-Programme/15531?source=email'
-  - Vacature mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Finance-analysts-in-budgeting-and-controlling/15500?source=email niet te lezen: No connection adapters were found for 'mailto:?body=https://talent.ecb.europa.eu/careers/JobDetail/Finance-analysts-in-budgeting-and-controlling/15500?source=email'
-- OK  Europese Centrale Bank (ECB): 3 getoond, totaal 26 (talent.ecb.europa.eu)
-  - Vacature https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator niet te lezen: 429 Client Error: Too Many Requests for url: https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator
+- OK  Europese Centrale Bank (ECB): 6 getoond, totaal 13 (talent.ecb.europa.eu)
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
 - OK  Europees Milieuagentschap (EEA): 2 getoond, totaal 2 (jobs.eea.europa.eu)
 - OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
-- OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal 25 (jobs.esa.int)
+- OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal 200 (jobs.esa.int)
 - --  Europees Octrooibureau (EPO): geen vacatures gevonden; geen blok getoond.
 - OK  Europees Geneesmiddelenbureau (EMA): 1 getoond, totaal 1 (careers.ema.europa.eu)
 - --  Fusion for Energy (F4E): geen vacatures gevonden; geen blok getoond.
 - MIS ECDC (ziektepreventie en -bestrijding): 403 Client Error: Forbidden for url: https://www.ecdc.europa.eu/en/vacancies?f%5B0%5D=deadline_date%3A1
-- OK  OESO: 6 getoond, totaal 16 (smartrecruiters)
+- OK  OESO: 6 getoond, totaal 13 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
