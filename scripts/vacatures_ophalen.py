@@ -429,6 +429,21 @@ def oracle(host: str, site: str) -> dict:
             "lijst": lijst[:MAX_TONEN]}
 
 
+def gasunie() -> dict:
+    """werkenbijgasunie.nl heeft een openbare lijst met vacatures."""
+    time.sleep(PAUZE)
+    r = sessie.get("https://www.werkenbijgasunie.nl/api/vacancy/?sort=created&sortDir=DESC", timeout=30)
+    r.raise_for_status()
+    items = r.json().get("vacancies", [])
+    lijst = []
+    for v in items:
+        opl = [o.get("value") for o in v.get("option_values", []) if (o.get("option") or {}).get("slug") == "opleiding"]
+        lijst.append({"t": v.get("title", "Vacature"),
+                      "url": f"https://www.werkenbijgasunie.nl/vacature/{v.get('id')}/{v.get('slug', '')}",
+                      "meta": " · ".join(x for x in [v.get("city"), ", ".join(opl) or None] if x)})
+    return {"totaal": len(items), "alle": "https://www.werkenbijgasunie.nl/vacatures", "lijst": lijst[:MAX_TONEN]}
+
+
 # ---------------------------------------------------------------- algemene lezer voor vacaturepagina's
 
 def jobposting(soup: BeautifulSoup) -> dict:
@@ -581,6 +596,9 @@ def main() -> int:
             elif bron.get("recruitee"):
                 data = recruitee(bron["recruitee"])
                 data["bron"] = "recruitee"
+            elif bron.get("gasunie"):
+                data = gasunie()
+                data["bron"] = "werkenbijgasunie.nl"
             elif bron.get("oracle"):
                 data = oracle(bron["oracle"], bron.get("site", "CX_1"))
                 data["bron"] = "oracle"
@@ -601,9 +619,9 @@ def main() -> int:
             if data is None:
                 continue
             if (bron.get("alleen") or bron.get("lijst") or bron.get("wvn_zoek")) and not data["lijst"]:
-                # Bij een gefilterde bron weten we niet zeker of de organisatie elders werft: dan tonen we niets.
-                log(f"- --  {naam}: geen vacatures gevonden; geen blok getoond.")
-                continue
+                # Bij deze bronnen weten we niet zeker of de organisatie ook elders werft.
+                data["geen_gevonden"] = True
+                log(f"- --  {naam}: nu geen vacatures gevonden.")
             data["opgehaald"] = nu
             resultaat[naam] = data
             gelukt += 1

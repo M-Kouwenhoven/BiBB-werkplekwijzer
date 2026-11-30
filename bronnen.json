@@ -344,13 +344,7 @@
       "alleen": "Permanente Vertegenwoordiging"
     },
     "Gasunie": {
-      "lijst": {
-        "browser": true,
-        "start": [
-          "https://www.werkenbijgasunie.nl/vacatures"
-        ],
-        "link": "werkenbijgasunie\\.nl/vacature/\\d+/[a-z0-9-]+$"
-      }
+      "gasunie": true
     },
     "Deltares": {
       "lijst": {
@@ -421,7 +415,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "European Commission"
+        "detail_filter": "Institution:\\s+European Commission"
       }
     },
     "Joint Research Centre (JRC)": {
@@ -436,7 +430,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "Joint Research Centre"
+        "detail_filter": "Department:\\s+Joint Research Centre"
       }
     },
     "EU AI Office (Europese Commissie)": {
@@ -451,7 +445,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "\\bAI Office\\b"
+        "detail_filter": "Institution:\\s+European Commission.{0,400}\\bAI Office\\b"
       }
     },
     "European Research Council (ERCEA)": {
@@ -466,7 +460,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "European Research Council|\\bERCEA\\b"
+        "detail_filter": "Institution:\\s+European Research Council"
       }
     },
     "CINEA (klimaat, infrastructuur en milieu)": {
@@ -481,7 +475,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "\\bCINEA\\b|Climate, Infrastructure and Environment Executive Agency"
+        "detail_filter": "Institution:\\s+(?:European )?Climate, Infrastructure and Environment|\\(CINEA\\)"
       }
     },
     "Europees Parlement": {
@@ -496,7 +490,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "European Parliament"
+        "detail_filter": "Institution:\\s+European Parliament"
       }
     },
     "STOA en EPRS (onderzoeksdienst Europees Parlement)": {
@@ -511,7 +505,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "Parliamentary Research Service|\\bEPRS\\b|\\bSTOA\\b"
+        "detail_filter": "Institution:\\s+European Parliament.{0,600}(?:Parliamentary Research|\\bEPRS\\b|\\bSTOA\\b)"
       }
     },
     "ECDC (ziektepreventie en -bestrijding)": {
@@ -526,7 +520,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "European Centre for Disease Prevention|\\bECDC\\b"
+        "detail_filter": "Institution:\\s+European Centre for Disease"
       }
     },
     "Europol": {
@@ -541,7 +535,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "\\bEuropol\\b"
+        "detail_filter": "Institution:\\s+[^:]{0,80}\\(Europol\\)|Institution:\\s+Europol"
       }
     },
     "Europees Agentschap voor chemische stoffen (ECHA)": {
@@ -556,7 +550,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "European Chemicals Agency|\\bECHA\\b"
+        "detail_filter": "Institution:\\s+European Chemicals Agency"
       }
     },
     "Fusion for Energy (F4E)": {
@@ -571,7 +565,7 @@
         "max_paginas": 10,
         "max_details": 120,
         "alle": "https://eu-careers.europa.eu/jobs_en",
-        "detail_filter": "Fusion for Energy|\\bF4E\\b"
+        "detail_filter": "Institution:\\s+[^:]{0,80}Fusion for Energy"
       }
     }
   }

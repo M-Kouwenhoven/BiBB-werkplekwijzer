@@ -918,7 +918,9 @@ function vacHtml(o) {
       <span class="vac-meta">${esc(x.meta || "")}${x.sluit ? ` · solliciteer vóór ${datum(x.sluit)}` : ""}</span></li>`).join("");
   return `<section class="vac" aria-label="Open vacatures bij ${esc(o.n)}">
     <h4>Open vacatures${totaal ? ` <span class="vac-n">${v.totaal === null ? "" : totaal}</span>` : ""}</h4>
-    ${toon.length ? `<ul>${items}</ul>` : `<p class="vac-leeg">Op dit moment staan er geen vacatures open. <a href="${esc(v.alle)}" target="_blank" rel="noopener">Bekijk de vacaturepagina →</a></p>`}
+    ${toon.length ? `<ul>${items}</ul>` : v.geen_gevonden
+      ? `<p class="vac-leeg">Op dit moment geen vacatures gevonden. Check de site voor vacatures.${o.url ? ` <a href="${esc(o.url)}" target="_blank" rel="noopener">Naar de website →</a>` : ""}</p>`
+      : `<p class="vac-leeg">Op dit moment staan er geen vacatures open. <a href="${esc(v.alle)}" target="_blank" rel="noopener">Bekijk de vacaturepagina →</a></p>`}
     ${meer ? `<a class="vac-alle" href="${esc(v.alle)}" target="_blank" rel="noopener">Bekijk alle${v.totaal ? " " + v.totaal : ""} vacatures →</a>` : ""}
     ${VACATURES_BIJGEWERKT ? `<p class="vac-datum">Bijgewerkt op ${datum(VACATURES_BIJGEWERKT.slice(0, 10))}</p>` : ""}
   </section>`;
