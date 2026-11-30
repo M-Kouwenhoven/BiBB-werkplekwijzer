@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T13:35+00:00 (UTC)  
+Laatste run: 2026-11-30T13:53+00:00 (UTC)  
 Gelukt: 37, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
@@ -12,7 +12,7 @@ Gelukt: 37, mislukt: 0
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 21 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -48,5 +48,5 @@ Gelukt: 37, mislukt: 0
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 48 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 48 (tno.nl)
+  - TNO: 47 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 47 (tno.nl)
