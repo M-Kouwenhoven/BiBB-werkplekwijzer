@@ -1,14 +1,29 @@
-"""Eenmalige diagnose: haalt de JavaScript van de vacaturezoekpagina op om het gebruikte endpoint te vinden."""
-import sys
+"""Eenmalige diagnose: de resultatenlijst van de zoekpagina en de codes per werkgever."""
+import re, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import vacatures_ophalen as v
+from bs4 import BeautifulSoup
+from urllib.parse import urljoin
 out = Path(v.ROOT) / "diagnose"; out.mkdir(exist_ok=True)
-for f in ["vacanciesFilter.min.js", "chainOnloadOverview.min.js", "vacanciesSearchbar.min.js", "vacancies/vacanciesFavoriteJobs.min.js"]:
-    try:
-        (out / f.replace("/", "_")).write_text(v.haal(f"{v.WVN}/webfiles/1793902298499/js/{f}"), encoding="utf-8")
-    except Exception as e:
-        (out / (f.replace("/", "_") + ".fout")).write_text(str(e))
-html = v.haal(f"{v.WVN}/organisaties/ministerie-van-landbouw-visserij-voedselzekerheid-en-natuur/nederlandse-voedsel-en-warenautoriteit")
-i = html.find('data-govan-action="view-vacancies"')
-(out / "nvwa-fragment.html").write_text(html[max(0, i-3000):i+3000], encoding="utf-8")
+html = v.haal(f"{v.WVN}/vacatures?type=vacature")
+soup = BeautifulSoup(html, "html.parser")
+c = soup.find(id="vacancy-results-container")
+res = c.get("data-resource") if c else None
+regels = [f"data-resource: {res}"]
+for inp in soup.find_all("input", id=True):
+    if "werkgever" in inp["id"].lower() or "organisatie" in inp["id"].lower():
+        lab = soup.find("label", attrs={"for": inp["id"]})
+        regels.append(f'{inp["id"]}\t{lab.get_text(" ", strip=True) if lab else ""}')
+(out / "werkgevers.txt").write_text("\n".join(regels), encoding="utf-8")
+ids = sorted({i["id"].split("_")[0] for i in soup.find_all("input", id=True) if "_" in i["id"]})
+(out / "filtersoorten.txt").write_text("\n".join(ids), encoding="utf-8")
+if res:
+    url = urljoin(v.WVN, res)
+    base = url.split("vacancy-results")[0] + "vacancy-results"
+    (out / "fragment-url.txt").write_text(base, encoding="utf-8")
+    for naam, q in [("rivm", "&werkgever=01940"), ("alles", "")]:
+        try:
+            (out / f"fragment-{naam}.html").write_text(v.haal(base + q), encoding="utf-8")
+        except Exception as e:
+            (out / f"fragment-{naam}.fout").write_text(str(e))
