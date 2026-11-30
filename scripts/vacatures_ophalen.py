@@ -128,7 +128,7 @@ def wvn_code(namen: str) -> list[str]:
 def wvn_lees(html: str) -> tuple[list[dict], int | None]:
     soup = BeautifulSoup(html, "html.parser")
     totaal = None
-    m = re.search(r"(\d+)\s*(?:<[^>]+>\s*)*zoekresultaten", html)
+    m = re.search(r"(\d+)\s*(?:<[^>]+>\s*)*zoekresulta(?:ten|at)", html)
     if m:
         totaal = int(m.group(1))
     lijst = []
@@ -164,6 +164,8 @@ def wvn_lees(html: str) -> tuple[list[dict], int | None]:
             "geplaatst": nl_datum(geplaatst.get_text(" ", strip=True)) if geplaatst else None,
             "werkgever": werkgever.get_text(" ", strip=True) if werkgever else "",
         })
+    if totaal is None and len(lijst) < PER_PAGINA:
+        totaal = len(lijst)   # alles past op één pagina, dus dit is het totaal
     return lijst, totaal
 
 
