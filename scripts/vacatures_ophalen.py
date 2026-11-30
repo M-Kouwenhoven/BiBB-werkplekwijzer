@@ -53,10 +53,14 @@ def log(tekst: str) -> None:
 
 
 def haal(url: str) -> str:
-    time.sleep(PAUZE)
-    r = sessie.get(url, timeout=30)
-    r.raise_for_status()
-    return r.text
+    for poging in range(3):
+        time.sleep(PAUZE * (1 + 8 * poging))
+        r = sessie.get(url, timeout=30)
+        if r.status_code in (429, 503) and poging < 2:
+            continue
+        r.raise_for_status()
+        return r.text
+    return ""
 
 
 def slug(t: str) -> str:
@@ -320,6 +324,10 @@ def smartrecruiters(bedrijf: str, alleen: str | None = None, taal: str | None = 
     items = r.json().get("content", [])
     if taal:
         items = [i for i in items if (i.get("language") or {}).get("code", taal).startswith(taal)]
+    if taal == "en":
+        # Sommige organisaties plaatsen elke vacature ook in het Frans; die laten we weg.
+        frans = re.compile(r"[éèàçâ·’]|\b(?:de la|des|du|chef|chargé|analystes?|économiste|coordinat\w*|conseill\w*)\b", re.I)
+        items = [i for i in items if not frans.search(i.get("name", ""))]
     if alleen:
         pat = re.compile(alleen, re.I)
         items = [i for i in items if pat.search(i.get("name", "") + " " + json.dumps(i.get("department") or {}))]
@@ -389,6 +397,8 @@ def lijst_bron(cfg: dict) -> dict:
         soup = BeautifulSoup(html, "html.parser")
         for a in soup.find_all("a", href=True):
             vol = urljoin(u, a["href"]).split("#")[0]
+            if not vol.startswith("http") or re.search(r"open-sollicitatie|open-application|talent-?pool", vol, re.I):
+                continue
             if not cfg.get("query"):
                 vol = vol.split("?")[0]
             if link.search(vol) and not (niet and niet.search(vol)):
@@ -417,7 +427,8 @@ def lijst_bron(cfg: dict) -> dict:
             continue
         if re.search(r"\b(stage|internship|traineeship|trainee)\b", titel, re.I):
             meta = (meta + " · stage") if meta else "stage"
-        lijst.append({"t": " ".join(titel.split())[:140], "url": u, "meta": meta, "sluit": sluit})
+        titel = re.sub(r"^(vacature|vacancy)\s*[:\-–]\s*", "", " ".join(titel.split()), flags=re.I)
+        lijst.append({"t": titel[:140], "url": u, "meta": meta, "sluit": sluit})
     if cfg.get("geen_totaal"):
         totaal = None
     elif totaal is None:

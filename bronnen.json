@@ -317,7 +317,7 @@
         "link": "jobs\\.esa\\.int/job/[^/]+/\\d+/?$",
         "volg": "/search/\\?.*startrow=\\d+",
         "query": true,
-        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "totaal": "(?s)[Rr]esults.{0,120}?of\\s*(?:<[^>]+>\\s*)*(\\d+)",
         "max_paginas": 3,
         "alle": "https://jobs.esa.int/search/"
       }
@@ -330,7 +330,7 @@
         "link": "jobs\\.epo\\.org/job/[^/]+/\\d+/?$",
         "volg": "/search/\\?.*startrow=\\d+",
         "query": true,
-        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "totaal": "(?s)[Rr]esults.{0,120}?of\\s*(?:<[^>]+>\\s*)*(\\d+)",
         "max_paginas": 3,
         "alle": "https://jobs.epo.org/search/"
       }
@@ -343,7 +343,7 @@
         "link": "careers\\.ema\\.europa\\.eu/job/[^/]+/\\d+/?$",
         "volg": "/search/\\?.*startrow=\\d+",
         "query": true,
-        "totaal": "[Rr]esults\\s*(?:<[^>]+>\\s*)*\\d+\\s*(?:&ndash;|–|-)\\s*\\d+\\s*(?:</[^>]+>\\s*)*of\\s*(?:<[^>]+>\\s*)*(\\d+)",
+        "totaal": "(?s)[Rr]esults.{0,120}?of\\s*(?:<[^>]+>\\s*)*(\\d+)",
         "max_paginas": 3,
         "alle": "https://careers.ema.europa.eu/search/"
       }
