@@ -1,18 +1,19 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T15:04+00:00 (UTC)  
-Gelukt: 67, mislukt: 0
+Laatste run: 2026-11-30T15:29+00:00 (UTC)  
+Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
-- --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden; geen blok getoond.
+- --  Ministerie van Klimaat en Groene Groei: nu geen vacatures gevonden.
+- OK  Ministerie van Klimaat en Groene Groei: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Ministerie van Economische Zaken: 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
+- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 20 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 21 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -25,11 +26,16 @@ Gelukt: 67, mislukt: 0
 - OK  Centraal Planbureau (CPB): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Centraal Bureau voor de Statistiek (CBS): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Nederlands Forensisch Instituut (NFI): 6 getoond, totaal 7 (werkenvoornederland.nl)
-- --  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): geen vacatures gevonden; geen blok getoond.
-- --  Gezondheidsraad: geen vacatures gevonden; geen blok getoond.
-- --  Wetenschappelijke Klimaatraad: geen vacatures gevonden; geen blok getoond.
-- --  Raad voor de leefomgeving en infrastructuur (Rli): geen vacatures gevonden; geen blok getoond.
-- --  Adviesraad voor wetenschap, technologie en innovatie (AWTI): geen vacatures gevonden; geen blok getoond.
+- --  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): nu geen vacatures gevonden.
+- OK  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
+- --  Gezondheidsraad: nu geen vacatures gevonden.
+- OK  Gezondheidsraad: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
+- --  Wetenschappelijke Klimaatraad: nu geen vacatures gevonden.
+- OK  Wetenschappelijke Klimaatraad: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
+- --  Raad voor de leefomgeving en infrastructuur (Rli): nu geen vacatures gevonden.
+- OK  Raad voor de leefomgeving en infrastructuur (Rli): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
+- --  Adviesraad voor wetenschap, technologie en innovatie (AWTI): nu geen vacatures gevonden.
+- OK  Adviesraad voor wetenschap, technologie en innovatie (AWTI): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Algemene Rekenkamer: 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Adviescollege ICT-toetsing: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Onderzoeksraad voor Veiligheid: 1 getoond, totaal 1 (werkenvoornederland.nl)
@@ -40,7 +46,8 @@ Gelukt: 67, mislukt: 0
 - OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 25 (werkenvoornederland.nl)
 - OK  Inspectie Leefomgeving en Transport (ILT): 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 1 getoond, totaal 1 (werkenvoornederland.nl)
-- --  Staatstoezicht op de Mijnen (SodM): geen vacatures gevonden; geen blok getoond.
+- --  Staatstoezicht op de Mijnen (SodM): nu geen vacatures gevonden.
+- OK  Staatstoezicht op de Mijnen (SodM): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Nederlandse Emissieautoriteit (NEa): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Rijkswaterstaat: 6 getoond, totaal 24 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 29 (werkenvoornederland.nl)
@@ -70,23 +77,32 @@ Gelukt: 67, mislukt: 0
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
 - OK  KNAW: 6 getoond, totaal onbekend (vacatures.knaw.nl)
-- --  Netherlands Space Office (NSO): geen vacatures gevonden; geen blok getoond.
+- --  Netherlands Space Office (NSO): nu geen vacatures gevonden.
+- OK  Netherlands Space Office (NSO): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Permanente Vertegenwoordiging van Nederland bij de EU: 1 getoond, totaal 1 (werkenvoornederland.nl (zoeken))
-- --  Gasunie: geen vacatures gevonden; geen blok getoond.
+- OK  Gasunie: 4 getoond, totaal 4 (werkenbijgasunie.nl)
 - OK  Deltares: 4 getoond, totaal 4 (careers.deltares.nl)
 - OK  Wageningen Research: 6 getoond, totaal onbekend (www.wur.nl)
 - OK  Europees Octrooibureau (EPO): 3 getoond, totaal onbekend (jobs.epo.org)
 - OK  ECMWF: 6 getoond, totaal 6 (jobs.ecmwf.int)
 - OK  EUSPA (Europees ruimtevaartprogramma): 6 getoond, totaal 12 (vacancies.euspa.europa.eu)
 - OK  ACER (Europese energietoezichthouders): 3 getoond, totaal 3 (oracle)
-- OK  Europese Commissie: 6 getoond, totaal 61 (eu-careers.europa.eu)
+- OK  Europese Commissie: 6 getoond, totaal 58 (eu-careers.europa.eu)
 - OK  Joint Research Centre (JRC): 1 getoond, totaal 1 (eu-careers.europa.eu)
-- --  EU AI Office (Europese Commissie): geen vacatures gevonden; geen blok getoond.
-- --  European Research Council (ERCEA): geen vacatures gevonden; geen blok getoond.
-- --  CINEA (klimaat, infrastructuur en milieu): geen vacatures gevonden; geen blok getoond.
-- OK  Europees Parlement: 5 getoond, totaal 5 (eu-careers.europa.eu)
-- --  STOA en EPRS (onderzoeksdienst Europees Parlement): geen vacatures gevonden; geen blok getoond.
-- --  ECDC (ziektepreventie en -bestrijding): geen vacatures gevonden; geen blok getoond.
+- --  EU AI Office (Europese Commissie): nu geen vacatures gevonden.
+- OK  EU AI Office (Europese Commissie): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  European Research Council (ERCEA): nu geen vacatures gevonden.
+- OK  European Research Council (ERCEA): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  CINEA (klimaat, infrastructuur en milieu): nu geen vacatures gevonden.
+- OK  CINEA (klimaat, infrastructuur en milieu): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  Europees Parlement: nu geen vacatures gevonden.
+- OK  Europees Parlement: 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  STOA en EPRS (onderzoeksdienst Europees Parlement): nu geen vacatures gevonden.
+- OK  STOA en EPRS (onderzoeksdienst Europees Parlement): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  ECDC (ziektepreventie en -bestrijding): nu geen vacatures gevonden.
+- OK  ECDC (ziektepreventie en -bestrijding): 0 getoond, totaal 0 (eu-careers.europa.eu)
 - OK  Europol: 1 getoond, totaal 1 (eu-careers.europa.eu)
-- --  Europees Agentschap voor chemische stoffen (ECHA): geen vacatures gevonden; geen blok getoond.
-- --  Fusion for Energy (F4E): geen vacatures gevonden; geen blok getoond.
+- --  Europees Agentschap voor chemische stoffen (ECHA): nu geen vacatures gevonden.
+- OK  Europees Agentschap voor chemische stoffen (ECHA): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- --  Fusion for Energy (F4E): nu geen vacatures gevonden.
+- OK  Fusion for Energy (F4E): 0 getoond, totaal 0 (eu-careers.europa.eu)
