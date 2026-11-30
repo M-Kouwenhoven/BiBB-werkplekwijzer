@@ -1,14 +1,14 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T14:03+00:00 (UTC)  
-Gelukt: 52, mislukt: 1
+Laatste run: 2026-11-30T14:09+00:00 (UTC)  
+Gelukt: 54, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden; geen blok getoond.
 - OK  Ministerie van Economische Zaken: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
+- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
@@ -54,23 +54,19 @@ Gelukt: 52, mislukt: 1
 - OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
 - OK  Vereniging van Nederlandse Gemeenten (VNG): 3 getoond, totaal 3 (werkenbij.vng.nl)
-- --  Energie Beheer Nederland (EBN): geen vacatures gevonden; geen blok getoond.
-- --  Gasunie: geen vacatures gevonden; geen blok getoond.
 - OK  Sociaal-Economische Raad (SER): 1 getoond, totaal 1 (www.ser.nl)
 - OK  Universiteiten van Nederland (UNL): 1 getoond, totaal 1 (www.universiteitenvannederland.nl)
-- --  Neth-ER: geen vacatures gevonden; geen blok getoond.
-- --  Deltares: geen vacatures gevonden; geen blok getoond.
-- --  Rathenau Instituut: geen vacatures gevonden; geen blok getoond.
+  - Vacature https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-vanaf-februari-2027 niet te lezen: 404 Client Error: Not Found for url: https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-vanaf-februari-2027
+- OK  Neth-ER: 1 getoond, totaal 1 (www.neth-er.eu)
+- OK  Rathenau Instituut: 1 getoond, totaal 1 (www.rathenau.nl)
 - --  TenneT: geen vacatures gevonden; geen blok getoond.
 - OK  Europese Centrale Bank (ECB): 6 getoond, totaal 13 (talent.ecb.europa.eu)
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
 - OK  Europees Milieuagentschap (EEA): 2 getoond, totaal 2 (jobs.eea.europa.eu)
 - OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
 - OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal 200 (jobs.esa.int)
-- --  Europees Octrooibureau (EPO): geen vacatures gevonden; geen blok getoond.
 - OK  Europees Geneesmiddelenbureau (EMA): 1 getoond, totaal 1 (careers.ema.europa.eu)
-- --  Fusion for Energy (F4E): geen vacatures gevonden; geen blok getoond.
-- MIS ECDC (ziektepreventie en -bestrijding): 403 Client Error: Forbidden for url: https://www.ecdc.europa.eu/en/vacancies?f%5B0%5D=deadline_date%3A1
 - OK  OESO: 6 getoond, totaal 13 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
+- --  KNAW: geen vacatures gevonden; geen blok getoond.
