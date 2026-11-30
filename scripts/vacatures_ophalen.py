@@ -5,7 +5,7 @@ Welke organisatie waar haar vacatures vandaan haalt, staat in bronnen.json.
 
 Bronnen:
 - Werken voor Nederland, via de officiële vacature-API als WVN_USER en WVN_PASS
-  als secrets zijn ingesteld, anders via de openbare organisatiepagina's.
+  als secrets zijn ingesteld, anders via de openbare zoekresultaten van de site.
 - De vacaturesite van TNO.
 
 Gaat een bron mis, dan blijven de vacatures van de vorige run staan (gemarkeerd
@@ -34,7 +34,7 @@ UITVOER = ROOT / "vacatures.json"
 LOG = ROOT / "vacatures-log.md"
 
 WVN = "https://www.werkenvoornederland.nl"
-MAX_DETAILS = 8          # zoveel vacaturepagina's per organisatie bekijken we in detail
+MAX_DETAILS = 8          # zoveel TNO-vacaturepagina's bekijken we in detail
 MAX_TONEN = 6            # zoveel bewaren we per organisatie (de tool toont er 5)
 PAUZE = 0.6              # seconden tussen verzoeken, om sites niet te belasten
 
@@ -87,121 +87,108 @@ def regels(soup: BeautifulSoup) -> list[str]:
 
 # ---------------------------------------------------------------- Werken voor Nederland
 
-NIVEAUS = ["gepromoveerd", "universitair master", "universitair bachelor", "wo", "hbo", "mbo"]
+PER_PAGINA = 20          # zoveel resultaten geeft werkenvoornederland.nl per pagina
+_wvn: dict | None = None
 
 
-def wvn_detail(url: str) -> dict:
-    """Leest één vacaturepagina op werkenvoornederland.nl."""
-    soup = BeautifulSoup(haal(url), "html.parser")
-    h1 = soup.find("h1")
-    titel = h1.get_text(" ", strip=True) if h1 else None
-    if not titel:
-        og = soup.find("meta", property="og:title")
-        titel = (og.get("content", "") if og else "").replace("De Rijksoverheid zoekt:", "").strip()
-    tekst = regels(soup)
-    alles = "\n".join(tekst)
-
-    plaats = None
-    for i, r in enumerate(tekst):
-        if r.lower() in ("route", "- route", "-  route") and i > 0:
-            vorige = tekst[i - 1].strip(" -")
-            plaats = vorige or (tekst[i - 2] if i > 1 else None)
-            break
-    niveau = None
-    for r in tekst[:80]:
-        delen = [d.strip().lower() for d in r.split(",")]
-        if delen and all(d in NIVEAUS for d in delen):
-            niveau = r.lower()
-            break
-    schaal = re.search(r"[Ss]chaal (\d{1,2})", alles)
-    sluit = re.search(r"Solliciteer voor ([^\n]+)", alles)
-    geplaatst = re.search(r"Plaatsingsdatum:?\s*([^\n,]+)", alles)
-
-    meta = " · ".join(x for x in [plaats, niveau, f"schaal {schaal.group(1)}" if schaal else None] if x)
-    if "stage" in (titel or "").lower():
-        meta = (meta + " · stage") if meta else "stage"
-    return {
-        "t": titel or url,
-        "url": url,
-        "meta": meta,
-        "sluit": nl_datum(sluit.group(1)) if sluit else None,
-        "geplaatst": nl_datum(geplaatst.group(1)) if geplaatst else None,
-    }
+def wvn_basis() -> dict:
+    """Leest eenmalig de zoekpagina: de code per werkgever en de link naar de resultatenlijst."""
+    global _wvn
+    if _wvn is not None:
+        return _wvn
+    html = haal(f"{WVN}/vacatures")
+    soup = BeautifulSoup(html, "html.parser")
+    codes: dict[str, str] = {}
+    for inp in soup.find_all("input", id=re.compile(r"^werkgever_")):
+        lab = soup.find("label", attrs={"for": inp["id"]})
+        if lab:
+            codes[slug(lab.get_text(" ", strip=True))] = inp["id"].split("_", 1)[1]
+    # De resultaten worden los geladen via een "component-rendering"-adres; daar staat een verwijzing (ref) in.
+    refs = re.findall(r"_hn:type=component-rendering&(?:amp;)?_hn:ref=([\w]+)", html)
+    if not codes or not refs:
+        raise RuntimeError("zoekpagina van werkenvoornederland.nl heeft een onbekende opbouw")
+    _wvn = {"codes": codes, "ref": refs[0]}
+    log(f"- Werken voor Nederland: {len(codes)} werkgevers gevonden.")
+    return _wvn
 
 
-_wvn_paginas: dict[str, str] | None = None
-
-
-def wvn_organisatiepaginas() -> dict[str, str]:
-    """Zoekt alle organisatiepagina's op werkenvoornederland.nl op (laatste stuk van de link -> link)."""
-    global _wvn_paginas
-    if _wvn_paginas is not None:
-        return _wvn_paginas
-    gevonden: dict[str, str] = {}
-    te_doen = [f"{WVN}/sitemap.xml"]
-    gezien = set()
-    while te_doen and len(gezien) < 40:
-        u = te_doen.pop(0)
-        if u in gezien:
-            continue
-        gezien.add(u)
-        try:
-            xml = haal(u)
-        except Exception as e:  # noqa: BLE001
-            log(f"- Sitemap {u} niet bereikbaar: {e}")
-            continue
-        for loc in re.findall(r"<loc>\s*([^<\s]+)\s*</loc>", xml):
-            if loc.endswith(".xml") or "sitemap" in loc.split("/")[-1]:
-                te_doen.append(loc)
-            elif "/organisaties/" in loc:
-                pad = urlparse(loc).path.rstrip("/")
-                delen = pad.split("/")
-                # alleen /organisaties/x en /organisaties/x/y, geen artikelen dieper
-                if 3 <= len(delen) <= 4:
-                    gevonden.setdefault(delen[-1], loc)
-    if not gevonden:
-        # terugvaloptie: de overzichtspagina met organisaties
-        try:
-            soup = BeautifulSoup(haal(f"{WVN}/organisaties"), "html.parser")
-            for a in soup.find_all("a", href=True):
-                pad = urlparse(urljoin(WVN, a["href"])).path.rstrip("/")
-                delen = pad.split("/")
-                if pad.startswith("/organisaties/") and 3 <= len(delen) <= 4:
-                    gevonden.setdefault(delen[-1], urljoin(WVN, pad))
-        except Exception as e:  # noqa: BLE001
-            log(f"- Overzicht van organisaties niet bereikbaar: {e}")
-    log(f"- Werken voor Nederland: {len(gevonden)} organisatiepagina's gevonden.")
-    _wvn_paginas = gevonden
+def wvn_code(namen: str) -> list[str]:
+    """Zet 'Naam A|Naam B' (alternatieven) en 'Naam A+Naam B' (samenvoegen) om in werkgevercodes."""
+    codes = wvn_basis()["codes"]
+    gevonden = []
+    for deel in namen.split("+"):
+        for alternatief in deel.split("|"):
+            c = codes.get(slug(alternatief))
+            if c:
+                gevonden.append(c)
+                break
     return gevonden
 
 
-def wvn_pagina(naam_of_namen: str) -> str | None:
-    paginas = wvn_organisatiepaginas()
-    for naam in naam_of_namen.split("|"):
-        s = slug(naam)
-        if s in paginas:
-            return paginas[s]
-    return None
-
-
-def wvn_via_pagina(org_url: str) -> dict:
-    soup = BeautifulSoup(haal(org_url), "html.parser")
-    links: list[str] = []
-    for a in soup.find_all("a", href=True):
-        u = urljoin(WVN, a["href"]).split("?")[0].split("#")[0]
-        if re.search(r"/vacatures/[a-z0-9-]+-\d{4}-\d{3,5}$", u, re.I) and u not in links:
-            links.append(u)
+def wvn_lees(html: str) -> tuple[list[dict], int | None]:
+    soup = BeautifulSoup(html, "html.parser")
+    totaal = None
+    m = re.search(r"(\d+)\s*(?:<[^>]+>\s*)*zoekresultaten", html)
+    if m:
+        totaal = int(m.group(1))
     lijst = []
-    for u in links[:MAX_DETAILS]:
-        try:
-            lijst.append(wvn_detail(u))
-        except Exception as e:  # noqa: BLE001
-            log(f"  - Vacature {u} niet te lezen: {e}")
+    for sec in soup.select("section.vacancy"):
+        a = sec.select_one(".vacancy__title a")
+        if not a:
+            continue
+
+        def veld(titel: str) -> str | None:
+            ico = sec.find(attrs={"title": titel})
+            if not ico:
+                return None
+            waarde = ico.find_next(class_=re.compile("job-short-info__value"))
+            return " ".join(waarde.get_text(" ", strip=True).split()) if waarde else None
+
+        salaris = veld("Salaris") or ""
+        schaal = re.search(r"[Ss]chaal (\d{1,2})", salaris)
+        sluit = sec.select_one(".vacancy-publication-end")
+        geplaatst = sec.select_one(".job-short-info__top")
+        soort = (sec.select_one(".vacancy-type").get_text(strip=True) if sec.select_one(".vacancy-type") else "Vacature")
+        werkgever = sec.select_one(".vacancy__employer")
+        niveau = (veld("Niveau") or "").lower()
+        plaats = (veld("Locatie") or "").lstrip("= ").strip()
+        plaats = {"'s-Gravenhage": "Den Haag", "Woonplaats": "standplaats in overleg"}.get(plaats, plaats)
+        meta = [plaats or None, niveau or None, f"schaal {schaal.group(1)}" if schaal else None]
+        if soort.lower() != "vacature":
+            meta.append(soort.lower())
+        lijst.append({
+            "t": a.get_text(" ", strip=True),
+            "url": urljoin(WVN, a["href"]),
+            "meta": " · ".join(x for x in meta if x),
+            "sluit": nl_datum(sluit.get_text(" ", strip=True)) if sluit else None,
+            "geplaatst": nl_datum(geplaatst.get_text(" ", strip=True)) if geplaatst else None,
+            "werkgever": werkgever.get_text(" ", strip=True) if werkgever else "",
+        })
+    return lijst, totaal
+
+
+def wvn(namen: str, alleen: str | None = None) -> dict:
+    codes = wvn_code(namen)
+    if not codes:
+        raise LookupError(f"'{namen}' staat niet in de werkgeverslijst van werkenvoornederland.nl")
+    basis = wvn_basis()
+    code = ",".join(codes)
+    adres = f"{WVN}/vacatures?_hn:type=component-rendering&_hn:ref={basis['ref']}&werkgever={code}"
+    lijst, totaal = wvn_lees(haal(adres))
+    if alleen:
+        # Alleen vacatures van een bepaald onderdeel: alle pagina's doorlopen en filteren.
+        patroon = re.compile(alleen, re.I)
+        paginas = min(8, -(-(totaal or 0) // PER_PAGINA))
+        for p in range(2, paginas + 1):
+            meer, _ = wvn_lees(haal(f"{adres}&pagina={p}"))
+            lijst += meer
+        lijst = [v for v in lijst if patroon.search(v["werkgever"])]
+        totaal = len(lijst) if paginas < 8 else None
     lijst = actueel(lijst)
     lijst.sort(key=lambda v: v.get("geplaatst") or "", reverse=True)
-    # De organisatiepagina toont mogelijk niet alles; bij veel vacatures weten we het totaal niet zeker.
-    totaal = len(links) if len(links) < 12 else None
-    return {"totaal": totaal, "alle": org_url, "lijst": lijst[:MAX_TONEN]}
+    for v in lijst:
+        v.pop("werkgever", None)
+    return {"totaal": totaal, "alle": f"{WVN}/vacatures?werkgever={code}", "lijst": lijst[:MAX_TONEN]}
 
 
 # ---------------------------------------------------------------- Werken voor Nederland: API
@@ -344,7 +331,7 @@ def main() -> int:
         except Exception as e:  # noqa: BLE001
             log(f"- Vacature-API werkt niet, terug naar de openbare pagina's: {e}")
     else:
-        log("- Geen inloggegevens voor de vacature-API; we gebruiken de openbare pagina's.")
+        log("- Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.")
 
     nu = datetime.now(timezone.utc).isoformat(timespec="minutes")
     resultaat: dict[str, dict] = {}
@@ -355,18 +342,19 @@ def main() -> int:
             if bron.get("tno"):
                 data = tno()
                 data["bron"] = "tno.nl"
-            elif bron.get("wvn") or bron.get("wvn_url"):
-                url = bron.get("wvn_url") or wvn_pagina(bron["wvn"])
-                if api and bron.get("wvn"):
-                    data = api.vacatures(bron["wvn"], url)
+            elif bron.get("wvn"):
+                if api and not bron.get("alleen"):
+                    data = api.vacatures(bron["wvn"], None)
                     if data:
                         data["bron"] = "vacature-API"
                 if not data:
-                    if not url:
-                        raise LookupError(f"geen pagina gevonden op werkenvoornederland.nl voor '{bron['wvn']}'")
-                    data = wvn_via_pagina(url)
+                    data = wvn(bron["wvn"], bron.get("alleen"))
                     data["bron"] = "werkenvoornederland.nl"
             if data is None:
+                continue
+            if bron.get("alleen") and not data["lijst"]:
+                # Bij een gefilterde bron weten we niet zeker of de organisatie elders werft: dan tonen we niets.
+                log(f"- --  {naam}: geen vacatures gevonden bij {bron['wvn']}; geen blok getoond.")
                 continue
             data["opgehaald"] = nu
             resultaat[naam] = data
