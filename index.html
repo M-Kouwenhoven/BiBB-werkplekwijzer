@@ -136,8 +136,6 @@
   .vac-alle:focus-visible, .vac li a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 2px; }
   .vac-leeg { margin: 6px 0 0 !important; font-size: 14.5px; font-weight: 400; }
   .vac-datum { margin: 8px 0 0 !important; font-size: 12.5px; font-weight: 400; color: var(--muted); }
-  .instap { grid-column: 1 / -1; margin: 0 0 10px !important; padding: 8px 12px; background: var(--panel); border-radius: 8px; font-size: 15px; font-weight: 400; }
-  .instap b { font-weight: 500; color: var(--navy); }
   .search { margin: 4px 0 14px; position: relative; }
   .search::before { content: ""; position: absolute; left: 14px; top: 50%; width: 14px; height: 14px; border: 2px solid var(--navy-soft); border-radius: 50%; transform: translateY(-62%); }
   .search::after { content: ""; position: absolute; left: 27px; top: 50%; width: 7px; height: 2px; background: var(--navy-soft); transform: translateY(5px) rotate(45deg); }
@@ -933,7 +931,6 @@ function card(o, m, isTop) {
     ${m === null ? "" : `<div class="match"><b>${Math.round(m * 100)}%</b><span>match</span></div>`}
     <p>${esc(o.d)}</p>
     ${vacHtml(o)}
-    <p class="instap"><b>Zo kom je binnen.</b> ${esc(o.in || INSTAP[o.type] || "")}${o.niv ? ` <b>Niveau:</b> ${o.niv.map(n => NIVEAUS[n].toLowerCase()).join(" en ")}.` : ""}</p>
     <div class="tags">${taal}${tags.join("")}</div>
     <div class="card-foot">
       <details><summary>Bekijk profiel</summary>
