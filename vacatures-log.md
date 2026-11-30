@@ -1,18 +1,18 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T14:13+00:00 (UTC)  
-Gelukt: 55, mislukt: 1
+Laatste run: 2026-11-30T14:18+00:00 (UTC)  
+Gelukt: 55, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden; geen blok getoond.
 - OK  Ministerie van Economische Zaken: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 4 getoond, totaal 4 (werkenvoornederland.nl)
+- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 19 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 20 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -48,8 +48,8 @@ Gelukt: 55, mislukt: 1
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 54 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 54 (tno.nl)
+  - TNO: 46 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 46 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 4 getoond, totaal 4 (www.werkenbijdnb.nl)
 - OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
@@ -69,4 +69,5 @@ Gelukt: 55, mislukt: 1
 - OK  OESO: 6 getoond, totaal 13 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
-- MIS KNAW: 403 Client Error: Forbidden for url: https://www.knaw.nl/werken-bij-de-knaw
+  - Pagina https://www.knaw.nl/werken-bij-de-knaw niet bereikbaar: 403 Client Error: Forbidden for url: https://www.knaw.nl/werken-bij-de-knaw
+- --  KNAW: geen vacatures gevonden; geen blok getoond.
