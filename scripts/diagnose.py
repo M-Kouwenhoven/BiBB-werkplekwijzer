@@ -1,21 +1,23 @@
-"""Eenmalige diagnose: hoe haalt de zoekpagina haar resultaten op."""
-import re, sys
+"""Eenmalige diagnose: de asynchroon geladen resultatenlijst."""
+import re, sys, html as H
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import vacatures_ophalen as v
-from urllib.parse import urljoin
 out = Path(v.ROOT) / "diagnose"; out.mkdir(exist_ok=True)
-html = v.haal(f"{v.WVN}/vacatures?type=vacature&werkgever=01940")
-stukken = [html[max(0, m.start()-400):m.end()+400] for m in re.finditer(r"vacancy-results|data-resource|_hn:|resourceid|resource", html)][:12]
-(out / "resource-stukken.txt").write_text("\n\n=====\n\n".join(stukken), encoding="utf-8")
-kand = set(re.findall(r'(?:data-resource|data-url|href|action)="([^"]*(?:vacancy-results|_hn)[^"]*)"', html))
-regels = []
-for k in kand:
-    u = urljoin(v.WVN, k.replace("&amp;", "&"))
-    regels.append(u)
+pagina = v.haal(f"{v.WVN}/vacatures?type=vacature&werkgever=01940")
+ids = [H.unescape(x) for x in re.findall(r'id="(/vacatures\?_hn:type=component-rendering[^"]+)"', pagina)]
+(out / "async-ids.txt").write_text("\n".join(ids), encoding="utf-8")
+for i, pad in enumerate(ids[:3]):
     try:
-        t = v.haal(u + ("&" if "?" in u else "?") + "werkgever=01940")
-        (out / f"fragment-{len(regels)}.html").write_text(t, encoding="utf-8")
+        (out / f"async-{i}-rivm.html").write_text(v.haal(v.WVN + pad), encoding="utf-8")
     except Exception as e:
-        regels.append(f"  fout: {e}")
-(out / "kandidaten.txt").write_text("\n".join(regels) or "geen", encoding="utf-8")
+        (out / f"async-{i}.fout").write_text(str(e))
+if ids:
+    nvwa = ids[0].replace("werkgever=01940", "werkgever=")
+    # code NVWA uit werkgeverslijst
+    m = re.search(r'id="werkgever_(\d+)"[^>]*>[\s\S]{0,600}?NVWA', pagina)
+    code = m.group(1) if m else ""
+    (out / "nvwa-code.txt").write_text(code)
+    if code:
+        (out / "async-0-nvwa.html").write_text(v.haal(v.WVN + nvwa + code), encoding="utf-8")
+        (out / "async-0-nvwa-p2.html").write_text(v.haal(v.WVN + nvwa + code + "&pagina=2"), encoding="utf-8")
