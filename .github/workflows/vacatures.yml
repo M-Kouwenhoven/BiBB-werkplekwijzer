@@ -1,0 +1,52 @@
+name: Vacatures ophalen
+
+on:
+  schedule:
+    - cron: "17 3 * * *"   # elke nacht om 03:17 UTC
+  workflow_dispatch:         # handmatig starten via het tabblad Actions
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "bronnen.json"
+      - ".github/workflows/vacatures.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: vacatures
+  cancel-in-progress: false
+
+jobs:
+  ophalen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pakketten installeren
+        run: pip install requests beautifulsoup4
+
+      - name: Vacatures ophalen
+        env:
+          WVN_USER: ${{ secrets.WVN_USER }}
+          WVN_PASS: ${{ secrets.WVN_PASS }}
+        run: python scripts/vacatures_ophalen.py
+
+      - name: Wijzigingen opslaan
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add vacatures.json vacatures-log.md
+          if git diff --staged --quiet; then
+            echo "Geen wijzigingen."
+          else
+            git commit -m "Vacatures bijgewerkt"
+            git pull --rebase
+            git push
+          fi

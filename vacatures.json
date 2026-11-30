@@ -1,0 +1,101 @@
+{
+ "bijgewerkt": "2026-11-30",
+ "toelichting": "Startbestand met een handmatige momentopname. Wordt elke nacht overschreven door scripts/vacatures_ophalen.py.",
+ "organisaties": {
+  "RIVM": {
+   "totaal": 12,
+   "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-volksgezondheid-welzijn-en-sport/rijksinstituut-voor-volksgezondheid-en-milieu",
+   "lijst": [
+    {
+     "t": "Onderzoeker wateroverdraagbare infectieziekten",
+     "url": "https://www.werkenvoornederland.nl/vacatures/onderzoeker-wateroverdraagbare-infectieziekten-RIVM-2026-1352",
+     "meta": "Bilthoven · wo of gepromoveerd · schaal 10",
+     "sluit": "2027-01-04"
+    },
+    {
+     "t": "Wetenschappelijk onderzoeker risicovolle en aantrekkelijke producten",
+     "url": "https://www.werkenvoornederland.nl/vacatures/wetenschappelijk-onderzoeker-risicovolle-en-aantrekkelijke-producten-RIVM-2026-7754",
+     "meta": "Bilthoven · gepromoveerd · schaal 11",
+     "sluit": "2026-12-05"
+    },
+    {
+     "t": "Post-doc: Data scientist cellular & humoral immunology",
+     "url": "https://www.werkenvoornederland.nl/vacatures/post-doc-data-scientist-cellular-humoral-immunology-RIVM-2026-5489",
+     "meta": "Bilthoven · gepromoveerd · schaal 10"
+    },
+    {
+     "t": "Lead datamanagement",
+     "url": "https://www.werkenvoornederland.nl/vacatures/lead-datamanagement-RIVM-2026-1821",
+     "meta": "Bilthoven · wo · schaal 12"
+    },
+    {
+     "t": "Stage: studiecoördinator pandemische paraatheid infectieziekten",
+     "url": "https://www.werkenvoornederland.nl/vacatures/stage-studiecoordinator-pandemische-paraatheid-infectieziekten-RIVM-2026-1905",
+     "meta": "Bilthoven · wo · stage"
+    },
+    {
+     "t": "Senior Test Engineer",
+     "url": "https://www.werkenvoornederland.nl/vacatures/senior-test-engineer-RIVM-2026-7353",
+     "meta": "Bilthoven · mbo of hbo · schaal 11"
+    }
+   ],
+   "bron": "handmatig"
+  },
+  "TNO": {
+   "totaal": null,
+   "alle": "https://www.tno.nl/en/careers/",
+   "lijst": [
+    {
+     "t": "Scientist-Analist Radar Electronic Warfare",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/11/scientist-analist-radar-electronic/",
+     "meta": "Den Haag · master"
+    },
+    {
+     "t": "Medior Sonar Software & System Engineer",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/08/medior-system-engineer/",
+     "meta": "Den Haag · master of gepromoveerd"
+    },
+    {
+     "t": "Projectmanager Collaborative Autonomous Systems",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/11/projectmanager-collaborative-autonomous/",
+     "meta": "Den Haag · master"
+    },
+    {
+     "t": "Research Technician Platform Protection & Advanced Materials",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/11/research-technician-platform-protection/",
+     "meta": "Den Haag · mbo of bachelor"
+    },
+    {
+     "t": "Internship | Design aerospace feed system",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/09/internship-design-aerospace-feed-system/",
+     "meta": "Den Haag · master · stage"
+    },
+    {
+     "t": "Software & System Engineer",
+     "url": "https://www.tno.nl/en/careers/vacancies/2026/08/software-system-engineer/",
+     "meta": "Den Haag · master of gepromoveerd"
+    }
+   ],
+   "bron": "handmatig"
+  },
+  "Planbureau voor de Leefomgeving (PBL)": {
+   "totaal": 1,
+   "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat/planbureau-voor-de-leefomgeving",
+   "lijst": [
+    {
+     "t": "Programmaleider Klimaatbestendige Leefomgeving",
+     "url": "https://www.werkenvoornederland.nl/vacatures/programmaleider-klimaatbestendige-leefomgeving-PBL-2026-5489",
+     "meta": "Den Haag · wo of gepromoveerd · schaal 13",
+     "sluit": "2027-01-04"
+    }
+   ],
+   "bron": "handmatig"
+  },
+  "KNMI": {
+   "totaal": 0,
+   "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat/koninklijk-nederlands-meteorologisch-instituut",
+   "lijst": [],
+   "bron": "handmatig"
+  }
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "_uitleg": [
+    "Per organisatie (de naam precies zoals in de tool) staat hier waar de vacatures vandaan komen.",
+    "wvn: naam van de organisatie op werkenvoornederland.nl. Het script zoekt de bijbehorende pagina zelf op.",
+    "     Geef eventueel meerdere namen, gescheiden door |, als je niet zeker weet hoe de organisatie daar heet.",
+    "wvn_url: vaste link naar de organisatiepagina op werkenvoornederland.nl (gaat voor wvn).",
+    "tno: true voor de vacaturesite van TNO.",
+    "Organisaties die hier niet staan, krijgen geen vacatureblok in de tool."
+  ],
+  "organisaties": {
+    "Ministerie van Klimaat en Groene Groei": { "wvn": "Ministerie van Klimaat en Groene Groei" },
+    "Ministerie van Economische Zaken": { "wvn": "Ministerie van Economische Zaken|Ministerie van Economische Zaken en Klimaat" },
+    "Ministerie van Infrastructuur en Waterstaat": { "wvn": "Ministerie van Infrastructuur en Waterstaat" },
+    "Ministerie van Onderwijs, Cultuur en Wetenschap": { "wvn": "Ministerie van Onderwijs, Cultuur en Wetenschap" },
+    "Ministerie van Volksgezondheid, Welzijn en Sport": { "wvn": "Ministerie van Volksgezondheid, Welzijn en Sport" },
+    "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur": { "wvn": "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur" },
+    "Ministerie van Binnenlandse Zaken (digitale overheid)": { "wvn": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties" },
+    "Ministerie van Financiën": { "wvn": "Ministerie van Financiën" },
+    "Ministerie van Buitenlandse Zaken": { "wvn": "Ministerie van Buitenlandse Zaken" },
+    "Ministerie van Justitie en Veiligheid (o.a. NCTV)": { "wvn": "Nationaal Coördinator Terrorismebestrijding en Veiligheid|Ministerie van Justitie en Veiligheid" },
+    "Rijkstraineeprogramma": { "wvn": "Rijkstraineeprogramma|Rijkstrainee" },
+    "Tweede Kamer (ambtelijke organisatie)": { "wvn": "Tweede Kamer der Staten-Generaal|Tweede Kamer" },
+    "Eerste Kamer": { "wvn": "Eerste Kamer der Staten-Generaal|Eerste Kamer" },
+
+    "RIVM": { "wvn_url": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-volksgezondheid-welzijn-en-sport/rijksinstituut-voor-volksgezondheid-en-milieu" },
+    "KNMI": { "wvn_url": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat/koninklijk-nederlands-meteorologisch-instituut" },
+    "Planbureau voor de Leefomgeving (PBL)": { "wvn_url": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat/planbureau-voor-de-leefomgeving" },
+    "Centraal Planbureau (CPB)": { "wvn": "Centraal Planbureau" },
+    "Centraal Bureau voor de Statistiek (CBS)": { "wvn": "Centraal Bureau voor de Statistiek" },
+    "Nederlands Forensisch Instituut (NFI)": { "wvn": "Nederlands Forensisch Instituut" },
+
+    "Wetenschappelijke Raad voor het Regeringsbeleid (WRR)": { "wvn": "Wetenschappelijke Raad voor het Regeringsbeleid" },
+    "Gezondheidsraad": { "wvn": "Gezondheidsraad" },
+    "Wetenschappelijke Klimaatraad": { "wvn": "Wetenschappelijke Klimaatraad" },
+    "Raad voor de leefomgeving en infrastructuur (Rli)": { "wvn": "Raad voor de leefomgeving en infrastructuur" },
+    "Adviesraad voor wetenschap, technologie en innovatie (AWTI)": { "wvn": "Adviesraad voor wetenschap, technologie en innovatie" },
+    "Algemene Rekenkamer": { "wvn": "Algemene Rekenkamer" },
+    "Adviescollege ICT-toetsing": { "wvn": "Adviescollege ICT-toetsing|Bureau ICT Toetsing" },
+    "Onderzoeksraad voor Veiligheid": { "wvn": "Onderzoeksraad voor Veiligheid" },
+
+    "Autoriteit Consument & Markt (ACM)": { "wvn": "Autoriteit Consument & Markt|Autoriteit Consument en Markt" },
+    "Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS)": { "wvn": "Autoriteit Nucleaire Veiligheid en Stralingsbescherming" },
+    "Autoriteit Persoonsgegevens": { "wvn": "Autoriteit Persoonsgegevens" },
+    "Rijksinspectie Digitale Infrastructuur (RDI)": { "wvn": "Rijksinspectie Digitale Infrastructuur" },
+    "Nederlandse Voedsel- en Warenautoriteit (NVWA)": { "wvn": "Nederlandse Voedsel- en Warenautoriteit|NVWA" },
+    "Inspectie Leefomgeving en Transport (ILT)": { "wvn": "Inspectie Leefomgeving en Transport" },
+    "College ter Beoordeling van Geneesmiddelen (CBG)": { "wvn": "College ter Beoordeling van Geneesmiddelen" },
+    "Staatstoezicht op de Mijnen (SodM)": { "wvn": "Staatstoezicht op de Mijnen" },
+    "Nederlandse Emissieautoriteit (NEa)": { "wvn": "Nederlandse Emissieautoriteit" },
+
+    "Rijkswaterstaat": { "wvn": "Rijkswaterstaat" },
+    "Rijksdienst voor Ondernemend Nederland (RVO)": { "wvn": "Rijksdienst voor Ondernemend Nederland" },
+    "Nationaal Cyber Security Centrum (NCSC)": { "wvn": "Nationaal Cyber Security Centrum" },
+    "AIVD en MIVD": { "wvn": "Algemene Inlichtingen- en Veiligheidsdienst" },
+    "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI)": { "wvn": "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie" },
+
+    "TNO": { "tno": true }
+  }
+}
