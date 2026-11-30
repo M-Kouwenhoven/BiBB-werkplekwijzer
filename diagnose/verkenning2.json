@@ -1,0 +1,4573 @@
+{
+ "EBN": {
+  "status": 200,
+  "eind": "https://www.ebn.nl/werken-bij-ebn/vacatures/",
+  "lengte": 1529,
+  "links": [],
+  "tekst": [
+   "One moment, while we check your browser..."
+  ],
+  "label": []
+ },
+ "Gasunie": {
+  "status": 200,
+  "eind": "https://www.werkenbijgasunie.nl/vacatures",
+  "lengte": 95699,
+  "links": [
+   [
+    "https://www.werkenbijgasunie.nl/veelgestelde-vragen",
+    "Veelgestelde vragen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/",
+    ""
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures",
+    "Vacatures"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures                ",
+    "Alle vacatures"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/interim",
+    "Interim"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/participatiebanen",
+    "Participatiebanen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/sollicitatieprocedure",
+    "Sollicitatieprocedure"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vakgebieden",
+    "Vakgebieden"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/techniek-1                            ",
+    "Techniek"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/ict-2                            ",
+    "ICT"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/business-development-1                            ",
+    "Business development"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/finance-1                            ",
+    "Finance"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/project-en-omgevingsmanagement-1                            ",
+    "Project - en Omgevingsmanagement"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/staf-en-ondersteuning-1                            ",
+    "Staf & ondersteuning"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie",
+    "Over Gasunie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/onze-missie-en-impact",
+    "Onze missie & impact"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/waarom-werken-bij-gasunie",
+    "Waarom werken bij Gasunie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/jouw-arbeidsvoorwaarden",
+    "Jouw arbeidsvoorwaarden"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/onze-netwerken",
+    "Onze netwerken"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/diversiteit-en-inclusie",
+    "Diversiteit & inclusie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen",
+    "Opleidingen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/stage",
+    "Stages"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/traineeships",
+    "Traineeships"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/bbl",
+    "Werken & leren (BBL)"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/opleidingen",
+    "Opleidingen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/contact",
+    "Contact"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/recruiters",
+    "Onze recruiters"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/favorieten",
+    ""
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/jobalert",
+    "Jobalert"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/jobalert",
+    ""
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures?_locale=nl",
+    "Vacatures"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures",
+    "Alle vacatures"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/interim?_locale=nl",
+    "Interim"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/participatiebanen?_locale=nl",
+    "Participatiebanen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/sollicitatieprocedure?_locale=nl",
+    "Sollicitatieprocedure"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vakgebieden?_locale=nl",
+    "Vakgebieden"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/techniek-1",
+    "Techniek"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/ict-2",
+    "ICT"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/business-development-1",
+    "Business development"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/finance-1",
+    "Finance"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/project-en-omgevingsmanagement-1",
+    "Project - en Omgevingsmanagement"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/option/vakgebied/staf-en-ondersteuning-1",
+    "Staf & ondersteuning"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie?_locale=nl",
+    "Over Gasunie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/onze-missie-en-impact?_locale=nl",
+    "Onze missie & impact"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/waarom-werken-bij-gasunie?_locale=nl",
+    "Waarom werken bij Gasunie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/jouw-arbeidsvoorwaarden?_locale=nl",
+    "Jouw arbeidsvoorwaarden"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/onze-netwerken?_locale=nl",
+    "Onze netwerken"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie/diversiteit-en-inclusie?_locale=nl",
+    "Diversiteit & inclusie"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen?_locale=nl",
+    "Opleidingen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/stage?_locale=nl",
+    "Stages"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/traineeships?_locale=nl",
+    "Traineeships"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/bbl?_locale=nl",
+    "Werken & leren (BBL)"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/opleidingen/opleidingen?_locale=nl",
+    "Opleidingen"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/contact?_locale=nl",
+    "Contact"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/recruiters?_locale=nl",
+    "Onze recruiters"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures",
+    "Zoeken"
+   ],
+   [
+    "javascript:void(0)",
+    "Sluiten"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures",
+    "Verwijder alles"
+   ],
+   [
+    "javascript:void(0)",
+    "Zoeken"
+   ],
+   [
+    "javascript:void(0)",
+    "Verfijn resultaten"
+   ],
+   [
+    "javascript:void(0);",
+    ""
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/jobalert",
+    "Houd mij op de hoogte"
+   ],
+   [
+    "mailto:sollicitatie@gasunie.nl",
+    "sollicitatie@gasunie.nl"
+   ],
+   [
+    "tel:(050) 521 91 11",
+    "(050) 521 91 11"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/privacy-statement",
+    "Privacy statement"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/cookieverklaring",
+    "Cookieverklaring"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/over-gasunie                ",
+    "Over ons"
+   ],
+   [
+    "https://www.gasunie.nl/",
+    "Gasunie.nl"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/contact                ",
+    "Contact"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/vacatures                ",
+    "Zoek vacatures"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/jobalert                ",
+    "Jobalert aanmaken"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/interim                ",
+    "Interim"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/cookieverklaring                ",
+    "Cookieverklaring"
+   ],
+   [
+    "https://www.werkenbijgasunie.nl/privacy-statement                ",
+    "Privacyverklaring"
+   ],
+   [
+    "https://www.facebook.com/NVNederlandseGasunie",
+    ""
+   ],
+   [
+    "https://twitter.com/gasunie",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/gasunie/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/user/GasunieTube",
+    ""
+   ],
+   [
+    "https://www.instagram.com/nederlandsegasunie/",
+    ""
+   ]
+  ],
+  "tekst": [
+   "Vacatures | Gasunie",
+   "Veelgestelde vragen",
+   "Vacatures",
+   "Alle vacatures",
+   "Interim",
+   "Participatiebanen",
+   "Sollicitatieprocedure",
+   "Vakgebieden",
+   "Techniek",
+   "ICT",
+   "Business development",
+   "Finance",
+   "Project - en Omgevingsmanagement",
+   "Staf & ondersteuning",
+   "Over Gasunie",
+   "Onze missie & impact",
+   "Waarom werken bij Gasunie",
+   "Jouw arbeidsvoorwaarden",
+   "Onze netwerken",
+   "Diversiteit & inclusie",
+   "Opleidingen",
+   "Stages",
+   "Traineeships",
+   "Werken & leren (BBL)",
+   "Opleidingen",
+   "Contact",
+   "Onze recruiters",
+   "Jobalert",
+   "Open navigation",
+   "Vacatures",
+   "Alle vacatures",
+   "Interim",
+   "Participatiebanen",
+   "Sollicitatieprocedure",
+   "Vakgebieden",
+   "Techniek",
+   "ICT",
+   "Business development",
+   "Finance",
+   "Project - en Omgevingsmanagement",
+   "Staf & ondersteuning",
+   "Over Gasunie",
+   "Onze missie & impact",
+   "Waarom werken bij Gasunie",
+   "Jouw arbeidsvoorwaarden",
+   "Onze netwerken",
+   "Diversiteit & inclusie",
+   "Opleidingen",
+   "Stages",
+   "Traineeships",
+   "Werken & leren (BBL)",
+   "Opleidingen",
+   "Contact",
+   "Onze recruiters",
+   "Jobalert",
+   "Waar ben je naar op zoek?",
+   "Zoeken",
+   "Sluiten",
+   "Vind vacatures",
+   "Zoeken",
+   "Verfijn resultaten",
+   "Geselecteerde filters:",
+   "Verwijder alles",
+   "Alle vacatures",
+   "(",
+   "0",
+   "resultaten",
+   ")",
+   "Zoeken",
+   "Verfijn resultaten",
+   "Sluiten",
+   "Sluiten",
+   "Staat jouw vacature",
+   "er (nog) niet bij?",
+   "Bij Gasunie verandert er veel. Ook in ons vacatureaanbod. Maak nu jouw jobalert aan en mis niets.",
+   "Houd mij op de hoogte",
+   "Contact",
+   "Gasunie",
+   "Concourslaan 17",
+   "9727 KC Groningen",
+   "sollicitatie@gasunie.nl",
+   "(050) 521 91 11",
+   "Voorwaarden",
+   "Privacy statement",
+   "Cookieverklaring",
+   "Informatie",
+   "Over ons",
+   "Gasunie.nl",
+   "Contact",
+   "Voor werknemers",
+   "Zoek vacatures",
+   "Jobalert aanmaken",
+   "Interim",
+   "© 2026 Gasunie",
+   "Cookieverklaring",
+   "Privacyverklaring"
+  ],
+  "label": []
+ },
+ "Neth-ER": {
+  "status": 200,
+  "eind": "https://www.neth-er.eu/nether/vacatures-stage-lopen",
+  "lengte": 42168,
+  "links": [
+   [
+    "https://www.neth-er.eu/nether/index",
+    ""
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs",
+    "Onderwijs"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek",
+    "Onderzoek en innovatie"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige",
+    "Overige thema's"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether",
+    "Neth-ER"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/europese-onderwijsruimte/dossier",
+    "Europese Onderwijsruimte"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/erasmus-2021-2027/dossier",
+    "Erasmus+ (2021-2027)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/erasmus-2014-2020/dossier",
+    "Erasmus+ (2014-2020)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/erasmus-2028-2034/dossier",
+    "Erasmus+ (2028-2034)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/hoger-onderwijs/dossier",
+    "Hoger Onderwijs"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/mbo/dossier",
+    "Mbo"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/po-vo/dossier",
+    "PO/VO"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/int-samenwerking-onderwijs/dossier",
+    "Int. samenwerking onderwijs"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/erkenning-diploma-039-s/dossier",
+    "Erkenning diploma's"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/vergelijking-niveaus-eqf/dossier",
+    "Vergelijking niveaus (EQF)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/kwaliteitszorg/dossier",
+    "Kwaliteitszorg"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/benchmarking-ranking/dossier",
+    "Benchmarking & Ranking"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/vaardigheden/dossier",
+    "Vaardigheden"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/leven-lang-ontwikkelen/dossier",
+    "Leven Lang Ontwikkelen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/llp-2007-2013/dossier",
+    "LLP (2007-2013)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/ehea-bolognaproces/subdossier",
+    "EHEA - Bolognaproces"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/ects/subdossier",
+    "ECTS"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/europese-universiteiten/subdossier",
+    "Europese Universiteiten"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/eveta-kopenhagenproces/subdossier",
+    "EVETA - Kopenhagenproces"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/ecvet/subdossier",
+    "ECVET"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/cove/subdossier",
+    "CoVE"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/eu-beleid-beroepsonderwijs/subdossier",
+    "EU-beleid beroepsonderwijs"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderwijs/microcredentials/subdossier",
+    "Microcredentials"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/europese-onderzoeksruimte/dossier",
+    "Europese Onderzoeksruimte"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/horizon-europe-2021-2027/dossier",
+    "Horizon Europe (2021-2027)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/horizon-2020-2014-2020/dossier",
+    "Horizon 2020 (2014-2020)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/gezondheid/dossier",
+    "Gezondheid"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/innovatie/dossier",
+    "Innovatie"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/intellectueel-eigendom/dossier",
+    "Intellectueel eigendom"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/int-samenwerking-onderzoek/dossier",
+    "Int. samenwerking onderzoek"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/kp7-2007-2013/dossier",
+    "KP7 (2007-2013)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/open-access-open-science/dossier",
+    "Open Access / Open Science"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/citizen-science/dossier",
+    "Citizen Science"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/valorisatie/dossier",
+    "Valorisatie"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/science-for-policy/dossier",
+    "Science for Policy"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/ecf/dossier",
+    "ECF"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/dual-use/dossier",
+    "Dual-use"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/horizon-europe-2028-2034/dossier",
+    "Horizon Europe (2028-2034)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/excellent-science-erc/subdossier",
+    "Excellent science (ERC)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/global-challenges/subdossier",
+    "Global Challenges"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/european-innovation-council/subdossier",
+    "European Innovation Council"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/eit/subdossier",
+    "EIT"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/missies/subdossier",
+    "Missies"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/onderzoeksinfrastructuren/subdossier",
+    "Onderzoeksinfrastructuren"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/partnerschappen/subdossier",
+    "Partnerschappen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/widening-participation/subdossier",
+    "Widening participation"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/excellent-science-msca/subdossier",
+    "Excellent science (MSCA)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/excellent-science-erc-msca/subdossier",
+    "Excellent science (ERC & MSCA)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/societal-challenges/subdossier",
+    "Societal Challenges"
+   ],
+   [
+    "https://www.neth-er.eu/nether/onderzoek/science-with-and-for-society/subdossier",
+    "Science with and for society"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/begroting-mfk/dossier",
+    "Begroting/MFK"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/brexit/dossier",
+    "Brexit"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/digitalisering/dossier",
+    "Digitalisering"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/europees-semester/dossier",
+    "Europees semester"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/green-deal/dossier",
+    "Green Deal"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/industriebeleid/dossier",
+    "Industriebeleid"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/investeu/dossier",
+    "InvestEU"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/structuurfondsen-2014-2020/dossier",
+    "Structuurfondsen (2014-2020)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/structuurfondsen-2021-2027/dossier",
+    "Structuurfondsen (2021-2027)"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/sustainable-development-goals/dossier",
+    "Sustainable Development Goals"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/inclusie-en-diversiteit/dossier",
+    "Inclusie en Diversiteit"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/kennis-en-vluchtelingen/dossier",
+    "Kennis en Vluchtelingen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/overige/kennisveiligheid/dossier",
+    "Kennisveiligheid"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/over-neth-er",
+    "Over Neth-ER"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/onze-standpunten",
+    "Onze standpunten"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/bestuur",
+    "Bestuur"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/leden",
+    "Leden"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/jaarverslag",
+    "Jaarverslag"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vergaderzalen",
+    "Vergaderzalen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/medewerkers",
+    "Medewerkers"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vacatures-stage-lopen",
+    "Vacatures & stage lopen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/contact",
+    "Contact"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/disclaimer",
+    "Disclaimer"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/privacy",
+    "Privacy"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nieuwsbrief",
+    "Onze kennisbrieven"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vergaderzalen/luxemburg-vergaderzaal",
+    "Luxemburg vergaderzaal"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vergaderzalen/brussel-vergaderzaal",
+    "Brussel vergaderzaal"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vergaderzalen/reserveren",
+    "Reserveren"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-en-trainee-ervaringen",
+    "Stage- en trainee ervaringen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-vanaf-februari-2027",
+    "Stage vanaf februari 2027"
+   ],
+   [
+    "https://www.linkedin.com/company/430698/",
+    ""
+   ],
+   [
+    "https://www.instagram.com/nether.eu/",
+    ""
+   ],
+   [
+    "https://www.threads.net/@nether.eu",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@neth-er.eu22",
+    ""
+   ],
+   [
+    "mailto:neth-er@neth-er.eu",
+    "neth-er@neth-er.eu"
+   ],
+   [
+    "https://www.neth-er.eu/nether/sitemap",
+    "Sitemap"
+   ],
+   [
+    "http://www.ramdesign.be",
+    "Ramdesign"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nieuws",
+    "Nieuws"
+   ],
+   [
+    "https://www.neth-er.eu/nether/consultaties",
+    "Consultaties"
+   ],
+   [
+    "https://www.neth-er.eu/nether/expertgroepen",
+    "Expertgroepen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/events",
+    "Evenementen"
+   ],
+   [
+    "https://www.neth-er.eu/nether/nether/privacy",
+    "Cookiebeleid"
+   ],
+   [
+    "https://webcookies.org/top-cookie-names",
+    "most common cookies"
+   ]
+  ],
+  "tekst": [
+   "Neth-ER > Vacatures & stage lopen",
+   "zoeken",
+   "Onderwijs",
+   "Onderzoek en innovatie",
+   "Overige thema's",
+   "Neth-ER",
+   "Europese Onderwijsruimte",
+   "Erasmus+ (2021-2027)",
+   "Erasmus+ (2014-2020)",
+   "Erasmus+ (2028-2034)",
+   "Hoger Onderwijs",
+   "Mbo",
+   "PO/VO",
+   "Int. samenwerking onderwijs",
+   "Erkenning diploma's",
+   "Vergelijking niveaus (EQF)",
+   "Kwaliteitszorg",
+   "Benchmarking & Ranking",
+   "Vaardigheden",
+   "Leven Lang Ontwikkelen",
+   "LLP (2007-2013)",
+   "EHEA - Bolognaproces",
+   "ECTS",
+   "Europese Universiteiten",
+   "EVETA - Kopenhagenproces",
+   "ECVET",
+   "CoVE",
+   "EU-beleid beroepsonderwijs",
+   "Microcredentials",
+   "Europese Onderzoeksruimte",
+   "Horizon Europe (2021-2027)",
+   "Horizon 2020 (2014-2020)",
+   "Gezondheid",
+   "Innovatie",
+   "Intellectueel eigendom",
+   "Int. samenwerking onderzoek",
+   "KP7 (2007-2013)",
+   "Open Access / Open Science",
+   "Citizen Science",
+   "Valorisatie",
+   "Science for Policy",
+   "ECF",
+   "Dual-use",
+   "Horizon Europe (2028-2034)",
+   "Excellent science (ERC)",
+   "Global Challenges",
+   "European Innovation Council",
+   "EIT",
+   "Missies",
+   "Onderzoeksinfrastructuren",
+   "Partnerschappen",
+   "Widening participation",
+   "Excellent science (MSCA)",
+   "Excellent science (ERC & MSCA)",
+   "Societal Challenges",
+   "European Innovation Council",
+   "EIT",
+   "Onderzoeksinfrastructuren",
+   "Partnerschappen",
+   "Science with and for society",
+   "Widening participation",
+   "Begroting/MFK",
+   "Brexit",
+   "Digitalisering",
+   "Europees semester",
+   "Green Deal",
+   "Industriebeleid",
+   "InvestEU",
+   "Structuurfondsen (2014-2020)",
+   "Structuurfondsen (2021-2027)",
+   "Sustainable Development Goals",
+   "Inclusie en Diversiteit",
+   "Kennis en Vluchtelingen",
+   "Kennisveiligheid",
+   "Over Neth-ER",
+   "Onze standpunten",
+   "Bestuur",
+   "Leden",
+   "Jaarverslag",
+   "Vergaderzalen",
+   "Medewerkers",
+   "Vacatures & stage lopen",
+   "Contact",
+   "Disclaimer",
+   "Privacy",
+   "Onze kennisbrieven",
+   "Luxemburg vergaderzaal",
+   "Brussel vergaderzaal",
+   "Reserveren",
+   "Stage- en trainee ervaringen",
+   "Stage vanaf februari 2027",
+   "zoeken",
+   "Vacatures & stage lopen",
+   "Stage- en trainee ervaringen",
+   "Stage vanaf februari 2027",
+   "Stage lopen bij Neth-ER in Brussel",
+   "Wil jij graag Europese ervaring opdoen, door te werken in het hart van Brussel?  Ben je geïnteresseerd in de ontwikkelingen op het gebied van onderwijs, onderzoek en innovatie?  Houd je van schrijven en zit je graag bovenop het nieuws?",
+   "Dan ben je bij het Netherlands house for Education and Research (Neth-ER) aan het juiste adres. Wij zijn elk half jaar op zoek naar beleidsstagiairs.",
+   "Blijf op de hoogte",
+   "SCHRIJF U NU IN",
+   "VOLG ONS:",
+   "© 2026 Neth-Er.",
+   "All rights reserved",
+   "neth-er@neth-er.eu",
+   "Disclaimer",
+   "Privacy",
+   "Cookies",
+   "Sitemap",
+   "Website by",
+   "Ramdesign",
+   "Onderwijs",
+   "Onderzoek en innovatie",
+   "Overige thema's",
+   "Neth-ER",
+   "Nieuws",
+   "Consultaties",
+   "Expertgroepen",
+   "Evenementen",
+   "Website by",
+   "Ramdesign",
+   "Cookies",
+   "Wij gebruiken cookies om uw ervaring op onze website te verbeteren, voor analytische doeleinden en om u gepersonaliseerde inhoud en advertenties te tonen. Voor meer informatie over hoe wij cookies gebruiken, kunt u ons",
+   "Cookiebeleid",
+   "lezen.",
+   "Instellingen",
+   "Info",
+   "OK",
+   "Instellingen",
+   "Functionele & analytische cookies",
+   "Essentiële cookies zijn cookies die ervoor zorgen dat de website goed functioneert en dat uw voorkeuren (vb. taal, regio) goed worden opgeslagen. Analytische cookies laten ons toe om het gebruik van de website te analyseren en de bezoekerservaring te verbeteren. (altijd actief)",
+   "Marketing cookies",
+   "Marketing cookies hebben als doel om uw ervaring te kunnen personaliseren en u relevante inhoud en aanbiedingen te sturen op deze en andere websites",
+   "Info",
+   "most common cookies",
+   "Cookie Name",
+   "Value",
+   "Expires",
+   "Type",
+   "description"
+  ],
+  "label": []
+ },
+ "Deltares": {
+  "status": 200,
+  "eind": "https://careers.deltares.nl/nl/homepagina",
+  "lengte": 143467,
+  "links": [
+   [
+    "https://careers.deltares.nl/",
+    ""
+   ],
+   [
+    "https://careers.deltares.nl/nl/homepagina",
+    "Homepagina"
+   ],
+   [
+    "https://careers.deltares.nl/nl/vacatures",
+    "Vacatures"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere",
+    "Carrière"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/young-professionals",
+    "Young Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/professionals",
+    "Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/software-data-en-ict-young-professionals",
+    "Software, Data en ICT (young) professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/ondersteunende-professionals",
+    "Ondersteunende Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/wat-is-jouw-reden",
+    "Wat is jouw reden?"
+   ],
+   [
+    "https://careers.deltares.nl/nl/deltares-als-werkgever",
+    "Deltares als werkgever"
+   ],
+   [
+    "https://careers.deltares.nl/nl/contact",
+    "Contact"
+   ],
+   [
+    "https://careers.deltares.nl/nl",
+    ""
+   ],
+   [
+    "https://careers.deltares.nl/en",
+    ""
+   ],
+   [
+    "javascript:void(0);",
+    "Login"
+   ],
+   [
+    "https://careers.deltares.nl/nl/profile",
+    "Mijn profiel"
+   ],
+   [
+    "https://careers.deltares.nl/nl/onboarding-profile",
+    "Mijn profiel"
+   ],
+   [
+    "https://careers.deltares.nl/nl/vacatures",
+    "Bekijk onze vacatures"
+   ],
+   [
+    "https://careers.deltares.nl/nl/deltares-als-werkgever",
+    "Deltares als werkgever ."
+   ],
+   [
+    "https://careers.deltares.nl/nl/deltares-als-werkgever",
+    "hier"
+   ],
+   [
+    "javascript:void(0);",
+    "Young Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Ondersteunende Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Software development, data en ICT (young) professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "dagelijks"
+   ],
+   [
+    "javascript:void(0);",
+    "wekelijks"
+   ],
+   [
+    "javascript:void(0);",
+    "Meld mij aan voor een job alert"
+   ],
+   [
+    "https://www.deltares.nl/deltalife-magazine",
+    "Schrijf je in voor ons online Deltalife Magazine"
+   ],
+   [
+    "https://www.deltares.nl/podcasts",
+    "Podcasts"
+   ],
+   [
+    "https://www.deltares.nl/webinars",
+    "Webinars"
+   ],
+   [
+    "https://careers.deltares.nl/en/contact",
+    "Neem contact op"
+   ],
+   [
+    "https://www.facebook.com/DeltaresNL/?ref=br_tf&rf=173687316024397",
+    ""
+   ],
+   [
+    "https://www.instagram.com/deltares/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/channel/UCP8agZ8b-VvLTnAli09JYEg",
+    ""
+   ],
+   [
+    "https://nl.linkedin.com/company/deltares",
+    ""
+   ],
+   [
+    "https://www.deltares.nl/voorwaarden-en-certificering",
+    "Voorwaarden en certificering"
+   ],
+   [
+    "https://www.deltares.nl/disclaimer",
+    "Disclaimer"
+   ],
+   [
+    "https://www.deltares.nl/privacyverklaring",
+    "Privacyverklaring"
+   ],
+   [
+    "https://www.deltares.nl/cookieverklaring",
+    "Cookieverklaring"
+   ],
+   [
+    "https://emply.com",
+    "Powered by Emply"
+   ],
+   [
+    "javascript:void(0);",
+    "Vergeten"
+   ],
+   [
+    "javascript:void(0);",
+    "Annuleren"
+   ],
+   [
+    "javascript:void(0);",
+    "Vernieuw"
+   ],
+   [
+    "javascript:void(0);",
+    "Sluiten"
+   ],
+   [
+    "javascript:void(0);",
+    "Opslaan"
+   ],
+   [
+    "javascript:void(0);",
+    "Verwijderen"
+   ],
+   [
+    "javascript:void(0);",
+    "Niet verwijderen"
+   ]
+  ],
+  "tekst": [
+   "Homepagina - Werken bij Deltares",
+   "Homepagina",
+   "Vacatures",
+   "Carrière",
+   "Young Professionals",
+   "Professionals",
+   "Software, Data en ICT (young) professionals",
+   "Ondersteunende Professionals",
+   "Wat is jouw reden?",
+   "Deltares als werkgever",
+   "Contact",
+   "Login",
+   "Mijn profiel",
+   "Mijn profiel",
+   "Werken bij Deltares",
+   "Bekijk onze vacatures",
+   "Wil jij bijdragen aan veilig en duurzaam leven in delta’s waar ook ter wereld? Dat kan bij Deltares. Onze missie “Enabling Delta Life” is urgenter dan ooit door ingrijpende ontwikkelingen zoals klimaatverandering, extreme weersveranderingen en bevolkingsgroei. Dit vraagt om robuuste kennis over water en ondergrond, vanuit een integrale aanpak. Alleen met de beste mensen kunnen we deze uitdagingen aan.",
+   "Interesse in werken bij Deltares? Hier vind je wat je moet weten!",
+   "Wat is jouw reden?",
+   "Van alleen een vacaturetekst kan het zijn dat je nog niet weet of je past bij een organisatie. Wij snappen dat en willen je daarom graag helpen door je alvast te introduceren aan de organisatie. Wie kunnen dat beter dan de medewerkers zelf! Daarom vroegen we de organisatie waarom men hier werkt. Hier zijn onze Employer Value Proposition uitgekomen. Te vinden bij",
+   "Deltares als werkgever",
+   ".",
+   "De persoonlijke redenen van 9 collega’s vind je bij de pagina",
+   "wat is jouw reden?",
+   "Ontmoet onze collega’s en leer hun verhalen kennen. Wat denk je, zie jij jezelf al werken tussen onze bevlogen medewerkers?",
+   "Wat is jouw reden?",
+   "Aantrekkelijke arbeidsvoorwaarden",
+   "We hebben naast een marktconform salaris, arbeidsvoorwaarden zoals 34 vakantiedagen, een vitaliteitsbudget, mobiliteitsbudget en een ABP middelloon pensioen. Wij streven ernaar dat je jouw werk zo kunt inrichten dat er een balans ontstaat tussen werk en privé. Voor meer informatie bekijk",
+   "hier",
+   "ons volledig overzicht.",
+   "Ruimte voor professionele en persoonlijke ontwikkeling",
+   "Bij Deltares werk je vanuit jouw talent en krijg je volop ruimte om dit verder te ontwikkelen. Werken bij Deltares betekent vrijheid om binnen onze missies je werk zelf vorm te geven.",
+   "Deltares investeert ruim in de ontwikkeling van medewerkers. Het Deltares talenten ontwikkelingsprogramma (TOP) biedt de mogelijkheid een verscheidenheid aan maatwerk opleidingen te volgen ten behoeve van de eigen professionele groei. De TOP opleidingen zijn gericht op het vergroten van inzicht, en de ontwikkeling en versterking van kennis en vaardigheden. Voorbeelden zijn  projectmanagement, zelfleiderschap, feedback en time management.",
+   "Naast de opleidingen uit het TOP word je uitgenodigd om aan te geven op welke (inhoudelijke) vlakken jij wilt leren.",
+   "Solliciteren en onboarding",
+   "Sollicitatieprocedure",
+   "Stap 1",
+   "-  Je solliciteert door in de vacature op de solliciteer-direct knop te klikken. Je kunt dan meteen je cv en motivatiebrief of video uploaden. We streven ernaar om binnen twee weken na de sluitingsdatum een eerste reactie te geven.",
+   "Stap 2",
+   "- Als jouw motivatie en ervaring matchen nodigen we jou uit voor een eerste gesprek met collega's en het management van de afdeling. We voeren graag een open gesprek waar jij ons leert kennen en wij jou. Naast jouw inhoudelijke kennis zijn wij namelijk benieuwd of jij die enthousiaste professional bent die wij zoeken en of het klikt tussen ons.",
+   "Stap 3",
+   "- Een vervolggesprek met andere collega's uit het team en de HR Business partner.",
+   "Stap 4",
+   "- Is een mooie aanbieding!",
+   "Sollicitatietips",
+   "Hoe kun je je het beste voorbereiden op het sollicitatiegesprek? In het gesprek wordt aan je gevraagd waarom jij graag bij Deltares wilt komen werken.",
+   "Bedenk waarom jij blij wordt van de beschreven vacature.",
+   "Zoek je gesprekspartner(s) even op via LinkedIn en bekijk de website van Deltares om je te verdiepen. Of neem contact op met een medewerker van Deltares (als je toevallig al iemand kent) om informatie in te winnen.",
+   "Lees vacaturetekst nog eens goed door. Daarin staan inhoudelijke kennis en competenties beschreven die belangrijk zijn voor de functie. De kans is groot dat je tijdens het gesprek bevraagd wordt op de benoemde competenties.",
+   "Het sollicitatiegesprek is voor jou natuurlijk ook een belangrijk moment om extra informatie te krijgen over Deltares. Het stellen van vragen over de functie, het werken bij Deltares, het team etc. kunnen jou helpen om een completer beeld te vormen. Daarom adviseren wij om de vragen die jij hebt ook zeker te stellen tijdens het gesprek.",
+   "Wellicht de allerbelangrijkste tip is, wees jezelf! Heel veel succes tijdens het sollicitatiegesprek.",
+   "Een goede onboarding voor een vliegende start",
+   "We gunnen iedere nieuwe medewerker een vliegende start bij Deltares. We vinden het belangrijk dat je als nieuwe medewerker optimaal, met een positief gevoel en met veel betrokkenheid aan het werk gaat en voor een langere tijd met plezier bij Deltares blijft werken. De onboardingsperiode maakt onderdeel uit van deze vliegende start. Een inwerkprogramma, mentorbegeleiding, algemene introductiedag en intervisie zijn hier een onderdeel van.",
+   "Enabling Delta Life",
+   "Kennis is de kern",
+   "900",
+   "Medewerkers",
+   "60",
+   "Nationaliteiten",
+   "Job Alert",
+   "Geen passende vacature gevonden? Meld je hieronder aan voor onze Job Alert!",
+   "Categorie",
+   "Young Professionals",
+   "Professionals",
+   "Ondersteunende Professionals",
+   "Software development, data en ICT (young) professionals",
+   "Bericht mij",
+   "dagelijks",
+   "/",
+   "wekelijks",
+   "over nieuwe vacatures",
+   "Meld mij aan voor een job alert",
+   "Bedankt. Je ontvangt nu nieuwe vacatures.",
+   "Blijf op de hoogte",
+   "Schrijf je in voor ons online Deltalife Magazine",
+   "Kijk en luister",
+   "Podcasts",
+   "Webinars",
+   "Contact",
+   "Neem contact op",
+   "Blijf via social media op de hoogte van waar onze experts mee bezig zijn.",
+   "Voorwaarden en",
+   "certificering",
+   "Disclaimer",
+   "Privacyverklaring",
+   "Cookieverklaring",
+   "Powered by Emply",
+   "Login",
+   "Heb je gesolliciteerd op een baan of heb je een job alert aangemaakt? Log in om jouw voorkeuren te zien of te wijzigen.",
+   "Onjuiste inloggegevens",
+   "Login",
+   "Vergeten",
+   "Annuleren",
+   "Wachtwoord opvragen",
+   "Vul a.u.b. uw e-mail adres in indien u uw wachtwoord vergeten bent. We sturen u een e-mail met een link om een nieuw wachtwoord aan te maken. Deze link is 24 uur geldig.",
+   "Helaas kun je de link niet meer gebruiken om je wachtwoord te wijzigen. Mogelijk is de link verlopen of eerder gebruikt.",
+   "Vernieuw",
+   "Annuleren",
+   "Als het ingevoerde e-mailadres is gekoppeld aan een account, is er een e-mail verzonden met instructies om je wachtwoord opnieuw in te stellen.",
+   "Sluiten",
+   "We hebben een beveiligingscode naar uw e-mail verzonden.",
+   "Login",
+   "Vergeten",
+   "Annuleren",
+   "Maak een wachtwoord aan",
+   "Opslaan",
+   "Gegevens verwijderen?",
+   "Wanneer je op 'verwijderen' klikt, gaan alle gerelateerde gegevens verloren.",
+   "Verwijderen",
+   "Niet verwijderen",
+   "Fout",
+   "Onbekende fout",
+   "Sluiten"
+  ],
+  "label": []
+ },
+ "Deltares2": {
+  "status": 200,
+  "eind": "https://careers.deltares.nl/nl/vacatures",
+  "lengte": 230625,
+  "links": [
+   [
+    "https://careers.deltares.nl/",
+    ""
+   ],
+   [
+    "https://careers.deltares.nl/nl/homepagina",
+    "Homepagina"
+   ],
+   [
+    "https://careers.deltares.nl/nl/vacatures",
+    "Vacatures"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere",
+    "Carrière"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/young-professionals",
+    "Young Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/professionals",
+    "Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/software-data-en-ict-young-professionals",
+    "Software, Data en ICT (young) professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/carriere/ondersteunende-professionals",
+    "Ondersteunende Professionals"
+   ],
+   [
+    "https://careers.deltares.nl/nl/wat-is-jouw-reden",
+    "Wat is jouw reden?"
+   ],
+   [
+    "https://careers.deltares.nl/nl/deltares-als-werkgever",
+    "Deltares als werkgever"
+   ],
+   [
+    "https://careers.deltares.nl/nl/contact",
+    "Contact"
+   ],
+   [
+    "https://careers.deltares.nl/nl",
+    ""
+   ],
+   [
+    "https://careers.deltares.nl/en",
+    ""
+   ],
+   [
+    "javascript:void(0);",
+    "Login"
+   ],
+   [
+    "https://careers.deltares.nl/nl/profile",
+    "Mijn profiel"
+   ],
+   [
+    "https://careers.deltares.nl/nl/onboarding-profile",
+    "Mijn profiel"
+   ],
+   [
+    "javascript:void(0);",
+    "Young Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Ondersteunende Professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "Software development, data en ICT (young) professionals"
+   ],
+   [
+    "javascript:void(0);",
+    "dagelijks"
+   ],
+   [
+    "javascript:void(0);",
+    "wekelijks"
+   ],
+   [
+    "javascript:void(0);",
+    "Meld mij aan voor een job alert"
+   ],
+   [
+    "https://www.deltares.nl/deltalife-magazine",
+    "Schrijf je in voor ons online Deltalife Magazine"
+   ],
+   [
+    "https://www.deltares.nl/podcasts",
+    "Podcasts"
+   ],
+   [
+    "https://www.deltares.nl/webinars",
+    "Webinars"
+   ],
+   [
+    "https://careers.deltares.nl/en/contact",
+    "Neem contact op"
+   ],
+   [
+    "https://www.facebook.com/DeltaresNL/?ref=br_tf&rf=173687316024397",
+    ""
+   ],
+   [
+    "https://www.instagram.com/deltares/",
+    ""
+   ],
+   [
+    "https://www.youtube.com/channel/UCP8agZ8b-VvLTnAli09JYEg",
+    ""
+   ],
+   [
+    "https://nl.linkedin.com/company/deltares",
+    ""
+   ],
+   [
+    "https://www.deltares.nl/voorwaarden-en-certificering",
+    "Voorwaarden en certificering"
+   ],
+   [
+    "https://www.deltares.nl/disclaimer",
+    "Disclaimer"
+   ],
+   [
+    "https://www.deltares.nl/privacyverklaring",
+    "Privacyverklaring"
+   ],
+   [
+    "https://www.deltares.nl/cookieverklaring",
+    "Cookieverklaring"
+   ],
+   [
+    "https://emply.com",
+    "Powered by Emply"
+   ],
+   [
+    "javascript:void(0);",
+    "Vergeten"
+   ],
+   [
+    "javascript:void(0);",
+    "Annuleren"
+   ],
+   [
+    "javascript:void(0);",
+    "Vernieuw"
+   ],
+   [
+    "javascript:void(0);",
+    "Sluiten"
+   ],
+   [
+    "javascript:void(0);",
+    "Opslaan"
+   ],
+   [
+    "javascript:void(0);",
+    "Verwijderen"
+   ],
+   [
+    "javascript:void(0);",
+    "Niet verwijderen"
+   ]
+  ],
+  "tekst": [
+   "Vacatures - Werken bij Deltares",
+   "Homepagina",
+   "Vacatures",
+   "Carrière",
+   "Young Professionals",
+   "Professionals",
+   "Software, Data en ICT (young) professionals",
+   "Ondersteunende Professionals",
+   "Wat is jouw reden?",
+   "Deltares als werkgever",
+   "Contact",
+   "Login",
+   "Mijn profiel",
+   "Mijn profiel",
+   "Vacatures",
+   "We hebben op dit moment geen openstaande vacatures gevonden. Pas je filters aan of meld je aan voor onze job alert.",
+   "Job Alert",
+   "Meld je hieronder aan voor onze Job Alert en ontvang als eerste de nieuwste vacatures",
+   "Categorie",
+   "Young Professionals",
+   "Professionals",
+   "Ondersteunende Professionals",
+   "Software development, data en ICT (young) professionals",
+   "Bericht mij",
+   "dagelijks",
+   "/",
+   "wekelijks",
+   "over nieuwe vacatures",
+   "Meld mij aan voor een job alert",
+   "Bedankt. Je ontvangt nu nieuwe vacatures.",
+   "Blijf op de hoogte",
+   "Schrijf je in voor ons online Deltalife Magazine",
+   "Kijk en luister",
+   "Podcasts",
+   "Webinars",
+   "Contact",
+   "Neem contact op",
+   "Blijf via social media op de hoogte van waar onze experts mee bezig zijn.",
+   "Voorwaarden en",
+   "certificering",
+   "Disclaimer",
+   "Privacyverklaring",
+   "Cookieverklaring",
+   "Powered by Emply",
+   "Login",
+   "Heb je gesolliciteerd op een baan of heb je een job alert aangemaakt? Log in om jouw voorkeuren te zien of te wijzigen.",
+   "Onjuiste inloggegevens",
+   "Login",
+   "Vergeten",
+   "Annuleren",
+   "Wachtwoord opvragen",
+   "Vul a.u.b. uw e-mail adres in indien u uw wachtwoord vergeten bent. We sturen u een e-mail met een link om een nieuw wachtwoord aan te maken. Deze link is 24 uur geldig.",
+   "Helaas kun je de link niet meer gebruiken om je wachtwoord te wijzigen. Mogelijk is de link verlopen of eerder gebruikt.",
+   "Vernieuw",
+   "Annuleren",
+   "Als het ingevoerde e-mailadres is gekoppeld aan een account, is er een e-mail verzonden met instructies om je wachtwoord opnieuw in te stellen.",
+   "Sluiten",
+   "We hebben een beveiligingscode naar uw e-mail verzonden.",
+   "Login",
+   "Vergeten",
+   "Annuleren",
+   "Maak een wachtwoord aan",
+   "Opslaan",
+   "Gegevens verwijderen?",
+   "Wanneer je op 'verwijderen' klikt, gaan alle gerelateerde gegevens verloren.",
+   "Verwijderen",
+   "Niet verwijderen",
+   "Fout",
+   "Onbekende fout",
+   "Sluiten"
+  ],
+  "label": []
+ },
+ "Rathenau": {
+  "status": 200,
+  "eind": "https://www.rathenau.nl/nl/werken-bij",
+  "lengte": 68103,
+  "links": [
+   [
+    "https://www.rathenau.nl/nl/werken-bij#main-content",
+    "Overslaan en naar de inhoud gaan"
+   ],
+   [
+    "https://www.rathenau.nl/nl",
+    "Rathenau logo, naar de homepage"
+   ],
+   [
+    "https://www.rathenau.nl/nl/digitalisering",
+    "Digitalisering"
+   ],
+   [
+    "https://www.rathenau.nl/nl/klimaat",
+    "Klimaat"
+   ],
+   [
+    "https://www.rathenau.nl/nl/gezondheid",
+    "Gezondheid"
+   ],
+   [
+    "https://www.rathenau.nl/nl/kennis-en-innovatie-voor-maatschappelijke-opgaven",
+    "Kennis en innovatie voor maatschappelijke opgaven"
+   ],
+   [
+    "https://www.rathenau.nl/nl/werking-van-het-wetenschapssysteem",
+    "Werking van het wetenschapssysteem"
+   ],
+   [
+    "https://www.rathenau.nl/nl/kennisbank?type=report&tags=All&theme=All",
+    "Alle rapporten"
+   ],
+   [
+    "https://www.rathenau.nl/nl/kennisbank?type=article&tags=All&theme=All",
+    "Alle artikelen"
+   ],
+   [
+    "https://www.rathenau.nl/nl/kennisbank?type=message_to_parliament&tags=All&theme=All",
+    "Alle Berichten aan het parlement"
+   ],
+   [
+    "https://www.rathenau.nl/nl/kennisbank?type=podcast&tags=All&theme=All",
+    "Alle podcasts"
+   ],
+   [
+    "https://www.rathenau.nl/nl/wetenschap-cijfers",
+    "Wetenschap in cijfers"
+   ],
+   [
+    "https://www.rathenau.nl/nl/over-ons",
+    "Over ons"
+   ],
+   [
+    "https://www.rathenau.nl/nl/zoeken",
+    "Zoeken"
+   ],
+   [
+    "https://www.rathenau.nl/nl/werken-bij",
+    "Nederlands"
+   ],
+   [
+    "https://www.rathenau.nl/en/careers",
+    "English"
+   ],
+   [
+    "https://www.rathenau.nl/nl",
+    "Home"
+   ],
+   [
+    "https://vacatures.knaw.nl/job/Den-Haag-Stagiair-Dialoogprogramma-Digitale-Toekomst-Rathenau-Instituut/1355454555/",
+    "Stagiair Dialoogprogramma Digitale Toekomst"
+   ],
+   [
+    "https://www.universiteitenvannederland.nl/cao-nederlandse-universiteiten",
+    "CAO Nederlandse Universiteiten"
+   ],
+   [
+    "mailto:sollicitaties@rathenau.nl",
+    "sollicitaties@rathenau.nl"
+   ],
+   [
+    "tel:0703421542",
+    "Telefoonnummer: 070 34 21 5 42"
+   ],
+   [
+    "mailto:info@rathenau.nl",
+    "E-mailadres: info@rathenau.nl"
+   ],
+   [
+    "https://www.rathenau.nl/nl/agenda",
+    "Agenda"
+   ],
+   [
+    "https://www.rathenau.nl/nl/over-ons/wie-we-zijn/onze-medewerkers",
+    "Medewerkers"
+   ],
+   [
+    "https://www.rathenau.nl/nl/werken-bij",
+    "Vacatures"
+   ],
+   [
+    "https://www.rathenau.nl/nl/over-ons/contact",
+    "Contact"
+   ],
+   [
+    "https://www.rathenau.nl/nl/privacyverklaring",
+    "onze privacyverklaring"
+   ],
+   [
+    "https://social.edu.nl/@RathenauNL",
+    "Rathenau Mastodon"
+   ],
+   [
+    "https://nl.linkedin.com/company/rathenau-instituut",
+    "Rathenau LinkedIn"
+   ],
+   [
+    "https://www.instagram.com/rathenauinstituut/",
+    "Rathenau Instagram"
+   ],
+   [
+    "https://www.rathenau.nl/nl/privacyverklaring",
+    "Privacy"
+   ],
+   [
+    "https://www.rathenau.nl/nl/responsible-disclosure",
+    "Responsible Disclosure"
+   ],
+   [
+    "https://www.rathenau.nl/nl/wet-open-overheid",
+    "Informatie opvragen"
+   ],
+   [
+    "https://www.rathenau.nl/nl/werken-bij",
+    "Cookie-instellingen"
+   ]
+  ],
+  "tekst": [
+   "Werken bij | Rathenau Instituut",
+   "Overslaan en naar de inhoud gaan",
+   "Rathenau logo, naar de homepage",
+   "Hoofdmenu",
+   "Menu",
+   "Publicaties",
+   "Thema’s",
+   "Digitalisering",
+   "Klimaat",
+   "Gezondheid",
+   "Kennis en innovatie voor maatschappelijke opgaven",
+   "Werking van het wetenschapssysteem",
+   "Alle publicaties",
+   "Alle rapporten",
+   "Alle artikelen",
+   "Alle Berichten aan het parlement",
+   "Alle podcasts",
+   "Wetenschap in cijfers",
+   "Over ons",
+   "Zoeken",
+   "Nederlands",
+   "English",
+   "Home",
+   "Werken bij",
+   "Het Rathenau Instituut onderzoekt de impact van wetenschap, technologie en innovatie op de samenleving. We dragen bij aan goed geïnformeerde democratische besluitvorming, door kennis te delen en het politieke en maatschappelijk gesprek te stimuleren.",
+   "Actuele vacatures",
+   "Stagiair Dialoogprogramma Digitale Toekomst",
+   "Bij ons werk je aan kennis die ertoe doet",
+   "Wie bij ons werkt, kiest voor maatschappelijke betekenis. Onze collega’s zijn nieuwsgierig, betrokken en gedreven om ingewikkelde vraagstukken begrijpelijk te maken voor politiek, media en publiek.",
+   "Of je nu onderzoek doet, communicatie verzorgt of beleid ondersteunt: samen werken we aan kennis die bijdraagt aan een goed geïnformeerde samenleving en politiek.",
+   "Onze werkcultuur",
+   "We zijn een collegiale organisatie van ongeveer 60 professionals met een brede maatschappelijke blik. We werken interdisciplinair en in teams. Er is ruimte voor reflectie, uitwisseling en plezier.",
+   "Twee keer per week lunchen we gezamenlijk (facultatief), er zijn lunchlezingen en seminars met inspirerende sprekers, en ieder jaar organiseren we twee personeelsuitjes.",
+   "Ook kun je in verschillende werkgroepen meedenken over beleid, meedoen aan de boekenclub of gewoon een potje tafeltennissen met collega’s. Daarnaast is er een actieve medezeggenschap: een vertegenwoordiging van medewerkers die de belangen van collega’s behartigt en bijdraagt aan gewenste organisatieontwikkelingen.",
+   "We waarderen diversiteit in perspectieven en werkstijlen, want juist verschillende blikken maken ons werk sterker en relevanter.",
+   "Diversiteit en inclusie",
+   "We willen een organisatie zijn waar iedereen zich welkom voelt en zichzelf kan zijn. De werkgroep Diversiteit & Inclusie stimuleert gesprekken, organiseert activiteiten en adviseert over beleid.",
+   "Samen werken we aan een diverse, veilige en inspirerende werkomgeving waarin alle stemmen worden gehoord.",
+   "Het Rathenau Instituut valt beheersmatig onder de Koninklijke Nederlandse Akademie van Wetenschappen (KNAW), maar werkt inhoudelijk onafhankelijk en heeft een eigen bestuur. Dankzij deze verbinding profiteren we van de brede kennis en voorzieningen van de KNAW, zoals het diversiteits- en inclusiebeleid en gezamenlijke opleidingsmogelijkheden.",
+   "Arbeidsvoorwaarden",
+   "We bieden een veelzijdig en flexibel arbeidsvoorwaardenpakket. Naast een aantrekkelijk salaris en regelingen conform de",
+   "CAO Nederlandse Universiteiten",
+   ", is er een aanvullend arbeidsvoorwaardenpakket. Dit pakket voorziet in de verschillende behoeften die je als medewerker kunt hebben, afhankelijk van je levensfase en/of loopbaanambities. Hieronder vind je een aantal mogelijkheden:",
+   "Flexibel werken",
+   "Een goede balans tussen werk en privé vinden wij noodzakelijk voor duurzame inzetbaarheid. Er zijn diverse mogelijkheden om flexibel te werken, door onder andere:",
+   "Gedeeltelijk thuiswerken.",
+   "Gedeeltelijk) betaald ouderschapsverlof.",
+   "De mogelijkheid om vakantie te sparen voor een sabbatical.",
+   "Meer werken voor extra vakantiedagen.",
+   "Vitaliteitsregeling: deels doorbetaald 1 of 2 dagen minder werken voor medewerkers die de AOW-gerechtigde leeftijd naderen.",
+   "Pensioensopbouw",
+   "Als je in dienst komt bij het Rathenau Instituut bouw je pensioen op. Je pensioen is ondergebracht bij Algemeen Burgerlijk Pensioenfonds (ABP). De premie hiervoor wordt voor 2/3e betaald.",
+   "Keuzemodel arbeidsvoorwaarden",
+   "Via het",
+   "Keuzemodel Arbeidsvoorwaarden",
+   "kun je een deel van jouw arbeidsvoorwaarden flexibel inzetten. Je kunt arbeidsvoorwaarden tegen elkaar uitruilen, bijvoorbeeld door bruto salaris in te zetten voor een bijdrage in de aanschaf van een fiets of in de kosten van een sportabonnement.",
+   "Persoonlijke ontwikkeling",
+   "Je krijgt de ruimte en middelen om aan je loopbaan te werken door middel van een uitgebreid intern opleidingsaanbod en een opleidingsbudget. Werken bij ons betekent werken in een omgeving die stimuleert, uitdaagt en inspireert.",
+   "Kom werken bij ons",
+   "Herken je je in onze missie en waarden? Bekijk onze openstaande vacatures bovenaan deze pagina of stuur een open sollicitatie naar",
+   "sollicitaties@rathenau.nl",
+   "Voetnoten",
+   "Footer-menu",
+   "Rathenau logo, naar de homepage",
+   "Contactinformatie",
+   "Anna van Saksenlaan 51",
+   "2593 HW Den Haag",
+   "Telefoonnummer:",
+   "070 34 21 5 42",
+   "E-mailadres:",
+   "info@rathenau.nl",
+   "Paginanavigatie",
+   "Agenda",
+   "Over ons",
+   "Medewerkers",
+   "Vacatures",
+   "Contact",
+   "Meld u aan voor onze nieuwsbrief",
+   "Maandelijks een overzicht ontvangen van ons laatste nieuws? Laat dan uw mailadres achter.",
+   "JavaScript moet ingeschakeld zijn om dit formulier te kunnen gebruiken.",
+   "Aanmelden",
+   "Aanmelden",
+   "Lees in",
+   "onze privacyverklaring",
+   "hoe wij deze gegevens verwerken.",
+   "Sociale media",
+   "Rathenau Mastodon",
+   "Rathenau LinkedIn",
+   "Rathenau Instagram",
+   "Juridische informatie",
+   "Privacy",
+   "Responsible Disclosure",
+   "Informatie opvragen",
+   "Cookie-instellingen"
+  ],
+  "label": []
+ },
+ "TenneT": {
+  "status": 200,
+  "eind": "https://careers.tennet.eu/nl_NL/careers/SearchJobs",
+  "lengte": 111154,
+  "links": [
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs#main",
+    "Ga naar inhoud"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers",
+    "TenneT"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs",
+    ""
+   ],
+   [
+    "https://karriere.tennet.eu/",
+    "Career site (DE)"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/",
+    "Career site (NL)"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs",
+    "Search Jobs"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/RecommendationMethods",
+    "Krijg aanbevelingen"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/AccountCreate",
+    "Job alert"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/Login",
+    "Login"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs",
+    "Nederlands"
+   ],
+   [
+    "https://careers.tennet.eu/de_DE/careers/SearchJobs",
+    "Deutsch"
+   ],
+   [
+    "https://careers.tennet.eu/en_US/careers/SearchJobs",
+    "English"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs",
+    "Sorteren op"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5179988&jobId=119219",
+    "Projectmanager Omgevingsmanagement & Vergunningen - Kop van "
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=119219",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5179988&jobId=119219",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5179990&jobId=119221",
+    "Omgevingsmanager Offshore - Noordzeekanaalgebied"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=119221",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5179990&jobId=119221",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4340101&jobId=115113",
+    "Projectontwikkelaar"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=115113",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4340101&jobId=115113",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4884291&jobId=118062",
+    "Werkstudent Logistik & Prozessoptimierung (m/w/d)"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=118062",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4884291&jobId=118062",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5252375&jobId=119313",
+    "Technicus Hoogspanningsstations"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=119313",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=5252375&jobId=119313",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4980298&jobId=118901",
+    "Offshore Maintenance Buyer"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/ApplicationMethods?jobId=118901",
+    "Solliciteren"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/JobDetail?entityId=4980298&jobId=118901",
+    "Bekijk vacature"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=6",
+    "2"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=12",
+    "3"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=18",
+    "4"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=24",
+    "5"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=30",
+    "6"
+   ],
+   [
+    "https://careers.tennet.eu/nl_NL/careers/SearchJobs/?jobRecordsPerPage=6&jobOffset=6",
+    "Volgende >>"
+   ],
+   [
+    "https://www.tennet.eu/disclaimer",
+    "Algemene voorwaarden"
+   ],
+   [
+    "https://www.tennet.eu/nl/privacy-verklaring-ats-avature",
+    "Privacybeleid"
+   ],
+   [
+    "https://www.tennet.eu/nl/nieuws",
+    "Blijf op de hoogte"
+   ],
+   [
+    "https://www.linkedin.com/company/tennet-germany/posts/?feedView=all",
+    ""
+   ],
+   [
+    "https://www.youtube.com/@TenneTGermany",
+    ""
+   ],
+   [
+    "https://www.facebook.com/TenneTGermany/?locale=de_DE",
+    ""
+   ],
+   [
+    "https://www.instagram.com/tennet_germany/",
+    ""
+   ],
+   [
+    "https://x.com/TenneT_Germany",
+    ""
+   ],
+   [
+    "https://www.kununu.com/de/tennet-deutschland",
+    ""
+   ]
+  ],
+  "tekst": [
+   "Job zoeken | TenneT",
+   "Ga naar inhoud",
+   "TenneT",
+   "Career site (DE)",
+   "Career site (NL)",
+   "Search Jobs",
+   "Krijg aanbevelingen",
+   "Job alert",
+   "Login",
+   "Nederlands",
+   "Deutsch",
+   "English",
+   "Nederlands",
+   "Filter vacatures op",
+   "Filter vacatures op",
+   "Zoekwoorden",
+   "Vakgebied",
+   "Vacature land/regio",
+   "Vacature locatie",
+   "Werkervaring",
+   "Selecteer een optie",
+   "Jonge professionals/afgestudeerden",
+   "Leerlingstelsel",
+   "Management level",
+   "professionals",
+   "Stagiair",
+   "Werkplaats",
+   "Selecteer een optie",
+   "Hybrid",
+   "Offshore",
+   "On-site",
+   "Zoeken",
+   "1-6",
+   "van 125",
+   "resultaten",
+   "Sorteren op",
+   "Naam",
+   "Publicatiedatum",
+   "Stad",
+   "Provincie",
+   "Land",
+   "Projectmanager Omgevingsmanagement & Vergunningen - Kop van Noord-Holland",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.816",
+   "-",
+   "11.156",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.816",
+   "-",
+   "11.156",
+   "Hoe houd jij Nederland aan?",
+   "Als Projectmanager Omgevingsmanagement & Vergunningen ben je verantwoordelijk voor de ruimtelijke inpassing...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "Omgevingsmanager Offshore - Noordzeekanaalgebied",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.276",
+   "-",
+   "8.443",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.276",
+   "-",
+   "8.443",
+   "Als Omgevingsmanager ben je verantwoordelijk voor een goede relatie met de omgeving in het Noordzeekanaalgebied waarin het project wordt...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "Projectontwikkelaar",
+   "Arnhem",
+   "Vast",
+   "4.816",
+   "-",
+   "9.472",
+   "Arnhem",
+   "Vast",
+   "4.816",
+   "-",
+   "9.472",
+   "De regio Greenfield Middle van TenneT is verantwoordelijk voor de onshore (nieuwbouw)projecten in Nederland voor de provincies Utrecht, Flevoland...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "Werkstudent Logistik & Prozessoptimierung (m/w/d)",
+   "Hannover",
+   "Tijdelijk",
+   "707",
+   "-",
+   "2.616",
+   "Hannover",
+   "Tijdelijk",
+   "707",
+   "-",
+   "2.616",
+   "Prozessoptimierung & Digitalisierung: Du unterstützt bei der Analyse und Optimierung bestehender Logistikprozesse und wirkst bei der...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "Technicus Hoogspanningsstations",
+   "Gouda",
+   "Vast",
+   "3.499",
+   "-",
+   "5.627",
+   "Gouda",
+   "Vast",
+   "3.499",
+   "-",
+   "5.627",
+   "Als Technicus Hoogspanningsstations voer je onderhouds-, storings- en inspectiewerkzaamheden uit aan onze hoogspanningsinstallaties. Je werkt samen...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "Offshore Maintenance Buyer",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.276",
+   "-",
+   "8.443",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4.276",
+   "-",
+   "8.443",
+   "How will you keep the Netherlands powered?As an Offshore Maintenance Buyer, you help purchase the services and materials needed to maintain our...",
+   "Solliciteren",
+   "Bekijk vacature",
+   "1-6",
+   "van 125",
+   "resultaten",
+   "Pagina",
+   "1",
+   "2",
+   "3",
+   "4",
+   "5",
+   "6",
+   "Volgende >>",
+   "Copyright © 2024",
+   "Algemene voorwaarden",
+   "|",
+   "Privacybeleid",
+   "|",
+   "Blijf op de hoogte"
+  ],
+  "label": []
+ },
+ "TenneT-NL": {
+  "status": 200,
+  "eind": "https://www.werkenbijtennet.nl/nl",
+  "lengte": 155434,
+  "links": [
+   [
+    "https://www.werkenbijtennet.nl/vacatures",
+    "Bekijk alle vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/ontdek-tennet",
+    "Ontdek TenneT"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/engineering",
+    "Engineering Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/it-en-data",
+    "IT en Data Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/techniek",
+    "Techniek Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/offshore",
+    "Offshore Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/projectmanagement",
+    "Projectmanagement Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/adviseurs",
+    "Adviseurs Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/corporate",
+    "Corporate Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/stage-en-traineeships",
+    "Stage en traineeships Ontdek vakgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden",
+    "Bekijk onze vakgebieden"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/115113",
+    "30-Nov-2026 Projectontwikkelaar Arnhem MCE Vast 4816 - 9472 "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/119219",
+    "30-Nov-2026 Projectmanager Omgevingsmanagement & Vergunninge"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/119221",
+    "30-Nov-2026 Omgevingsmanager Offshore - Noordzeekanaalgebied"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/118901",
+    "27-Nov-2026 Offshore Maintenance Buyer Arnhem Rijnpoort Vast"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/119313",
+    "27-Nov-2026 Technicus Hoogspanningsstations Gouda Vast 3499 "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures/110841",
+    "26-Nov-2026 Stage Bedrijfskunde/ Communicatie: Vangnet Hooge"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures",
+    "Bekijk alle gerelateerde vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/ontdek-tennet",
+    "Ontdek TenneT Leuk dat je ons wilt leren kennen. We stellen "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/verhalen",
+    "Ervaringsverhalen Wie kan jou beter vertellen hoe het is om "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/arbeidsvoorwaarden",
+    "Een pakket dat bij jou past Meer vrije tijd, sporten, ouders"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/vakgebieden/stage-en-traineeships",
+    "Als student aan de slag Studeer je nog of ben je net klaar m"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/sollicitatieproces",
+    "Solliciteren? Dit kun je verwachten Check van stap tot stap "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/ontdek-tennet/principes-cultuur",
+    "TenneT als werkgever Nederland aan. Door moed, eigenaarschap"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/job-alert",
+    "Naar de job alert"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/verhalen/joris-maakt-netuitbreidingen-mogelijk",
+    "Joris maakt netuitbreidingen mogelijk Wat begon als een tijd"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/verhalen/zhili-kreeg-de-kans-om-haar-ambitie-waar-te-maken",
+    "Zhili kreeg de kans om haar ambitie waar te maken Wat begon "
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/verhalen/metin-houdt-van-techniek-de-praktijk",
+    "Metin houdt van techniek in de praktijk Van elektricien naar"
+   ],
+   [
+    "https://www.tennet.eu/",
+    "Bezoek Tennet.eu"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nieuws",
+    "Nieuws"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/",
+    ""
+   ],
+   [
+    "https://www.werkenbijtennet.nl/vacancies",
+    "Vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures",
+    "Vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures",
+    "Alle vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/sollicitatieproces",
+    "Sollicitatieproces"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/interim-opdrachten",
+    "Interim opdrachten"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/job-alert",
+    "Job alert"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/vakgebieden",
+    "Vakgebieden"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/corporate-management",
+    "Management & leiderschap"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/it-en-data",
+    "IT"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/engineering",
+    "Engineering"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/projectmanagement",
+    "Projectmanagement"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/adviseurs",
+    "Adviseurs"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/techniek",
+    "(Elektro) Techniek"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/offshore",
+    "Offshore"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/corporate",
+    "Corporate"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/stage-en-traineeships",
+    "Stages & traineeships"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/stages-en-afstuderen",
+    "Stages en afstuderen"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/werkstudenten",
+    "Studenten bijbaan"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/international-traineeship",
+    "International Traineeship"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vakgebieden/spatial-planning-program",
+    "Spatial Planning Program"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/verhalen",
+    "Verhalen"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/verhalen",
+    "Verhalen van onze mensen"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nieuws",
+    "Werken in de energietransitie"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/ontdek-tennet",
+    "Wat we doen"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/ontdek-tennet/principes-cultuur",
+    "Wie we zijn"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/arbeidsvoorwaarden",
+    "Wat je ervoor krijgt"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/contact",
+    "Contact"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/contact/veelgestelde-vragen",
+    "Veelgestelde vragen"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl",
+    "Meer over TenneT"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/expertises",
+    "Vakgebieden"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/arbeidsvoorwaarden",
+    "Arbeidsvoorwaarden"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nieuws",
+    "Nieuws en artikelen"
+   ],
+   [
+    "https://www.tennet.eu/",
+    "tennet.eu"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/vacatures",
+    "Bekijk alle vacatures"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/privacy-en-gegevensbescherming",
+    "Privacy"
+   ],
+   [
+    "https://www.werkenbijtennet.nl/nl/disclaimer",
+    "Disclaimer"
+   ]
+  ],
+  "tekst": [
+   "Homepage",
+   "Ga jij",
+   "aan",
+   "op een baan die heel Nederland energie geeft?",
+   "Bekijk alle vacatures",
+   "Ontdek TenneT",
+   "Engineering",
+   "Ontdek vakgebied",
+   "IT en Data",
+   "Ontdek vakgebied",
+   "Techniek",
+   "Ontdek vakgebied",
+   "Offshore",
+   "Ontdek vakgebied",
+   "Projectmanagement",
+   "Ontdek vakgebied",
+   "Adviseurs",
+   "Ontdek vakgebied",
+   "Corporate",
+   "Ontdek vakgebied",
+   "Stage en traineeships",
+   "Ontdek vakgebied",
+   "Nederland aan. Samen met jou",
+   "Werken bij TenneT betekent bijdragen aan de energietransitie. Of je nu engineer, projectmanager, IT-specialist of technicus bent: jouw werk heeft direct impact op Nederland. Samen zorgen we voor uitbreiding van het elektriciteitsnet, nieuwe verbindingen en innovatieve hoogspanningsstations. Welke rol pak jij?",
+   "Bekijk onze vakgebieden",
+   "Vacatures die Nederland aan houden",
+   "30-Nov-2026",
+   "Projectontwikkelaar",
+   "Arnhem MCE",
+   "Vast",
+   "4816 - 9472",
+   "Medewerker",
+   "30-Nov-2026",
+   "Projectmanager Omgevingsmanagement & Vergunningen - Kop van Noord-Holland",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4816 - 11156",
+   "Medewerker",
+   "30-Nov-2026",
+   "Omgevingsmanager Offshore - Noordzeekanaalgebied",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4276 - 8443",
+   "Medewerker",
+   "27-Nov-2026",
+   "Offshore Maintenance Buyer",
+   "Arnhem Rijnpoort",
+   "Vast",
+   "4276 - 8443",
+   "Medewerker",
+   "27-Nov-2026",
+   "Technicus Hoogspanningsstations",
+   "Gouda",
+   "Vast",
+   "3499 - 5627",
+   "Medewerker",
+   "26-Nov-2026",
+   "Stage Bedrijfskunde/ Communicatie: Vangnet",
+   "Hoogeveen",
+   "Tijdelijk",
+   "400 - 400",
+   "Stage",
+   "Bekijk alle gerelateerde vacatures",
+   "Klaar voor jouw nieuwe carrière?",
+   "Ontdek TenneT",
+   "Leuk dat je ons wilt leren kennen. We stellen ons graag aan je voor. Benieuwd naar TenneT? Lees meer over ons.",
+   "Ervaringsverhalen",
+   "Wie kan jou beter vertellen hoe het is om bij ons te werken dan een nieuwe collega? Bekijk alle verhalen.",
+   "Een pakket dat bij jou past",
+   "Meer vrije tijd, sporten, ouderschapsverlof. Kies de voorwaarden die bij jou passen. Lekker flexibel. Naar alle arbeidsvoorwaarden.",
+   "Als student aan de slag",
+   "Studeer je nog of ben je net klaar met je studie? Jouw toekomst krijgt een kickstart bij TenneT. Bekijk alle mogelijkheden.",
+   "Solliciteren? Dit kun je verwachten",
+   "Check van stap tot stap hoe jouw sollicitatietraject loopt. Zo weet je direct waar je aan toe bent. Bekijk het volledige proces.",
+   "TenneT als werkgever",
+   "Nederland aan. Door moed, eigenaarschap en verbinding. Lees hier waar we voor staan.",
+   "Als eerste op de hoogte van nieuwe vacatures",
+   "Als eerste op de hoogte van nieuwe vacatures",
+   "Sta jij klaar om Nederland aan te zetten, maar is er nu geen vacature die écht bij je past? Maak een job alert aan we geven je een seintje als er wel een passende vacature is. Zo ben je als eerste op de hoogte.",
+   "Naar de job alert",
+   "Collega's aan het woord",
+   "Joris",
+   "maakt netuitbreidingen mogelijk",
+   "Wat begon als een tijdelijke opdracht groeide uit tot een vaste plek. Nu maakt Joris grote netuitbreidingen mogelijk.",
+   "Verder lezen",
+   "Zhili",
+   "kreeg de kans om haar ambitie waar te maken",
+   "Wat begon als projectcoördinator groeide binnen een paar maanden uit tot een rol als strategic planner.",
+   "Verder lezen",
+   "Metin",
+   "houdt van techniek in de praktijk",
+   "Van elektricien naar technicus onderstations. Metin grijpt elke kans aan om te leren en door te groeien.",
+   "Verder lezen",
+   "Bezoek Tennet.eu",
+   "Nieuws",
+   "Taal",
+   "Bezoek Tennet.eu",
+   "Vacatures",
+   "Menu",
+   "Werken bij",
+   "Vacatures",
+   "Terug naar overzicht",
+   "Vacatures",
+   "Alle vacatures",
+   "Sollicitatieproces",
+   "Interim opdrachten",
+   "Job alert",
+   "Vakgebieden",
+   "Terug naar overzicht",
+   "Vakgebieden",
+   "Management & leiderschap",
+   "IT",
+   "Engineering",
+   "Projectmanagement",
+   "Adviseurs",
+   "(Elektro) Techniek",
+   "Offshore",
+   "Corporate",
+   "Stages & traineeships",
+   "Terug naar overzicht",
+   "Stages & traineeships",
+   "Stages en afstuderen",
+   "Studenten bijbaan",
+   "International Traineeship",
+   "Spatial Planning Program",
+   "Verhalen",
+   "Terug naar overzicht",
+   "Verhalen",
+   "Verhalen van onze mensen",
+   "Werken in de energietransitie",
+   "Ontdek TenneT",
+   "Terug naar overzicht",
+   "Ontdek TenneT",
+   "Wat we doen",
+   "Wie we zijn",
+   "Wat je ervoor krijgt",
+   "Contact",
+   "Terug naar overzicht",
+   "Contact",
+   "Contact",
+   "Veelgestelde vragen",
+   "Vacatures",
+   "Over TenneT",
+   "Meer over TenneT",
+   "Direct naar",
+   "Direct naar",
+   "Vakgebieden",
+   "Job alert",
+   "Arbeidsvoorwaarden",
+   "Nieuws en artikelen",
+   "Contact",
+   "tennet.eu",
+   "Vacancies",
+   "Vacatures",
+   "Bekijk alle vacatures",
+   "Privacy",
+   "Disclaimer",
+   "Contact"
+  ],
+  "label": []
+ },
+ "EPO": {
+  "status": 200,
+  "eind": "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
+  "lengte": 60380,
+  "links": [
+   [
+    "https://jobs.epo.org/content/Privacy-policy/?locale=en_GB",
+    "Click for more information."
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc#content",
+    "Skip to main content"
+   ],
+   [
+    "https://jobs.epo.org/",
+    "Careers home page"
+   ],
+   [
+    "https://jobs.epo.org/search/?createNewAlert=false&q=&optionsFacetsDD_department=&optionsFacetsDD_customfield1=",
+    "Job opportunities"
+   ],
+   [
+    "https://jobs.epo.org/content/WhyEPO/?locale=en_GB",
+    "Why the EPO?"
+   ],
+   [
+    "https://jobs.epo.org/content/Work-at-the-EPO/?locale=en_GB",
+    "Our areas of work"
+   ],
+   [
+    "https://jobs.epo.org/lp/Young%20Professionals/6ae54d8120979c26/",
+    "Young Professionals Programme"
+   ],
+   [
+    "https://jobs.epo.org/content/AboutRecruitment/?locale=en_GB",
+    "Our recruitment process"
+   ],
+   [
+    "https://jobs.epo.org/content/AttractiveLocations/?locale=en_GB",
+    "Our attractive locations"
+   ],
+   [
+    "https://jobs.epo.org/content/JobFairs/?locale=en_GB",
+    "Meet us"
+   ],
+   [
+    "https://jobs.epo.org/content/Diversity-and-Inclusion/?locale=en_GB",
+    "Diversity and Inclusion"
+   ],
+   [
+    "https://jobs.epo.org/content/Life-at-EPO/?locale=en_GB",
+    "Life at EPO"
+   ],
+   [
+    "http://www.epo.org/",
+    "EPO website"
+   ],
+   [
+    "https://jobs.epo.org/Internal/",
+    "Internal talent marketplace"
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
+    ""
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
+    "EN"
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc&locale=de_DE",
+    "Deutsch"
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc&locale=en_GB",
+    "English"
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc&locale=fr_FR",
+    "Français"
+   ],
+   [
+    "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc",
+    "🡲 View profile"
+   ],
+   [
+    "javascript:;",
+    "Employee Login"
+   ],
+   [
+    "https://www.epo.org/footer/terms.html",
+    "Terms of use"
+   ],
+   [
+    "https://www.epo.org/footer/legal-notice.html",
+    "Legal notice"
+   ],
+   [
+    "https://www.epo.org/about-us/office/data-protection-and-privacy.html",
+    "Privacy policy"
+   ],
+   [
+    "http://www.epo.org/index.html",
+    "EPO website"
+   ],
+   [
+    "https://jobs.epo.org/content/FAQ/?locale=en_GB",
+    "FAQ"
+   ],
+   [
+    "mailto:jobinfo@epo.org",
+    "jobinfo@epo.org​"
+   ],
+   [
+    "https://www.linkedin.com/groups/4109452",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.facebook.com/epojobs",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.instagram.com/europeanpatentoffice/",
+    "Opens in a new tab."
+   ],
+   [
+    "https://twitter.com/EPOjobs",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.youtube.com/user/EPOfilms",
+    "Opens in a new tab."
+   ]
+  ],
+  "tekst": [
+   "Careers at the EPO",
+   "We use cookies",
+   "on our website to support technical features that enhance your user experience. We also use analytics.",
+   "Click for more information.",
+   "Accept",
+   "Close",
+   "Skip to main content",
+   "Careers home page",
+   "Job opportunities",
+   "Why the EPO?",
+   "Our areas of work",
+   "Young Professionals Programme",
+   "Our recruitment process",
+   "Our attractive locations",
+   "Meet us",
+   "Diversity and Inclusion",
+   "Life at EPO",
+   "EPO website",
+   "Internal talent marketplace",
+   "Show jobs",
+   "Careers home page",
+   "Job opportunities",
+   "Why the EPO?",
+   "Our areas of work",
+   "Young Professionals Programme",
+   "Our recruitment process",
+   "Our attractive locations",
+   "Meet us",
+   "Diversity and Inclusion",
+   "Life at EPO",
+   "EPO website",
+   "Internal talent marketplace",
+   "EN",
+   "Deutsch",
+   "English",
+   "Français",
+   "🡲 View profile",
+   "Employee Login",
+   "Show jobs",
+   "Terms of use",
+   "Legal notice",
+   "Privacy policy",
+   "EPO website",
+   "FAQ",
+   "jobinfo@epo.org​",
+   "Opens in a new tab.",
+   "Opens in a new tab.",
+   "Opens in a new tab.",
+   "Opens in a new tab.",
+   "Opens in a new tab.",
+   "© 2018-2025 European Patent Organisation"
+  ],
+  "label": []
+ },
+ "F4E": {
+  "status": 200,
+  "eind": "https://fusionforenergy.europa.eu/vacancies/",
+  "lengte": 100442,
+  "links": [
+   [
+    "https://fusionforenergy.europa.eu",
+    "Bringing the Power of the Sun to Earth"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "About F4E"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/our-mission-values/",
+    "Our Mission & Values"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "Governance & Committees"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/",
+    "Governance & Committees"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/governing-board/",
+    "Governing Board"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/bureau/",
+    "Bureau"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/administration-management-committee/",
+    "Administration & Management Committee"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/procurement-contracts-committee/",
+    "Procurement & Contracts Committee"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/technical-advisory-panel/",
+    "Technical Advisory Panel"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/governance-committees/audit-committee/",
+    "Audit Committee"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/who-we-are/",
+    "Who we are"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "Career Opportunities"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/working-at-f4e/",
+    "Working at F4E"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "Vacancies"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/call-for-expression-of-interest/",
+    "Call For Expression of Interest"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/seconded-national-experts-snes/",
+    "Seconded National Experts (SNEs)"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/traineeships/",
+    "Traineeships"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/working-for-iter-io/",
+    "Working for ITER International Organization"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/iter-project-associate-scheme/",
+    "ITER Project Associate Scheme"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/working-as-an-expert/",
+    "Working as an Expert"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/other-eu-institutions/",
+    "Other EU Institutions"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/key-reference-documents/",
+    "Key Reference Documents"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "Fusion"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/what-is-fusion/",
+    "What is Fusion"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/merits-of-fusion-energy/",
+    "Merits of fusion energy"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/developing-fusion/",
+    "Developing Fusion"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "ITER"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/iter/",
+    "ITER"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/the-device/",
+    "The Device"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/iter-the-story-so-far/",
+    "The story so far"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "More Projects"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/broader-approach/",
+    "Broader Approach"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/ifmif-dones/",
+    "IFMIF-DONES"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/discover-the-benefits-of-fusion-for-europe/",
+    "Benefits for Europe"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/get-involved/",
+    "Get Involved"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    "News & Media"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/news/",
+    "News"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/press-releases/",
+    "Press Releases"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/publications/",
+    "Publications"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/reports/",
+    "Reports"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies-completed-cancelled/",
+    "Completed and Cancelled Selections"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/valid-reserve-list/",
+    "Valid Reserve Lists"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/wp-content/uploads/2025/04/Guide-F4E-Vacancies.pdf",
+    "e-Recruitment Guide"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/wp-content/uploads/2022/07/PN_Selections_Internal_Mobility_Job_Rotation2LLAH6.pdf",
+    "Privacy Notice regarding Selections"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/careers/documents/Appeal%20and%20Complaint%20procedures.pdf",
+    "Appeal and Complaint Procedures"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/careers/documents/Annex_to_the_VNrevised.pdf",
+    "Guide for Applicants"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/vacancies/",
+    ""
+   ],
+   [
+    "https://fusionforenergy.europa.eu/working-for-iter-io/",
+    "Working for ITER IO"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/get-involved/",
+    "Get involved"
+   ],
+   [
+    "https://facebook.com/fusionforenergy/",
+    ""
+   ],
+   [
+    "https://twitter.com/fusionforenergy",
+    ""
+   ],
+   [
+    "https://www.linkedin.com/company/fusion-for-energy",
+    ""
+   ],
+   [
+    "https://www.flickr.com/photos/fusionforenergy",
+    ""
+   ],
+   [
+    "https://www.youtube.com/user/fusionforenergy",
+    ""
+   ],
+   [
+    "https://www.instagram.com/fusion4energy/",
+    ""
+   ],
+   [
+    "mailto:info@f4e.europa.eu",
+    "info@f4e.europa.eu"
+   ],
+   [
+    "https://us2.list-manage.com/subscribe?u=3edb1f49564f5a28973ac8ed7&id=0c01b40d2e",
+    "Subscribe to F4E Newsletter"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/terms-conditions/",
+    "Terms & Conditions"
+   ],
+   [
+    "https://fusionforenergy.europa.eu/privacy-policy/",
+    "Privacy Policy"
+   ],
+   [
+    "https://f4enet.f4eda.local/",
+    "Intranet"
+   ],
+   [
+    "https://www.coe.int/en/web/common-european-framework-reference-languages/table-1-cefr-3.3-common-reference-levels-global-scale",
+    "( CEFR )"
+   ]
+  ],
+  "tekst": [
+   "Vacancies - Fusion for Energy",
+   "Bringing",
+   "the Power",
+   "of the Sun",
+   "to Earth",
+   "About F4E",
+   "Our Mission & Values",
+   "Governance & Committees",
+   "Governance & Committees",
+   "Governing Board",
+   "Bureau",
+   "Administration & Management Committee",
+   "Procurement & Contracts Committee",
+   "Technical Advisory Panel",
+   "Audit Committee",
+   "Who we are",
+   "Career Opportunities",
+   "Working at F4E",
+   "Vacancies",
+   "Call For Expression of Interest",
+   "Seconded National Experts (SNEs)",
+   "Traineeships",
+   "Working for ITER International Organization",
+   "ITER Project Associate Scheme",
+   "Working as an Expert",
+   "Other EU Institutions",
+   "Key Reference Documents",
+   "Fusion",
+   "What is Fusion",
+   "Merits of fusion energy",
+   "Developing Fusion",
+   "ITER",
+   "ITER",
+   "The Device",
+   "The story so far",
+   "More Projects",
+   "Broader Approach",
+   "IFMIF-DONES",
+   "Benefits for Europe",
+   "Get Involved",
+   "News & Media",
+   "News",
+   "Press Releases",
+   "Publications",
+   "Reports",
+   "Quick Links",
+   "Job Vacancies",
+   "Put the energy into your future career!",
+   "Apply for a vacancy at Fusion for Energy!",
+   "Links of interest",
+   "Completed and Cancelled Selections",
+   "Valid Reserve Lists",
+   "Open vacancies",
+   "New vacant positions recently published are listed below.",
+   "Fusion for Energy (F4E) has improved its selection process with the introduction of a new e-recruitment platform. If you have previously applied for an F4E position, you will now need to create a new user account and provide their information of the position on the platform, along with submitting the CV and motivation letter.",
+   "Before applying, please read carefully the instructions in the",
+   "e-Recruitment Guide",
+   "The F4E e-recruitment application tool is the only acceptable means of sending in job applications unless a different procedure is explicitly mentioned.",
+   "The online application process starts by clicking âCLICK TO APPLYâ next to a vacancy of your interest. You must create an F4E e-recruitment account by filling in the required information (fields marked with an asterisk are mandatory). In case you already have an e-recruitment profile in the new platform, you just need to enter the credentials to sign in and proceed.",
+   "After successfully submitting the application electronically, a confirmation message will appear on the screen and an email will be sent confirming the selection for which the application has been submitted for. Please note that email correspondence from F4E will be sent out via our e-recruitment system. We therefore ask you to regularly monitor your email inbox and spam. Emails will have the sender address",
+   "â@f4e-jobs.gestmax.eu",
+   "â.",
+   "Only complete applications submitted within the deadline fixed for each vacant position will be taken into consideration.",
+   "You are responsible for keeping your e-mail addresses and personal details up to date in your profile in the F4E e-recruitment .",
+   "Please note that all applications must be electronically submitted as per the deadline stated in each vacancy notice.",
+   "Temporary Agents",
+   ">",
+   "Filter by",
+   "function",
+   "Filter by",
+   "function",
+   "Function group",
+   "All",
+   "Contract Agents",
+   ">",
+   "Filter by",
+   "function",
+   "Filter by",
+   "function",
+   "Function group",
+   "All",
+   "Spontaneous applications",
+   "F4E does not consider unsolicited/spontaneous applications. Only applications for published vacancies submitted through the e-recruitment portal can be taken into consideration.",
+   "Privacy Notice regarding Selections",
+   "Appeal and Complaint Procedures",
+   "Guide for Applicants",
+   "On-going selections",
+   "For each selection procedure, an independent Selection Committee is established composed mainly of the staff members of F4E. Selection Committees established for Temporary and Contract Agent selections are composed of a minimum of three members: a member from the relevant service, a member from the Administration Department and a member designated by the Staff Committee. In specific cases, in particular for selection procedures of highly specialised/technical positions, a maximum of two additional members and/or advisors may be designated.",
+   "The proceedings and deliberations of the Selection Committee are strictly confidential and any contact with its members is strictly forbidden.",
+   "The members of the Selection Committee examine all the applications, making a careful comparison of each candidateâs qualifications and draw up short-lists of eligible candidates who meet all essential selection criteria and have the best profiles for the specific needs to be invited for the interview. The criteria on which the Selection Committee bases its decision are those stated in the Vacancy Notice of the position published on the website. Only candidates on the short-list can have the opportunity to take part in the interviews and written tests. All the candidates, invited and non-invited, are informed on the progress of the selection process in due time by email.",
+   "After the interviews, the Selection Committee draws up a reserve list with the most suitable candidates, which is adopted by the Appointing Authority and is valid for a minimum of one year.",
+   "All the candidates who undergo the interview and written test are informed on the outcome by email.",
+   "Temporary Agents",
+   ">",
+   "Filter by",
+   "function",
+   "Filter by",
+   "function",
+   "Function group",
+   "All",
+   "Contract Agents",
+   ">",
+   "Filter by",
+   "function",
+   "Filter by",
+   "function",
+   "Function group",
+   "All",
+   "About F4E",
+   "Our Mission & Values",
+   "Who we are",
+   "Key Reference Documents",
+   "Governance & Committees",
+   "Governance & Committees",
+   "Governing Board",
+   "Administration & Management Committee",
+   "Procurement & Contracts Committee",
+   "Technical Advisory Panel",
+   "Audit Committee",
+   "Career Opportunities",
+   "Working at F4E",
+   "Vacancies",
+   "Call For Expression of Interest",
+   "Seconded National Experts (SNEs)",
+   "Traineeships",
+   "Working for ITER IO",
+   "ITER Project Associate Scheme",
+   "Working as an Expert",
+   "Other EU Institutions",
+   "Fusion",
+   "What is Fusion",
+   "Merits of fusion energy",
+   "Developing Fusion",
+   "ITER",
+   "ITER",
+   "The Device",
+   "The story so far",
+   "More Projects",
+   "Broader Approach",
+   "IFMIF-DONES",
+   "Investing in fusion",
+   "Benefits for Europe",
+   "Business Opportunities",
+   "Get involved",
+   "News & Media",
+   "News",
+   "Press Releases",
+   "Publications",
+   "Reports",
+   "Find us on",
+   "Fusion for Energy",
+   "c/ Josep Pla, nÂº 2",
+   "Torres Diagonal Litoral",
+   "Edificio B3",
+   "08019 Barcelona",
+   "Spain",
+   "The European Joint Undertaking for ITER and the Development of Fusion Energy",
+   "Contact:",
+   "info@f4e.europa.eu",
+   "Subscribe to F4E Newsletter",
+   "Terms & Conditions",
+   "Privacy Policy",
+   "Intranet",
+   "Â© 2026 European Joint Undertaking for ITER and the Development of Fusion Energy ('Fusion for Energy')",
+   "Do you meet one of the below criteria?",
+   "To be currently a",
+   "Temporary Agent 2(f)",
+   "staff who, on the closing date for application and on the day of filling the vacant post, is employed within the current agency in a grade corresponding to the published grade",
+   "(AD12 â AD13)",
+   "and to have",
+   "at least two yearsâ",
+   "service within the current agency (including Executive Agencies, Decentralised Agencies and Joint Undertakings) before moving. (Inter-Agency Vacancy Notice – F4E/INTERNAL/AD12-13/2025/10019)",
+   "or",
+   "Being an",
+   "established EU",
+   "official at grade",
+   "AD 12-13",
+   "in an EU Institution or Agency/Body. (FO Vacancy Notice – F4E/FO/AD12/2025/0164)",
+   "Yes",
+   "No",
+   "×",
+   "Do you have an EU citizenship?",
+   "Yes",
+   "No",
+   "Do you confirm that you fulfil the other eligibility criteria defined in section A1 of the vacancy notice?",
+   "Yes",
+   "No",
+   "Do you have excellent written and spoken communication skills in English and a satisfactory knowledge of another official language of the European Union?",
+   "Yes",
+   "No",
+   "Do you confirm that as of the closing date of this application process you have a level of education and the minimum professional experience which corresponds to that defined in section A2 of the vacancy notice?",
+   "Yes",
+   "No",
+   "Do you confirm that your professional history covers the essential areas defined in section B1 of the vacancy notice?",
+   "Yes",
+   "No",
+   "I am aware that if invited to undertake tests at F4E, I will have to provide the following documents: proof of nationality (passport or identity card), diploma(s) or certificate(s) required for admission to the selection procedure, statements of employment or contract(s) clearly specifying start and end dates and for the current position proof of start date.",
+   "Yes",
+   "No",
+   "×"
+  ],
+  "label": []
+ },
+ "ESA": {
+  "status": 200,
+  "eind": "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc",
+  "lengte": 302715,
+  "links": [
+   [
+    "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc#content",
+    "Skip to main content"
+   ],
+   [
+    "https://www.esa.int",
+    ""
+   ],
+   [
+    "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc",
+    "Language"
+   ],
+   [
+    "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc&locale=en_GB",
+    "English (United Kingdom)"
+   ],
+   [
+    "https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc",
+    "Candidate Profile"
+   ],
+   [
+    "javascript:;",
+    "ESA Staff Login"
+   ],
+   [
+    "https://jobs.esa.int/",
+    "Home"
+   ],
+   [
+    "javascript:void(0)",
+    "Show More Options"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Head-of-the-Product-Assurance-&-Safety-Management-Division/1461793033/",
+    "Head of the Product Assurance & Safety Management Division"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Projects-Department-EnVision-Project-Thermo-Elastic-Modelling/1452872933/",
+    "Intern in the Projects Department - EnVision Project: Thermo"
+   ],
+   [
+    "https://jobs.esa.int/job/Villigen-Intern-in-the-Intellectual-Assets-Strategic-Management-Office/1452920333/",
+    "Intern in the Intellectual Assets Strategic Management Offic"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Space-Resilience-Office-Space-Security-and-Geopolitical-Analysis/1452920833/",
+    "Intern in the Space Resilience Office - Space Security and G"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Future-Missions-Department-Market-Intelligence-and-Data-Infrastructure/1452921033/",
+    "Intern in the Future Missions Department - Market Intelligen"
+   ],
+   [
+    "https://jobs.esa.int/job/Frascati-Intern-in-the-Communication-Department-Outreach-Activities-for-Italian-Audiences/1452919133/",
+    "Intern in the Communication Department - Outreach Activities"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-External-Relations-Department/1452875233/",
+    "Intern in the External Relations Department"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Commercialisation-Department-Ventures-and-Finance-Office/1452920533/",
+    "Intern in the Commercialisation Department - Ventures and Fi"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-P120P160C-Team-Rocket-Propulsion-Indicators-and-Applications-of-Energetic-Materials/1452792733/",
+    "Intern in the P120/P160C Team - Rocket Propulsion Indicators"
+   ],
+   [
+    "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-AI-Automation-of-Product-Assurance-&-Quality-Engineering/1452874133/",
+    "Intern in the Science Operations Department-AI Automation of"
+   ],
+   [
+    "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Engagement-and-Oversight-Office-Evolution-of-Borealis-Planitia%2C-Mercury/1452873333/",
+    "Intern in the Science Engagement and Oversight Office - Evol"
+   ],
+   [
+    "https://jobs.esa.int/job/Frascati-Intern-in-the-Climate-Action%2C-Sustainability-and-Science-Department-AI-for-Earth-Observation/1452876833/",
+    "Intern in the Climate Action, Sustainability and Science Dep"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Director-General&apos;s-Cabinet-Protocol-Office/1452917933/",
+    "Intern in the Director General's Cabinet - Protocol Office"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Commercialisation-Acceleration-Dept_-Entrepreneurship-&-Business-Incubation-Office/1452919733/",
+    "Intern in the Commercialisation Acceleration Dept. - Entrepr"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Earth-Observation-Projects-Department-CHIME-Enhanced-Spatial-Detection-Capabilities/1452878733/",
+    "Intern in the Earth Observation Projects Department - CHIME "
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Legal-Services-Department-New-Initiatives-and-Commercialisation-Division/1452865033/",
+    "Intern in the Legal Services Department - New Initiatives an"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Science-Engagement-and-Oversight-Office-A-Logarithmic-Map-of-the-Gaia-DR4-Universe/1452872333/",
+    "Intern in the Science Engagement and Oversight Office - A Lo"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Future-Space-Transportation-Preparation-Department-Reusability-Section/1452792533/",
+    "Intern in the Future Space Transportation Preparation Depart"
+   ],
+   [
+    "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Communication-Department-Internal-Communication-Products-and-Channels-Office/1452918033/",
+    "Intern in the Communication Department - Internal Communicat"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Infrastructure-Department-Propulsion-Tests-and-Services/1452790433/",
+    "Intern in the Infrastructure Department - Propulsion Tests a"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Ariane-6-Department-Ariane-Mission-and-System-Engineering-Division/1452792833/",
+    "Intern in the Ariane 6 Department - Ariane Mission and Syste"
+   ],
+   [
+    "https://jobs.esa.int/job/Harwell-Intern-in-the-Commercial-Partnerships-Department-AI-and-Robotics-Space-for-5G6G/1452920133/",
+    "Intern in the Commercial Partnerships Department - AI and Ro"
+   ],
+   [
+    "https://jobs.esa.int/job/Paris-Intern-in-the-Strategy-Department-Strategy%2C-Sustainability%2C-and-Strategic-Foresight-Tracks/1452873833/",
+    "Intern in the Strategy Department - Strategy, Sustainability"
+   ],
+   [
+    "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-Discovering-Astronomical-Anomalies-with-AnomalyMatch/1452874433/",
+    "Intern in the Science Operations Department - Discovering As"
+   ],
+   [
+    "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-Mission-Management-and-Science-Operations-Division/1452875533/",
+    "Intern in the Science Operations Department - Mission Manage"
+   ],
+   [
+    "https://jobs.esa.int/",
+    "HOME"
+   ],
+   [
+    "https://www.esa.int/",
+    "ABOUT ESA"
+   ],
+   [
+    "https://www.esa.int/About_Us/Careers_at_ESA/Life_at_ESA",
+    "LIFE AT ESA"
+   ],
+   [
+    "https://www.esa.int/About_Us/Careers_at_ESA",
+    "ESA CAREERS"
+   ],
+   [
+    "https://www.esa.int/About_Us/Careers_at_ESA/Recruitment_Process",
+    "RECRUITMENT PROCESS"
+   ],
+   [
+    "https://www.esa.int/articles/careers/careers/launch-your-career/professionals/recruitment-process/user-guide-for-esa-s-recruiting-site",
+    "APPLICATION HELP"
+   ],
+   [
+    "https://www.esa.int/About_Us/Careers_at_ESA/Frequently_asked_questions2",
+    "FAQ"
+   ],
+   [
+    "https://www.youtube.com/user/ESA",
+    "Opens in a new tab."
+   ],
+   [
+    "https://twitter.com/esa",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.facebook.com/EuropeanSpaceAgency",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.instagram.com/europeanspaceagency/",
+    "Opens in a new tab."
+   ],
+   [
+    "https://www.linkedin.com/company/european-space-agency/",
+    "Opens in a new tab."
+   ],
+   [
+    "https://policies.google.com/technologies/cookies",
+    "Cookie Information"
+   ],
+   [
+    "https://policies.google.com/privacy",
+    "Privacy Policy"
+   ],
+   [
+    "https://policies.google.com/terms",
+    "Terms and Conditions"
+   ]
+  ],
+  "tekst": [
+   "ESA Jobs",
+   "We use cookies to offer you the best possible website experience. This includes cookies necessary for the website's operation. Additionally, you can freely decide and change any time whether you accept cookies or choose to opt out of cookies to improve the website's performance, as well as cookies used to display content tailored to your interests.",
+   "Modify Cookie Preferences",
+   "Accept All Cookies",
+   "Skip to main content",
+   "Language",
+   "English (United Kingdom)",
+   "Candidate Profile",
+   "ESA Staff Login",
+   "Language",
+   "English (United Kingdom)",
+   "Candidate Profile",
+   "ESA Staff Login",
+   "Language",
+   "English (United Kingdom)",
+   "Candidate Profile",
+   "ESA Staff Login",
+   "Home",
+   "|",
+   "at ESA",
+   "(current page)",
+   "Search results for",
+   "\"\".",
+   "Search by Keyword",
+   "Search by Workplace",
+   "Show More Options",
+   "Loading...",
+   "Directorate",
+   "All",
+   "Type of Appointment",
+   "All",
+   "Grade Band",
+   "All",
+   "Publication Method",
+   "All",
+   "Showing 1 to 25 of 200 Jobs",
+   "Search results for  \"\".",
+   "Showing 1 to 25 of 200 Jobs",
+   "Use the Tab key to navigate the Job List. Select to view the full details of the job.",
+   "Title",
+   "Head of the Product Assurance & Safety Management Division",
+   "Type of Appointment",
+   "4 years, extendable to indefinite",
+   "Closing Date",
+   "21 December 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Head of the Product Assurance & Safety Management Division",
+   "Type of Appointment",
+   "4 years, extendable to indefinite",
+   "Closing Date",
+   "21 December 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Head of the Product Assurance & Safety Management Division",
+   "Type of Appointment",
+   "4 years, extendable to indefinite",
+   "Closing Date",
+   "21 December 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the Projects Department - EnVision Project: Thermo-Elastic Modelling",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Projects Department - EnVision Project: Thermo-Elastic Modelling",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Projects Department - EnVision Project: Thermo-Elastic Modelling",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the Intellectual Assets Strategic Management Office",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Villigen, CH",
+   "Title",
+   "Intern in the Intellectual Assets Strategic Management Office",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Villigen, CH",
+   "Title",
+   "Intern in the Intellectual Assets Strategic Management Office",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Villigen, CH",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the Space Resilience Office - Space Security and Geopolitical Analysis",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Space Resilience Office - Space Security and Geopolitical Analysis",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Space Resilience Office - Space Security and Geopolitical Analysis",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the Future Missions Department - Market Intelligence and Data Infrastructure",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Future Missions Department - Market Intelligence and Data Infrastructure",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Title",
+   "Intern in the Future Missions Department - Market Intelligence and Data Infrastructure",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Noordwijk, NL",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the Communication Department -  Outreach Activities for Italian Audiences",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Frascati, IT",
+   "Title",
+   "Intern in the Communication Department -  Outreach Activities for Italian Audiences",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Frascati, IT",
+   "Title",
+   "Intern in the Communication Department -  Outreach Activities for Italian Audiences",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Frascati, IT",
+   "Select with space bar to view the full contents of the job information.",
+   "Title",
+   "Intern in the External Relations Department",
+   "Type of Appointment",
+   "Intern",
+   "Closing Date",
+   "30 November 2026 23:59 CET/CEST",
+   "Workplace",
+   "Paris, FR",
+   "Title",
+   "Intern in the External Relations Department",
+   "Type of Appointment"
+  ],
+  "label": []
+ },
+ "WUR": {
+  "status": 200,
+  "eind": "https://www.wur.nl/nl/werken-bij/vacatures-bij-wageningen-university-research",
+  "lengte": 227900,
+  "links": [
+   [
+    "https://www.wur.nl/nl/werken-bij/vacatures-bij-wageningen-university-research#top-of-content",
+    "Ga naar de inhoud"
+   ],
+   [
+    "https://www.wur.nl/nl/nieuws-achtergronden",
+    "Nieuws & Achtergronden"
+   ],
+   [
+    "https://www.wur.nl/nl/werken-bij",
+    "Vacatures"
+   ],
+   [
+    "https://www.wur.nl/nl/inloggen-voor-huidige-studenten",
+    "Huidige studenten"
+   ],
+   [
+    "https://www.wur.nl/en/library",
+    "Bibliotheek"
+   ],
+   [
+    "https://www.wur.nl/nl/contact-met-wur",
+    "Contact"
+   ],
+   [
+    "https://www.wur.nl/",
+    ""
+   ],
+   [
+    "https://www.wur.nl/nl/themas/biobased-en-circulaire-samenleving",
+    "Biobased en circulaire samenleving"
+   ],
+   [
+    "https://www.wur.nl/nl/themas/duurzame-voedselsystemen",
+    "Duurzame voedselsystemen"
+   ],
+   [
+    "https://www.wur.nl/nl/themas/gezondheid-voor-alles-wat-leeft",
+    "Gezondheid voor alles wat leeft"
+   ],
+   [
+    "https://www.wur.nl/nl/themas/duurzaam-water-en-landgebruik",
+    "Duurzaam water- en landgebruik"
+   ],
+   [
+    "https://www.wur.nl/nl/themas/biodiversiteit-en-veerkrachtige-ecosystemen",
+    "Biodiversiteit en veerkrachtige ecosystemen"
+   ],
+   [
+    "https://www.wur.nl/nl/themas/klimaatbestendige-toekomst",
+    "Klimaatbestendige toekomst"
+   ],
+   [
+    "https://www.wur.nl/nl/themas",
+    "Alle thema's van WUR"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/bachelor",
+    "Bachelor"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master",
+    "Master"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/engineering-doctorate",
+    "Engineering Doctorate"
+   ],
+   [
+    "https://www.wur.nl/en/education/phd-programme",
+    "PhD"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/voor-professionals",
+    "Onderwijs voor professionals"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs",
+    "Ontdek ons onderwijs"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/studeren-wageningen",
+    "Leer WUR kennen"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/bachelor/opleidingen",
+    "Bacheloropleidingen"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/bachelor/open-dagen-studiekeuze-bachelor",
+    "Open dagen & studiekeuze"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/bachelor/aanmelden-en-toelating-bachelor",
+    "Aanmelden & toelating"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/bachelor/studiekosten-bachelor",
+    "Studiekosten"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/minoren",
+    "Minoren"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master/opleidingen",
+    "Masteropleidingen"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master/open-dagen-studiekeuze-master",
+    "Open dagen & studiekeuze"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master/aanmelden-en-toelating-master",
+    "Aanmelden & toelating"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master/studiekosten-master",
+    "Studiekosten"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/master/aanmelden-en-toelating-master/pre-master",
+    "Pre-Master"
+   ],
+   [
+    "https://www.wur.nl/nl/samenwerken-voor-impact",
+    "Samenwerken voor impact"
+   ],
+   [
+    "https://www.wur.nl/nl/leerstoelgroepen",
+    "Fundamenteel onderzoek"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/faciliteiten",
+    "Onderzoeksfaciliteiten"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/producten-diensten",
+    "Producten & diensten"
+   ],
+   [
+    "https://www.wur.nl/nl/kennisonline",
+    "KennisOnline (LVVN-onderzoek)"
+   ],
+   [
+    "https://www.wur.nl/nl/samenwerken-wur",
+    "Samenwerken met WUR"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/bioveterinair",
+    "Bioveterinair"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/dierhouderij",
+    "Dierhouderij"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/marien",
+    "Marien"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/milieu-en-omgeving",
+    "Omgeving"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/plant",
+    "Plant"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/sociaal-en-economisch",
+    "Sociaal & Economisch"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/voeding-en-biobased",
+    "Voeding & Biobased"
+   ],
+   [
+    "https://www.wur.nl/nl/onderzoek/voedselveiligheid",
+    "Voedselveiligheid"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur",
+    "Over ons"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/organisatieprofiel",
+    "De organisatie"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/ons-onderwijs",
+    "Ons onderwijs"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/ons-onderzoek",
+    "Ons onderzoek"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/feiten-cijfers",
+    "Feiten & cijfers"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/campus-locaties",
+    "Campus & locaties"
+   ],
+   [
+    "https://www.wur.nl/nl/zoeken",
+    ""
+   ],
+   [
+    "https://www.wur.nl/",
+    "Home"
+   ],
+   [
+    "https://www.wur.nl/nl/werken-bij",
+    "Werken bij WUR"
+   ],
+   [
+    "https://www.wur.nl/en/jobs/jobs-wageningen-university-research",
+    "Compleet overzicht vacatures"
+   ],
+   [
+    "https://www.wur.nl/nl/jobalert",
+    "Stel een Job Alert in"
+   ],
+   [
+    "https://www.wur.nl/nl/jobalert",
+    "Job Alert"
+   ],
+   [
+    "https://www.wur.nl/nl/werken-bij/vacatures-bij-wageningen-university-research",
+    "vacatureoverzicht"
+   ],
+   [
+    "https://www.wur.nl/nl/werken-bij/sollicitatieprocedure-en-gebruik-persoonsgegevens",
+    "hoe WUR omgaat met jouw sollicitatiegegevens"
+   ],
+   [
+    "https://backend.wur.nl/sites/default/files/2026-01/202507%20Werving-%20%26%20selectieprocedure%20Wageningen%20University%20%26%20Research.pdf",
+    "onze werving- en selectieprocedure"
+   ],
+   [
+    "https://backend.wur.nl/sites/default/files/2026-09/WUR-Pre-employment-screening-NL-2026.pdf",
+    "pre-employmentbeleid"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/studeren-wageningen",
+    "Studeren in Wageningen"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/engineering-doctorate",
+    "EngD"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/phd-programma",
+    "PhD"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/voor-professionals",
+    "Voor professionals"
+   ],
+   [
+    "https://www.wur.nl/nl/samenwerken-wur",
+    "Onderzoek met WUR"
+   ],
+   [
+    "https://www.wur.nl/nl/leerstoelgroepen",
+    "Leerstoelgroepen"
+   ],
+   [
+    "https://www.wur.nl/nl/nieuws-achtergronden",
+    "Nieuws & achtergronden"
+   ],
+   [
+    "https://www.wur.nl/nl/werken-bij",
+    "Werkzoekenden"
+   ],
+   [
+    "https://www.wur.nl/nl/contact-met-wur/pers",
+    "Pers"
+   ],
+   [
+    "https://www.wur.nl/nl/onderwijs/pre-university",
+    "Scholen"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/alumni",
+    "Alumni"
+   ],
+   [
+    "https://www.wur.nl/nl/inloggen-voor-medewerkers",
+    "Medewerkers"
+   ],
+   [
+    "https://www.linkedin.com/school/wageningenuniversity/",
+    "LinkedIn WUR"
+   ],
+   [
+    "https://www.youtube.com/channel/UCXaytnClAXlaqIngyQh-pWg",
+    "YouTube WUR"
+   ],
+   [
+    "https://www.facebook.com/WUR",
+    "Facebook WUR"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/organisatieprofiel/privacy-cookie-verklaring-wur",
+    "Privacy- & cookieverklaring"
+   ],
+   [
+    "https://www.wur.nl/nl/cookies",
+    "Cookies"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/organisatieprofiel/toegankelijkheidsverklaring",
+    "Toegankelijkheidsverklaring"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/organisatieprofiel/disclaimer",
+    "Disclaimer"
+   ],
+   [
+    "https://www.wur.nl/nl/over-wur/organisatieprofiel/algemene-voorwaarden",
+    "Algemene voorwaarden"
+   ]
+  ],
+  "tekst": [
+   "Vacatures bij Wageningen University & Research | WUR",
+   "Ga naar de inhoud",
+   "Nieuws & Achtergronden",
+   "Vacatures",
+   "Huidige studenten",
+   "Bibliotheek",
+   "Contact",
+   "nl",
+   "Thema's",
+   "Biobased en circulaire samenleving",
+   "Duurzame voedselsystemen",
+   "Gezondheid voor alles wat leeft",
+   "Duurzaam water- en landgebruik",
+   "Biodiversiteit en veerkrachtige ecosystemen",
+   "Klimaatbestendige toekomst",
+   "Alle thema's van WUR",
+   "Studeren bij WUR",
+   "Bachelor",
+   "Master",
+   "Engineering Doctorate",
+   "PhD",
+   "Onderwijs voor professionals",
+   "Ontdek ons onderwijs",
+   "Leer WUR kennen",
+   "Bachelor",
+   "Bacheloropleidingen",
+   "Open dagen & studiekeuze",
+   "Aanmelden & toelating",
+   "Studiekosten",
+   "Minoren",
+   "Master",
+   "Masteropleidingen",
+   "Open dagen & studiekeuze",
+   "Aanmelden & toelating",
+   "Studiekosten",
+   "Pre-Master",
+   "Samenwerken met WUR",
+   "Samenwerken voor impact",
+   "Fundamenteel onderzoek",
+   "Onderzoeksfaciliteiten",
+   "Producten & diensten",
+   "KennisOnline (LVVN-onderzoek)",
+   "Samenwerken met WUR",
+   "toegepast onderzoek",
+   "Bioveterinair",
+   "Dierhouderij",
+   "Marien",
+   "Omgeving",
+   "Plant",
+   "Sociaal & Economisch",
+   "Voeding & Biobased",
+   "Voedselveiligheid",
+   "Over WUR",
+   "Over ons",
+   "De organisatie",
+   "Ons onderwijs",
+   "Ons onderzoek",
+   "Feiten & cijfers",
+   "Campus & locaties",
+   "Thema's",
+   "Studeren bij WUR",
+   "Samenwerken met WUR",
+   "Over WUR",
+   "Nieuws & Achtergronden",
+   "Vacatures",
+   "Huidige studenten",
+   "Bibliotheek",
+   "Contact",
+   "nl",
+   "Home",
+   "Werken bij WUR",
+   "Vacatures bij Wageningen University & Research",
+   "Vacatures bij Wageningen University & Research",
+   "Filters",
+   "Wis alle filters",
+   "Opleidingsniveau",
+   "Gepromoveerd",
+   "HBO",
+   "HBO +",
+   "MBO",
+   "MBO +",
+   "Universitair",
+   "Vakgebied",
+   "IT",
+   "Onderzoek & wetenschap (incl. postdoc)",
+   "Staf & support",
+   "Techniek & laboratorium",
+   "Toon 0 resultaten",
+   "Resultaten laden…",
+   "Filter programma's",
+   "Filter resultaten",
+   "Compleet overzicht vacatures in het Engels",
+   "Van sommige functies is de voertaal Engels, daarom staat het complete overzicht van vacatures op de Engelstalige vacaturepagina.",
+   "Stel een job alert in en ontvang een mail bij een vacature in jouw interessegebied.",
+   "Compleet overzicht vacatures",
+   "Stel een Job Alert in",
+   "Veelgestelde vragen",
+   "Hoe blijf ik op de hoogte van nieuwe vacatures?",
+   "Stel een",
+   "Job Alert",
+   "in en blijf op de hoogte van de nieuwste vacatures. Je krijgt dan automatisch een mail als er een nieuwe vacature online komt die voldoet aan jouw zoeksleutel.",
+   "De vacature staat niet meer op de site. Kan ik nog solliciteren?",
+   "Als een vacature niet meer op de site staat, dan is deze gesloten. Solliciteren op die vacature is dan helaas niet meer mogelijk. We zijn altijd op zoek naar talentvolle collega's, dus kijk op ons",
+   "vacatureoverzicht",
+   "of er iets anders voor je tussen staat.",
+   "Blijf altijd als eerste op de hoogte van de nieuwste vacatures door het instellen van een",
+   "Job Alert",
+   ".",
+   "Hoe gaat WUR om met mijn sollicitatiegegevens?",
+   "Tijdens je sollicitatie deel je alleen de persoonsgegevens die nodig zijn om jouw geschiktheid te beoordelen en om contact met je op te nemen. Wij vinden het belangrijk dat je weet wat we met je persoonsgegevens doen. Onze sollicitatieprocedure is gebaseerd op de algemene sollicitatiecode van de Nederlandse Vereniging van Personeelsmanagement en organisatieontwikkeling (NVP).",
+   "Bekijk",
+   "hoe WUR omgaat met jouw sollicitatiegegevens",
+   ".",
+   "Hoe ziet de werving- en selectieprocedure eruit?",
+   "Binnen veel organisaties, zo ook de WUR (Wageningen University & Research), geldt het principe dat interne kandidaten voorrang krijgen bij sollicitatieprocedures. Zo benutten we talent in eigen huis en krijgen collega's de ruimte om zich te ontwikkelen. Ook kan er sprake zijn van voorrang voor specifieke groepen.",
+   "Wij vinden het belangrijk dat je weet welke stappen je doorloopt tijdens een sollicitatieprocedure. Onze sollicitatieprocedure is gebaseerd op de algemene sollicitatiecode van de Nederlandse Vereniging van Personeelsmanagement en organisatieontwikkeling (NVP).",
+   "In",
+   "onze werving- en selectieprocedure",
+   "staat omschreven welk regels gelden voor het verlenen van voorrang en de bijbehorende procedures.",
+   "Hanteert WUR een beleid voor pre-employment screening?",
+   "WUR voert bij bepaalde functies een pre-employment screening uit om risico’s voor integriteit, veiligheid en vertrouwelijke informatie zorgvuldig te beheersen. Dit is bijvoorbeeld relevant bij functies met bijzondere verantwoordelijkheden of toegang tot gevoelige gegevens. Zo draagt de screening bij aan een zorgvuldige en betrouwbare invulling van functies met een verhoogd risicoprofiel. Daar waar een pre-employment screening plaatsvindt, zoals een VOG en/of referentiecheck, wordt dit vermeld in de vacaturetekst.",
+   "Bekijk het",
+   "pre-employmentbeleid",
+   "Studeren bij WUR",
+   "Studeren in Wageningen",
+   "Bachelor",
+   "Master",
+   "EngD",
+   "PhD",
+   "Voor professionals",
+   "Samenwerken met WUR",
+   "Onderzoek met WUR",
+   "Leerstoelgroepen",
+   "Onderzoeksfaciliteiten",
+   "Producten & diensten",
+   "Nieuws & achtergronden",
+   "Samenwerken voor impact",
+   "Over ons",
+   "Werkzoekenden",
+   "Pers",
+   "Scholen",
+   "Alumni",
+   "Huidige studenten",
+   "Medewerkers",
+   "Social Links",
+   "LinkedIn WUR",
+   "YouTube WUR",
+   "Facebook WUR",
+   "Studeren bij WUR",
+   "Studeren in Wageningen",
+   "Bachelor",
+   "Master",
+   "EngD",
+   "PhD",
+   "Voor professionals",
+   "Samenwerken met WUR",
+   "Onderzoek met WUR",
+   "Leerstoelgroepen",
+   "Onderzoeksfaciliteiten",
+   "Producten & diensten",
+   "Nieuws & achtergronden",
+   "Samenwerken voor impact",
+   "Over ons",
+   "Werkzoekenden",
+   "Pers",
+   "Scholen",
+   "Alumni",
+   "Huidige studenten",
+   "Medewerkers",
+   "Social Links",
+   "LinkedIn WUR",
+   "YouTube WUR",
+   "Facebook WUR",
+   "Privacy- & cookieverklaring",
+   "Cookies",
+   "Toegankelijkheidsverklaring",
+   "Disclaimer",
+   "Algemene voorwaarden"
+  ],
+  "label": []
+ },
+ "KNAW-AT": {
+  "status": 200,
+  "eind": "https://www.academictransfer.com/nl/jobs/?q=KNAW",
+  "lengte": 155372,
+  "links": [
+   [
+    "https://www.academictransfer.com/nl/",
+    "Voor kandidaten"
+   ],
+   [
+    "https://corporate.academictransfer.com/nl/",
+    "Voor werkgevers"
+   ],
+   [
+    "https://corporate.academictransfer.com/nl/leden/",
+    "Voor leden"
+   ],
+   [
+    "https://www.academictransfer.com/nl/",
+    "AcademicTransfer"
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/",
+    "Vacatures"
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs?is_active=0",
+    "Archief"
+   ],
+   [
+    "https://www.academictransfer.com/nl/employers/premium/",
+    "Premium werkgevers"
+   ],
+   [
+    "https://www.academictransfer.com/nl/employers/academia/",
+    "Academische werkgevers"
+   ],
+   [
+    "https://www.academictransfer.com/nl/employer/werken-als-academicus-bij-hogescholen/",
+    "Hogescholen"
+   ],
+   [
+    "https://www.academictransfer.com/nl/carrierepad/matching/",
+    "Oriëntatie"
+   ],
+   [
+    "https://www.academictransfer.com/nl/carrierepad/orientation/",
+    "Matching"
+   ],
+   [
+    "https://www.academictransfer.com/nl/carrierepad/preparation/",
+    "Voorbereiding"
+   ],
+   [
+    "https://www.academictransfer.com/nl/carrierepad/preparation/e-learning-platform-for-academic-talent/",
+    "E-learning"
+   ],
+   [
+    "https://www.academictransfer.com/nl/events/",
+    "Events"
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs?q=KNAW",
+    "Nederlands (NL)"
+   ],
+   [
+    "https://www.academictransfer.com/en/jobs?q=KNAW",
+    "English (EN)"
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/?is_active=0",
+    "Gearchiveerde vacatures"
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/365589/postdoc-solidtree-project/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/365762/fairification-steward-lter-life/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/365334/student-assistent-queer-pathways-to-parenthood/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/365821/forest-digital-twin-modeler/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/365673/mid-career-researcher-in-cultural-connections-between-west-africa-and-the-caribbean/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/nl/jobs/364479/phd-student-traumatic-brain-injury/",
+    ""
+   ],
+   [
+    "https://www.academictransfer.com/en/about-academictransfer/",
+    "About AcademicTransfer"
+   ],
+   [
+    "https://www.academictransfer.com/en/jobs/",
+    "Find jobs"
+   ],
+   [
+    "https://corporate.academictransfer.com/en/post-a-job/",
+    "Post a job"
+   ],
+   [
+    "https://www.academictransfer.com/en/frequently-asked-questions/",
+    "FAQ"
+   ],
+   [
+    "https://www.academictransfer.com/en/algemene-voorwaarden/",
+    "Privacy"
+   ],
+   [
+    "https://www.academictransfer.com/en/contact/",
+    "Contact"
+   ],
+   [
+    "https://zc.vg/KABFC",
+    "Newsletter"
+   ],
+   [
+    "https://twitter.com/AcademicTrnsfr",
+    "X Logo"
+   ],
+   [
+    "https://www.facebook.com/AcademicTransfer",
+    "Facebook Logo"
+   ],
+   [
+    "https://www.linkedin.com/company/academictransfer",
+    "LinkedIn Logo"
+   ],
+   [
+    "https://www.instagram.com/academictransfer/",
+    "Instagram Logo"
+   ]
+  ],
+  "tekst": [
+   "Vacatures zoeken — AcademicTransfer",
+   "Voor kandidaten",
+   "Voor werkgevers",
+   "Voor leden",
+   "AcademicTransfer",
+   "Vacatures en werkgevers",
+   "Vacatures",
+   "Vacatures",
+   "Archief",
+   "Werkgevers",
+   "Premium werkgevers",
+   "Academische werkgevers",
+   "Hogescholen",
+   "Carrièrepad",
+   "Oriëntatie",
+   "Matching",
+   "Voorbereiding",
+   "E-learning",
+   "Events",
+   "nl",
+   "Nederlands (NL)",
+   "English (EN)",
+   "Ontdek jouw carrièrestap",
+   "in de wetenschap",
+   "Gearchiveerde vacatures",
+   "6",
+   "Vind je volgende carrièrestap",
+   "Bekijk alle vacatures",
+   "Alles bekijken",
+   "6",
+   "vacatures",
+   "Zoekterm",
+   "Opslaan",
+   "Wetenschappelijke vacatures",
+   "6",
+   "Niet-wetenschappelijke vacatures",
+   "5",
+   "Alle",
+   "11",
+   "Sorteren op",
+   "Geplaatst",
+   "Deadline",
+   "Relevantie",
+   "Relevantie",
+   "Postdoc SolidTree project",
+   "Voor het NWO-project SolidTree zijn wij op zoek naar een enthousiaste postdoc onderzoeker bij het NIOO-KNAW. Wat ga je doen? De vraag naar laanbomen neemt snel toe, omdat er steeds meer bomen geplant worden in stedelijk gebied om het leefklimaat en de biodive…",
+   "Deadline",
+   "13 dec ’26",
+   "13 nov ’26",
+   "gepubliceerd",
+   "Wageningen",
+   "Koninklijke Nederlandse Akademie van Wetenschappen (KNAW)",
+   "Fairification steward LTER-LIFE",
+   "Research and monitoring of Dutch ecosystems yield large amounts of ecologically relevant data. To be able to use these data to advance the field of ecology, the data need to be made FAIR (Findable, Accessible, Interoperable, Reusable). This is challenging bec…",
+   "Deadline",
+   "vandaag",
+   "20 nov ’26",
+   "gepubliceerd",
+   "Wageningen",
+   "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+   "Student-assistent Queer Pathways to Parenthood",
+   "Hoe geven seksuele minderheden hun weg naar ouderschap vorm? Wil jij meebouwen aan een nieuwe survey over kinderwensen en gezinsvorming? Voor het ERC-project Queer Pathways to Parenthood (QPATHS) zoeken we een (master)student die ons ondersteunt bij de ontwik…",
+   "Deadline",
+   "4 dec ’26",
+   "5 nov ’26",
+   "gepubliceerd",
+   "'s-Gravenhage",
+   "Koninklijke Nederlandse Akademie van Wetenschappen (KNAW)",
+   "Forest digital twin modeler",
+   "In the development of the LTER-LIFE infrastructure, we are looking for a Forest digital twin modeler. This Forest digital twin modeler will further develop the Veluwe digital twin that will function as a 'lighthouse’ for the LTER-LIFE infrastructure. About th…",
+   "Deadline",
+   "13 dec ’26",
+   "24 nov ’26",
+   "gepubliceerd",
+   "Wageningen",
+   "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+   "Mid-Career Researcher in Cultural Connections between West-Africa and the Caribbean",
+   "We are looking for a Mid-Career Researcher with a focus on cultural connections between West Africa and the Caribbean to join KITLV. What will you be doing? We are looking for a talented and passionate Mid-Career Researcher in the field of Humanities and Soci…",
+   "Deadline",
+   "5 jan ’27",
+   "17 nov ’26",
+   "gepubliceerd",
+   "Leiden",
+   "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+   "PhD student - Traumatic Brain Injury",
+   "Team A PhD position is available in the Neurogenesis & Neurodegeneration group at the Netherlands Institute for Neuroscience in Amsterdam. The Neurogenesis & Neurodegeneration laboratory led by Evgenia Salta employs transcriptomics and other molecular and cel…",
+   "Deadline",
+   "morgen",
+   "5 okt ’26",
+   "gepubliceerd",
+   "Amsterdam",
+   "Royal Netherlands Academy of Arts and Sciences (KNAW)",
+   "About AcademicTransfer",
+   "Find jobs",
+   "Post a job",
+   "FAQ",
+   "Privacy",
+   "Contact",
+   "Newsletter",
+   "X Logo",
+   "Facebook Logo",
+   "LinkedIn Logo",
+   "Instagram Logo",
+   "Vacature opslaan",
+   "Vacature opslaan",
+   "Vacature opslaan",
+   "Vacature opslaan",
+   "Vacature opslaan",
+   "Vacature opslaan",
+   "Filter"
+  ],
+  "label": []
+ },
+ "Clingendael": {
+  "status": 403,
+  "eind": "https://www.clingendael.org/about-us/vacancies",
+  "lengte": 5538,
+  "links": [],
+  "tekst": [
+   "Just a moment...",
+   "Enable JavaScript and cookies to continue"
+  ],
+  "label": []
+ },
+ "Science Europe": {
+  "status": 200,
+  "eind": "https://www.scienceeurope.org/about-us/vacancies/",
+  "lengte": 60453,
+  "links": [
+   [
+    "https://www.scienceeurope.org/about-us/vacancies/#content",
+    "Skip to content"
+   ],
+   [
+    "https://www.scienceeurope.org/",
+    ""
+   ],
+   [
+    "https://www.scienceeurope.org/contact-us/",
+    "Contact us"
+   ],
+   [
+    "https://www.scienceeurope.org/my-area/",
+    "Member log in"
+   ],
+   [
+    "https://www.scienceeurope.org/search",
+    ""
+   ],
+   [
+    "https://www.scienceeurope.org/about-us/",
+    "About us"
+   ],
+   [
+    "https://www.scienceeurope.org/our-priorities/",
+    "Our priorities"
+   ],
+   [
+    "https://www.scienceeurope.org/ukraine/",
+    "Ukraine"
+   ],
+   [
+    "https://www.scienceeurope.org/what-s-going-on/",
+    "What's going on"
+   ],
+   [
+    "https://www.scienceeurope.org/our-resources/",
+    "Our resources"
+   ],
+   [
+    "https://www.scienceeurope.org/media/fxxjcj2e/20211208_se_applicants_privacy_notice.pdf",
+    "Science Europe Applicants Privacy Notice"
+   ],
+   [
+    "https://bsky.app/profile/scienceeurope.org",
+    "@scienceeurope.org"
+   ],
+   [
+    "https://x.com/scienceeurope",
+    "@ ScienceEurope"
+   ],
+   [
+    "https://www.linkedin.com/company/science-europe/",
+    "FD07728A-45CD-49CB-A9FB-03E570726B8C Created with sketchtool"
+   ],
+   [
+    "https://www.youtube.com/@science-europe",
+    "/@science-europe"
+   ],
+   [
+    "https://www.scienceeurope.org/newsletter-subscription",
+    "Subscribe to our newsletter"
+   ],
+   [
+    "https://coara.eu",
+    ""
+   ],
+   [
+    "https://www.scienceeurope.org/ecolabel/",
+    ""
+   ],
+   [
+    "https://www.scienceeurope.org/disclaimer-and-copyright",
+    "Disclaimer and Copyright"
+   ],
+   [
+    "https://www.scienceeurope.org/cookies",
+    "Cookies"
+   ],
+   [
+    "https://www.scienceeurope.org/privacy-notice",
+    "Privacy notice"
+   ],
+   [
+    "https://www.scienceeurope.org/about-us/vacancies/#top",
+    ""
+   ]
+  ],
+  "tekst": [
+   "Vacancies - Science Europe",
+   "Skip to content",
+   "Toggle navigation",
+   "Contact us",
+   "Member log in",
+   "About us",
+   "Our priorities",
+   "Ukraine",
+   "What's going on",
+   "Our resources",
+   "© Kate Trifo on Pexels",
+   "Vacancies",
+   "There are currently no open vacancies.",
+   "The Science Europe Office identifies and co-ordinates activities to increase the collective influence and visibility of the association in Europe and globally. The Office also provides input into the development of Science Europe’s overall long-term strategy and policy, and works closely with its Member Organisations to deliver results. It currently consists of a multicultural team of 13 members.",
+   "Related links",
+   "Science Europe Applicants Privacy Notice",
+   "Follow us",
+   "@scienceeurope.org",
+   "@ ScienceEurope",
+   "FD07728A-45CD-49CB-A9FB-03E570726B8C",
+   "Created with sketchtool.",
+   "/ScienceEurope",
+   "/@science-europe",
+   "Subscribe to our newsletter",
+   "Get in touch",
+   "Do you have any questions about Science Europe?",
+   "Contact us",
+   "Search the site",
+   "© 2024 Science Europe.",
+   "Rue de la Science 14, 1040 Brussels, BCE: BE0840.275.663",
+   "Disclaimer and Copyright",
+   "Cookies",
+   "Privacy notice"
+  ],
+  "label": []
+ },
+ "EUSPA": {
+  "status": 200,
+  "eind": "https://vacancies.euspa.europa.eu/",
+  "lengte": 17918,
+  "links": [
+   [
+    "https://vacancies.euspa.europa.eu/#main",
+    "Skip to main content"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/",
+    ""
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/Account/Register",
+    "Create your account"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/Account/Login",
+    "Log in to your account"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/",
+    "VACANCIES"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/Account/Login",
+    "LOG IN"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/",
+    "Current vacancies"
+   ],
+   [
+    "https://vacancies.euspa.europa.eu/?showOnly=previous",
+    "Previous vacancies"
+   ],
+   [
+    "https://www.euspa.europa.eu/cookies",
+    "We care about your privacy, to learn more about how you can "
+   ]
+  ],
+  "tekst": [
+   "Vacancies - EUSPA Job Opportunities",
+   "Skip to main content",
+   "Important!",
+   "JavaScript and Cookies need to be supported in order to use the site. Please, enabled JavaScript.",
+   "Create your account",
+   "Log in to your account",
+   "VACANCIES",
+   "LOG IN",
+   "Vacancies",
+   "Current vacancies",
+   "Previous vacancies",
+   "Reference",
+   "Job title",
+   "Type of contract",
+   "Grade",
+   "Place of Employment",
+   "Deadline",
+   "Status",
+   "We care about your privacy, to learn more about how you can manage your consent in relation to cookies and analytics...",
+   "OK, I Agree",
+   "Version: 06.11.2026 15:25:18"
+  ],
+  "label": []
+ }
+}
