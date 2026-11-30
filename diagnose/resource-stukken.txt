@@ -1,0 +1,94 @@
+5.54,2.281
+c2.172,0,4.019-0.761,5.54-2.281l11.081-11.08l58.986-58.986c1.52-1.521,2.281-3.368,2.281-5.541
+C171.143,41.334,170.381,39.487,168.861,37.966z"></path>
+</svg>
+</span>
+</span>
+<span id="sinds_1m_label" class="vacancy-filter__checkbox-label vacancy-filter-bar__filter-label">Laatste maand</span>
+</label>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div><div style="display:none;" id="/vacatures?_hn:type=component-rendering&amp;_hn:ref=r46_r1_r4&amp;type=vacature&amp;werkgever=01940" class="e1706882237Async"></div><span id="vacancy-spinner" class="vacancy-main--loader loader--flex">
+<span class="loader-spinner" style="width: 40px; height: 40px;">
+<span class="visually-hidden" role="status">Het vacature overzicht wordt geladen...</span>
+</span>
+</span>
+<div id="vacancies-list-sentinel">&nbsp;<
+
+=====
+
+.54-2.281l11.081-11.08l58.986-58.986c1.52-1.521,2.281-3.368,2.281-5.541
+C171.143,41.334,170.381,39.487,168.861,37.966z"></path>
+</svg>
+</span>
+</span>
+<span id="sinds_1m_label" class="vacancy-filter__checkbox-label vacancy-filter-bar__filter-label">Laatste maand</span>
+</label>
+</div>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div><div style="display:none;" id="/vacatures?_hn:type=component-rendering&amp;_hn:ref=r46_r1_r4&amp;type=vacature&amp;werkgever=01940" class="e1706882237Async"></div><span id="vacancy-spinner" class="vacancy-main--loader loader--flex">
+<span class="loader-spinner" style="width: 40px; height: 40px;">
+<span class="visually-hidden" role="status">Het vacature overzicht wordt geladen...</span>
+</span>
+</span>
+<div id="vacancies-list-sentinel">&nbsp;</div>
+</div><div id="favoriteJobs
+
+=====
+
+n de pagina"
+tabindex="0"
+data-govan-action="back-to-top">
+<span class="icon-container--flex">
+<span class="icon-container--height icon-container--color">
+<span class="ro_icon-pijl-omhoog"></span>
+</span>
+</span>
+<span class="visually-hidden">Scroll naar de top van de pagina</span>
+</a>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div style="display:none;" id="/vacatures?_hn:type=component-rendering&amp;_hn:ref=r46_r1_r8&amp;type=vacature&amp;werkgever=01940" class="e1706882237Async"></div><div id="favoriteJobs" class="cirkel-button-container">
+<div id="favoriteJobsDiv" class="cirkel-button-container--fixed">
+<div class="cirkel-button-container--scaled" title="Bekijk bewaarde vacatures" data-govan-component="saved-vacancies">
+<span class="icon-container cirkel-button-
+
+=====
+
+van-action="back-to-top">
+<span class="icon-container--flex">
+<span class="icon-container--height icon-container--color">
+<span class="ro_icon-pijl-omhoog"></span>
+</span>
+</span>
+<span class="visually-hidden">Scroll naar de top van de pagina</span>
+</a>
+</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div><div style="display:none;" id="/vacatures?_hn:type=component-rendering&amp;_hn:ref=r46_r1_r8&amp;type=vacature&amp;werkgever=01940" class="e1706882237Async"></div><div id="favoriteJobs" class="cirkel-button-container">
+<div id="favoriteJobsDiv" class="cirkel-button-container--fixed">
+<div class="cirkel-button-container--scaled" title="Bekijk bewaarde vacatures" data-govan-component="saved-vacancies">
+<span class="icon-container cirkel-button-container--color">
+<a class="icon
