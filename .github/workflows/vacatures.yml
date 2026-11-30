@@ -49,6 +49,8 @@ jobs:
             echo "Geen wijzigingen."
           else
             git commit -m "Vacatures bijgewerkt"
-            git pull --rebase
+            # Is er intussen iets anders opgeslagen, dan gaan de nieuwste vacatures voor.
+            git fetch origin main
+            git rebase -X theirs origin/main
             git push
           fi
