@@ -1,12 +1,12 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T14:18+00:00 (UTC)  
+Laatste run: 2026-11-30T14:42+00:00 (UTC)  
 Gelukt: 55, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: geen vacatures gevonden; geen blok getoond.
-- OK  Ministerie van Economische Zaken: 4 getoond, totaal 4 (werkenvoornederland.nl)
+- OK  Ministerie van Economische Zaken: 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 9 (werkenvoornederland.nl)
 - OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
@@ -48,8 +48,8 @@ Gelukt: 55, mislukt: 0
 - OK  AIVD en MIVD: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 46 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 46 (tno.nl)
+  - TNO: 47 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 47 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 4 getoond, totaal 4 (www.werkenbijdnb.nl)
 - OK  NWO: 2 getoond, totaal 2 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
