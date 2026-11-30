@@ -429,8 +429,8 @@ def lijst_bron(cfg: dict) -> dict:
             meta = (meta + " · stage") if meta else "stage"
         titel = re.sub(r"^(vacature|vacancy)\s*[:\-–]\s*", "", " ".join(titel.split()), flags=re.I)
         lijst.append({"t": titel[:140], "url": u, "meta": meta, "sluit": sluit})
-    if cfg.get("geen_totaal"):
-        totaal = None
+    if cfg.get("geen_totaal") or (cfg.get("totaal") and totaal is None):
+        totaal = None   # geen betrouwbaar totaal: dan tonen we geen aantal
     elif totaal is None:
         totaal = len(links)
     return {"totaal": totaal, "alle": cfg.get("alle") or cfg["start"][0],
