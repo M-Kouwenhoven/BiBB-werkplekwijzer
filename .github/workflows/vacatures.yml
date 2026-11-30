@@ -38,11 +38,16 @@ jobs:
           WVN_PASS: ${{ secrets.WVN_PASS }}
         run: python scripts/vacatures_ophalen.py
 
+      - name: Diagnose (tijdelijk)
+        if: hashFiles('scripts/diagnose.py') != ''
+        run: python scripts/diagnose.py || true
+
       - name: Wijzigingen opslaan
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add vacatures.json vacatures-log.md
+          [ -d diagnose ] && git add diagnose || true
           if git diff --staged --quiet; then
             echo "Geen wijzigingen."
           else
