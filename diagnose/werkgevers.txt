@@ -1,0 +1,89 @@
+data-resource: None
+werkgever_01840	Algemene Inlichtingen- en Veiligheidsdienst
+werkgever_01020	Algemene Rekenkamer
+werkgever_01423	Autoriteit Consument & Markt
+werkgever_50051	Autoriteit Nucleaire Veiligheid en Stralingsbescherming
+werkgever_01140	Autoriteit Persoonsgegevens
+werkgever_01069	Beheerorganisatie
+werkgever_01130	Belastingdienst
+werkgever_01486	Bestuursdepartement
+werkgever_01063	Bureau ICT Toetsing
+werkgever_01090	Centraal Bureau voor de Statistiek
+werkgever_01484	Centraal Justitieel Incassobureau
+werkgever_01100	Centraal Planbureau
+werkgever_01132	Centrum voor ICT
+werkgever_01762	College ter Beoordeling van Geneesmiddelen
+werkgever_01632	DUO
+werkgever_01320	Defensie HDP
+werkgever_01319	Defensie Interservice Commando
+werkgever_01422	Dienst ICT Uitvoering
+werkgever_01494	Dienst Justis
+werkgever_01481	Dienst Justitiële Inrichtingen
+werkgever_01488	Dienst Terugkeer & Vertrek
+werkgever_50213	Dienst Toeslagen
+werkgever_50099	Dopingautoriteit
+werkgever_50209	Douane
+werkgever_01410	Eerste Kamer der Staten-Generaal
+werkgever_01133	Employability Center Belastingdienst
+werkgever_01763	Het CIBG
+werkgever_50124	Hoge Raad der Nederlanden
+werkgever_01483	Immigratie- en Naturalisatiedienst
+werkgever_01460	Inspectie Gezondheidszorg En Jeugd
+werkgever_50040	Inspectie Leefomgeving en Transport
+werkgever_50258	Inspectie van het Onderwijs
+werkgever_50191	Instituut Mijnbouwschade Groningen
+werkgever_01491	JustID
+werkgever_50217	Justitiële ICT Organisatie
+werkgever_01980	Kabinet van de Koning
+werkgever_01830	Kamer van Koophandel
+werkgever_01930	Kanselarij der Nederlandse Orden
+werkgever_30080	Kansspelautoriteit
+werkgever_01911	Koninklijk Nederlands Meteorologisch Instituut
+werkgever_01313	Koninklijke Landmacht
+werkgever_01314	Koninklijke Luchtmacht
+werkgever_01315	Koninklijke Marechaussee
+werkgever_01312	Koninklijke Marine
+werkgever_01065	Logius
+werkgever_50103	Militaire Inlichtingen- en Veiligheidsdienst (MIVD)
+werkgever_01030	Ministerie van Algemene Zaken
+werkgever_50290	Ministerie van Asiel en Migratie
+werkgever_01060	Ministerie van Binnenlandse Zaken en Koninkrijksrelaties
+werkgever_01070	Ministerie van Buitenlandse Zaken
+werkgever_01310	Ministerie van Defensie
+werkgever_01420	Ministerie van Economische Zaken en Klimaat
+werkgever_01430	Ministerie van Financiën
+werkgever_01920	Ministerie van Infrastructuur en Waterstaat
+werkgever_01480	Ministerie van Justitie en Veiligheid
+werkgever_50289	Ministerie van Klimaat en Groene Groei
+werkgever_50079	Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur
+werkgever_01630	Ministerie van Onderwijs, Cultuur en Wetenschap
+werkgever_01820	Ministerie van Sociale Zaken en Werkgelegenheid
+werkgever_01940	Ministerie van Volksgezondheid, Welzijn en Sport
+werkgever_50083	NVWA
+werkgever_50131	Nationaal Coördinator Groningen
+werkgever_50085	Nationaal Cyber Security Centrum
+werkgever_01580	Nationale Ombudsman
+werkgever_01487	Nederlands Forensisch Instituut
+werkgever_50087	Nederlandse Emissieautoriteit
+werkgever_01860	Onderzoeksraad voor Veiligheid
+werkgever_01485	Openbaar Ministerie
+werkgever_01489	Overige Justitieorganisaties
+werkgever_50041	Planbureau voor de Leefomgeving
+werkgever_01680	Raad van State
+werkgever_01482	Raad voor de Kinderbescherming
+werkgever_01700	Rechtspraak
+werkgever_01771	Rijks ICT Traineeprogramma
+werkgever_50073	Rijksdienst voor Ondernemend Nederland
+werkgever_50105	Rijksinspectie Digitale Infrastructuur
+werkgever_01760	Rijksinstituut voor Volksgezondheid en Milieu
+werkgever_50288	Rijksrecherche
+werkgever_50044	Rijksschoonmaakorganisatie
+werkgever_01770	Rijkstraineeprogramma
+werkgever_50094	Rijksvastgoedbedrijf
+werkgever_01380	Rijkswaterstaat
+werkgever_01064	SSC-ICT
+werkgever_50187	Sociaal Cultureel Planbureau
+werkgever_01900	Tweede Kamer der Staten-Generaal
+werkgever_01496	VWS - De Lindenhorst
+werkgever_50071	ZonMw
+werkgever_11002	Zorginstituut Nederland

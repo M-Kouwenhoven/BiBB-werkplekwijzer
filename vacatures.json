@@ -1,19 +1,19 @@
 {
- "bijgewerkt": "2026-11-30T13:18+00:00",
+ "bijgewerkt": "2026-11-30T13:21+00:00",
  "organisaties": {
   "Ministerie van Economische Zaken": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-economische-zaken",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Infrastructuur en Waterstaat": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Onderwijs, Cultuur en Wetenschap": {
    "totaal": 8,
@@ -63,14 +63,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Volksgezondheid, Welzijn en Sport": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-volksgezondheid-welzijn-en-sport",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur": {
    "totaal": null,
@@ -120,12 +120,19 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Binnenlandse Zaken (digitale overheid)": {
    "totaal": null,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties",
    "lijst": [
+    {
+     "t": "Directiesecretaresse directeur Ruimtelijk Beleid",
+     "url": "https://www.werkenvoornederland.nl/vacatures/directiesecretaresse-directeur-ruimtelijk-beleid-BZK-2026-2822",
+     "meta": "Den Haag · schaal 7",
+     "sluit": "2026-12-09",
+     "geplaatst": "2026-11-30"
+    },
     {
      "t": "(Sr.) Beleidsmedewerker verduurzaming utiliteitsbouw",
      "url": "https://www.werkenvoornederland.nl/vacatures/sr-beleidsmedewerker-verduurzaming-utiliteitsbouw-BZK-2026-4424",
@@ -148,13 +155,6 @@
      "geplaatst": "2026-11-27"
     },
     {
-     "t": "Senior beleidsmedewerker woningcorporaties met affiniteit voor financiën",
-     "url": "https://www.werkenvoornederland.nl/vacatures/senior-beleidsmedewerker-woningcorporaties-met-affiniteit-voor-financien-BZK-2026-3033",
-     "meta": "Den Haag · wo · schaal 12",
-     "sluit": "2027-01-06",
-     "geplaatst": "2026-11-26"
-    },
-    {
      "t": "Managementondersteuner Nationaal Programma Leefbaarheid en Veiligheid (duo funct",
      "url": "https://www.werkenvoornederland.nl/vacatures/managementondersteuner-nationaal-programma-leefbaarheid-en-veiligheid-duo-funct-BZK-2026-6544",
      "meta": "Den Haag · schaal 7",
@@ -162,22 +162,22 @@
      "geplaatst": "2026-11-26"
     },
     {
-     "t": "Stage ‘Drinkwaterbeschikbaarheid en woningbouw’",
-     "url": "https://www.werkenvoornederland.nl/vacatures/stage-drinkwaterbeschikbaarheid-en-woningbouw-BZK-2026-5558",
-     "meta": "'s-Gravenhage · gepromoveerd · stage",
-     "sluit": "2027-01-05",
-     "geplaatst": "2026-11-25"
+     "t": "Senior beleidsmedewerker woningcorporaties met affiniteit voor financiën",
+     "url": "https://www.werkenvoornederland.nl/vacatures/senior-beleidsmedewerker-woningcorporaties-met-affiniteit-voor-financien-BZK-2026-3033",
+     "meta": "Den Haag · wo · schaal 12",
+     "sluit": "2027-01-06",
+     "geplaatst": "2026-11-26"
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Financiën": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-financien",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Buitenlandse Zaken": {
    "totaal": null,
@@ -227,7 +227,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Ministerie van Justitie en Veiligheid (o.a. NCTV)": {
    "totaal": 2,
@@ -249,7 +249,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Tweede Kamer (ambtelijke organisatie)": {
    "totaal": 2,
@@ -271,7 +271,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Eerste Kamer": {
    "totaal": 1,
@@ -286,7 +286,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "RIVM": {
    "totaal": null,
@@ -314,13 +314,6 @@
      "geplaatst": "2026-11-26"
     },
     {
-     "t": "Onderzoeker wateroverdraagbare infectieziekten",
-     "url": "https://www.werkenvoornederland.nl/vacatures/onderzoeker-wateroverdraagbare-infectieziekten-RIVM-2026-1352",
-     "meta": "Bilthoven · universitair master · schaal 10",
-     "sluit": "2027-01-04",
-     "geplaatst": "2026-11-24"
-    },
-    {
      "t": "Projectleider veiligheid en laboratoriumprocessen",
      "url": "https://www.werkenvoornederland.nl/vacatures/projectleider-veiligheid-en-laboratoriumprocessen-RIVM-2026-5056",
      "meta": "Bilthoven · hbo · schaal 11",
@@ -328,15 +321,22 @@
      "geplaatst": "2026-11-24"
     },
     {
-     "t": "Kwaliteits- en risicomanager",
-     "url": "https://www.werkenvoornederland.nl/vacatures/kwaliteits-en-risicomanager-RIVM-2026-1013",
-     "meta": "Bilthoven · hbo · schaal 12",
-     "sluit": "2026-12-07",
+     "t": "Onderzoeker wateroverdraagbare infectieziekten",
+     "url": "https://www.werkenvoornederland.nl/vacatures/onderzoeker-wateroverdraagbare-infectieziekten-RIVM-2026-1352",
+     "meta": "Bilthoven · universitair master · schaal 10",
+     "sluit": "2027-01-04",
+     "geplaatst": "2026-11-24"
+    },
+    {
+     "t": "Wetenschappelijk onderzoeker risicovolle en aantrekkelijke producten",
+     "url": "https://www.werkenvoornederland.nl/vacatures/wetenschappelijk-onderzoeker-risicovolle-en-aantrekkelijke-producten-RIVM-2026-7754",
+     "meta": "Bilthoven · gepromoveerd · schaal 11",
+     "sluit": "2026-12-05",
      "geplaatst": "2026-11-20"
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "KNMI": {
    "totaal": 2,
@@ -358,7 +358,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Planbureau voor de Leefomgeving (PBL)": {
    "totaal": 1,
@@ -373,7 +373,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Centraal Bureau voor de Statistiek (CBS)": {
    "totaal": 2,
@@ -395,14 +395,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Nederlands Forensisch Instituut (NFI)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-justitie-en-veiligheid/nederlands-forensisch-instituut",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Algemene Rekenkamer": {
    "totaal": 1,
@@ -417,7 +417,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Onderzoeksraad voor Veiligheid": {
    "totaal": 1,
@@ -432,7 +432,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Autoriteit Consument & Markt (ACM)": {
    "totaal": 1,
@@ -447,21 +447,21 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-infrastructuur-en-waterstaat/autoriteit-nucleaire-veiligheid-en-stralingsbescherming",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Autoriteit Persoonsgegevens": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/autoriteit-persoonsgegevens",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Rijksinspectie Digitale Infrastructuur (RDI)": {
    "totaal": 2,
@@ -483,14 +483,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Nederlandse Voedsel- en Warenautoriteit (NVWA)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-landbouw-visserij-voedselzekerheid-en-natuur/nederlandse-voedsel-en-warenautoriteit",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Inspectie Leefomgeving en Transport (ILT)": {
    "totaal": 6,
@@ -540,7 +540,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "College ter Beoordeling van Geneesmiddelen (CBG)": {
    "totaal": 1,
@@ -555,7 +555,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Nederlandse Emissieautoriteit (NEa)": {
    "totaal": 1,
@@ -570,7 +570,7 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Rijkswaterstaat": {
    "totaal": null,
@@ -620,14 +620,14 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Rijksdienst voor Ondernemend Nederland (RVO)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-economische-zaken/rijksdienst-voor-ondernemend-nederland",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Nationaal Cyber Security Centrum (NCSC)": {
    "totaal": 1,
@@ -642,17 +642,17 @@
     }
    ],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI)": {
    "totaal": 0,
    "alle": "https://www.werkenvoornederland.nl/organisaties/ministerie-van-binnenlandse-zaken-en-koninkrijksrelaties/rijksorganisatie-voor-ontwikkeling-digitalisering-en-innovatie",
    "lijst": [],
    "bron": "werkenvoornederland.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   },
   "TNO": {
-   "totaal": 47,
+   "totaal": 46,
    "alle": "https://www.tno.nl/nl/werken-bij-tno/vacatures/",
    "lijst": [
     {
@@ -687,7 +687,7 @@
     }
    ],
    "bron": "tno.nl",
-   "opgehaald": "2026-11-30T13:18+00:00"
+   "opgehaald": "2026-11-30T13:21+00:00"
   }
  }
 }

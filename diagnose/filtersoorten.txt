@@ -1,0 +1,10 @@
+dienstverband
+distance
+functietype
+salarisniveau
+searchterm
+sinds
+type
+vakgebied
+werkdenkniveau
+werkgever
