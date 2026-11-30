@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-11-30T14:48+00:00 (UTC)  
+Laatste run: 2026-11-30T15:04+00:00 (UTC)  
 Gelukt: 67, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
@@ -12,7 +12,7 @@ Gelukt: 67, mislukt: 0
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 21 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 20 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 41 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -66,7 +66,7 @@ Gelukt: 67, mislukt: 0
 - OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
 - OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal onbekend (jobs.esa.int)
 - OK  Europees Geneesmiddelenbureau (EMA): 1 getoond, totaal 1 (careers.ema.europa.eu)
-- OK  OESO: 6 getoond, totaal 13 (smartrecruiters)
+- OK  OESO: 6 getoond, totaal 12 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
 - OK  KNAW: 6 getoond, totaal onbekend (vacatures.knaw.nl)
@@ -79,7 +79,7 @@ Gelukt: 67, mislukt: 0
 - OK  ECMWF: 6 getoond, totaal 6 (jobs.ecmwf.int)
 - OK  EUSPA (Europees ruimtevaartprogramma): 6 getoond, totaal 12 (vacancies.euspa.europa.eu)
 - OK  ACER (Europese energietoezichthouders): 3 getoond, totaal 3 (oracle)
-- OK  Europese Commissie: 6 getoond, totaal 60 (eu-careers.europa.eu)
+- OK  Europese Commissie: 6 getoond, totaal 61 (eu-careers.europa.eu)
 - OK  Joint Research Centre (JRC): 1 getoond, totaal 1 (eu-careers.europa.eu)
 - --  EU AI Office (Europese Commissie): geen vacatures gevonden; geen blok getoond.
 - --  European Research Council (ERCEA): geen vacatures gevonden; geen blok getoond.
