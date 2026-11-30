@@ -237,12 +237,12 @@
     "TenneT": {
       "lijst": {
         "start": [
-          "https://www.werkenbijtennet.nl/nl/vacatures"
+          "https://www.werkenbijtennet.nl/nl/vacatures",
+          "https://www.werkenbijtennet.nl/nl"
         ],
         "link": "werkenbijtennet\\.nl/nl/vacatures/\\d+$",
-        "volg": "werkenbijtennet\\.nl/nl/vacatures\\?.*page=\\d+",
-        "query": true,
-        "max_paginas": 4
+        "geen_totaal": true,
+        "alle": "https://www.werkenbijtennet.nl/nl/vacatures"
       }
     },
     "Europese Centrale Bank (ECB)": {
@@ -292,9 +292,9 @@
         "link": "jobs\\.esa\\.int/job/[^/]+/\\d+/?$",
         "volg": "/search/\\?.*startrow=\\d+",
         "query": true,
-        "totaal": "(?s)[Rr]esults.{0,120}?of\\s*(?:<[^>]+>\\s*)*(\\d+)",
         "max_paginas": 3,
-        "alle": "https://jobs.esa.int/search/"
+        "alle": "https://jobs.esa.int/search/",
+        "geen_totaal": true
       }
     },
     "Europees Geneesmiddelenbureau (EMA)": {
@@ -323,14 +323,13 @@
     "KNAW": {
       "lijst": {
         "start": [
-          "https://vacatures.knaw.nl/search/?q=&sortColumn=referencedate&sortDirection=desc"
+          "https://vacatures.knaw.nl/",
+          "https://vacatures.knaw.nl/search/?q=&sortColumn=referencedate&sortDirection=desc",
+          "https://www.knaw.nl/werken-bij-de-knaw"
         ],
         "link": "vacatures\\.knaw\\.nl/job/[^/]+/\\d+/?$",
-        "volg": "/search/\\?.*startrow=\\d+",
-        "query": true,
-        "totaal": "(?s)[Rr]esults.{0,120}?of\\s*(?:<[^>]+>\\s*)*(\\d+)",
-        "max_paginas": 3,
-        "alle": "https://vacatures.knaw.nl/search/"
+        "geen_totaal": true,
+        "alle": "https://vacatures.knaw.nl/"
       }
     }
   }
