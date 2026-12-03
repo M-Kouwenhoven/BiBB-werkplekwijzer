@@ -36,13 +36,13 @@
   .bb-velden { display: flex; flex: 2 1 480px; gap: 8px; flex-wrap: wrap; }
   .bb-velden input { font: inherit; font-size: 15px; font-weight: 400; padding: 8px 11px; border: 1.5px solid var(--navy); border-radius: 8px; background: #fff; color: var(--ink); min-width: 0; }
   #fbBericht { flex: 3 1 240px; }
-  #fbEmail { flex: 1 1 150px; }
   .bb-velden input:focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
   .bb-velden button { border: 0; background: var(--navy); color: #fff; font-weight: 500; font-size: 15px; border-radius: 8px; padding: 8px 18px; }
   .bb-velden button:hover { background: #0b162d; }
   .bb-velden button:disabled { opacity: .6; cursor: wait; }
   .bb-velden button:focus-visible, .bb-sluit:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   .bb-lok { position: absolute !important; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .bb-privacy { margin: 0; flex-basis: 100%; font-size: 12.5px; font-weight: 400; opacity: .85; }
   .bb-status { margin: 0; flex-basis: 100%; font-size: 14px; font-weight: 500; }
   .bb-status:empty { display: none; }
   .bb-sluit { position: absolute; top: 8px; right: 10px; border: 0; background: none; color: var(--navy); font-size: 24px; line-height: 1; padding: 4px 8px; border-radius: 6px; }
@@ -307,12 +307,10 @@
     <div class="bb-velden">
       <label class="sr" for="fbBericht">Je tip, of de organisatie die je mist</label>
       <input id="fbBericht" maxlength="3000" placeholder="Je tip, of de organisatie die je mist" autocomplete="off">
-      <label class="sr" for="fbEmail">Je e-mailadres (optioneel)</label>
-      <input id="fbEmail" type="email" maxlength="200" placeholder="E-mail (optioneel)" autocomplete="email"
-             title="Alleen nodig als je een reactie wilt. We gebruiken het nergens anders voor.">
       <input id="fbWebsite" class="bb-lok" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button type="submit" id="fbKnop">Verstuur</button>
     </div>
+    <p class="bb-privacy">Je bericht is anoniem en kan openbaar worden ingezien. Zet er dus geen persoonsgegevens in.</p>
     <p class="bb-status" id="fbStatus" role="status"></p>
   </form>
   <button type="button" class="bb-sluit" id="fbSluit" aria-label="Feedbackbalk sluiten">×</button>
@@ -812,9 +810,10 @@ const NIVEAUS = { junior: "Junior", medior: "Medior", senior: "Senior" };
 // Leeg laten = het adres van de tool zelf gebruiken.
 const DEEL_URL = "";
 
-// Adres van het doorgeefprogramma voor de feedbackbalk (zie feedback-worker/LEESMIJ.md).
+// Google Formulier dat de berichten uit de feedbackbalk opvangt (zie feedback/LEESMIJ.md).
+// actie = het formResponse-adres, bericht en context = de entry-nummers van de twee vragen.
 // Leeg laten = de balk laat weten dat versturen nog niet is ingesteld.
-const FEEDBACK_URL = "";
+const FEEDBACK_FORMULIER = { actie: "", bericht: "", context: "" };
 
 // Open vacatures per organisatie. Deze worden ingelezen uit vacatures.json,
 // dat elke nacht automatisch wordt bijgewerkt (zie scripts/vacatures_ophalen.py).
@@ -1564,25 +1563,27 @@ $("fbSluit").addEventListener("click", () => {
 });
 $("fbForm").addEventListener("submit", async e => {
   e.preventDefault();
-  const bericht = $("fbBericht").value.trim(), email = $("fbEmail").value.trim(), st = $("fbStatus");
+  const bericht = $("fbBericht").value.trim(), st = $("fbStatus"), F = FEEDBACK_FORMULIER;
   if (bericht.length < 3) { st.textContent = "Schrijf eerst je tip of de organisatie die je mist."; $("fbBericht").focus(); return; }
-  if (email && !$("fbEmail").checkValidity()) { st.textContent = "Dat e-mailadres lijkt niet te kloppen. Je mag het ook leeg laten."; $("fbEmail").focus(); return; }
-  if (!FEEDBACK_URL) { st.textContent = "Versturen is nog niet ingesteld. Probeer het later opnieuw."; return; }
+  if (!F.actie || !F.bericht) { st.textContent = "Versturen is nog niet ingesteld. Probeer het later opnieuw."; return; }
+  if ($("fbWebsite").value) { st.textContent = "Bedankt! We hebben je bericht ontvangen."; return; }   // spamrobot
   const tab = document.querySelector(".tab[aria-current]");
   const context = $("app").hidden ? "startpagina" : `tabblad: ${tab ? tab.textContent : "?"}${state.zoek ? "; zoekterm: " + state.zoek : ""}`;
+  const velden = new URLSearchParams({ [F.bericht]: bericht.slice(0, 3000) });
+  if (F.context) velden.set(F.context, context);
   $("fbKnop").disabled = true; st.textContent = "Bezig met versturen…";
   try {
-    const r = await fetch(FEEDBACK_URL, { method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ bericht, email, context, website: $("fbWebsite").value }) });
-    if (!r.ok) throw new Error(r.status);
+    // Google geeft geen leesbaar antwoord terug aan andere websites; lukt het verzoek, dan is het bericht binnen.
+    await fetch(F.actie, { method: "POST", mode: "no-cors", body: velden });
     st.textContent = "Bedankt! We hebben je bericht ontvangen.";
-    $("fbBericht").value = ""; $("fbEmail").value = "";
+    $("fbBericht").value = "";
   } catch (err) {
     st.textContent = "Versturen lukte niet. Probeer het later opnieuw.";
   } finally {
     $("fbKnop").disabled = false;
   }
 });
+
 $("back").addEventListener("click", () => toonApp(false));
 
 chipGroup($("bgChips"), ACHTERGRONDEN, state.bg);

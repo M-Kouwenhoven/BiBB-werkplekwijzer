@@ -52,7 +52,7 @@ Deel deze gegevens nooit in een bestand of bericht; als secret zijn ze afgescher
 
 ## Feedbackbalk
 
-Bovenin de tool staat een balk waarin bezoekers tips en ontbrekende organisaties kunnen doorgeven. De berichten komen in een privé-repository terecht via een klein programma op Cloudflare. Hoe je dat eenmalig instelt, staat in `feedback-worker/LEESMIJ.md`.
+Bovenin de tool staat een balk waarin bezoekers anoniem tips en ontbrekende organisaties kunnen doorgeven. De berichten gaan naar een Google Formulier, en worden elk uur in `feedback/feedback.md` gezet. Hoe je dat eenmalig instelt, staat in `feedback/LEESMIJ.md`.
 
 ## Kaart
 
