@@ -48,3 +48,8 @@ Deel deze gegevens nooit in een bestand of bericht; als secret zijn ze afgescher
 1. Voeg de organisatie toe aan de lijst `ORGANISATIES` in `index.html`.
 2. Wil je ook vacatures tonen, voeg haar dan toe aan `bronnen.json` met precies dezelfde naam. Staat ze op werkenvoornederland.nl, dan is `{ "wvn": "Naam van de werkgever" }` genoeg. Gebruik de naam zoals die in het filter *Werkgever* op werkenvoornederland.nl/vacatures staat. Bovenin `bronnen.json` staat uitgelegd hoe je meerdere werkgevers samenvoegt of alleen een onderdeel toont.
 3. Na het opslaan draait het script vanzelf. In `vacatures-log.md` zie je of het gelukt is.
+4. Voor de kaart: zet de organisatie in `LOCATIES` in `index.html`, met een of meer plaatsen (`["Utrecht"]`), of `"overal"` / `"online"`. Staat de plaats nog niet in `PLAATSEN`, voeg hem daar toe met breedte- en lengtegraad.
+
+## Kaart
+
+Het tabblad *Kaart* toont waar de organisaties zitten, met dezelfde filters als *Ontdek*. De landsgrenzen komen uit Natural Earth (publiek domein) en staan in het bestand zelf, dus er wordt niets van buiten geladen.
