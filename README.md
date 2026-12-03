@@ -50,6 +50,10 @@ Deel deze gegevens nooit in een bestand of bericht; als secret zijn ze afgescher
 3. Na het opslaan draait het script vanzelf. In `vacatures-log.md` zie je of het gelukt is.
 4. Voor de kaart: zet de organisatie in `LOCATIES` in `index.html`, met een of meer plaatsen (`["Utrecht"]`), of `"overal"` / `"online"`. Staat de plaats nog niet in `PLAATSEN`, voeg hem daar toe met breedte- en lengtegraad.
 
+## Feedbackbalk
+
+Bovenin de tool staat een balk waarin bezoekers tips en ontbrekende organisaties kunnen doorgeven. De berichten komen in een privé-repository terecht via een klein programma op Cloudflare. Hoe je dat eenmalig instelt, staat in `feedback-worker/LEESMIJ.md`.
+
 ## Kaart
 
 Het tabblad *Kaart* toont waar de organisaties zitten, met dezelfde filters als *Ontdek*. De landsgrenzen, kustlijnen en meren komen uit OpenStreetMap (© OpenStreetMap-bijdragers, licentie ODbL, via het pakket geo-maps). Die bronvermelding staat onder de kaart en moet blijven staan. De gegevens zitten in het bestand zelf, dus er wordt niets van buiten geladen.
