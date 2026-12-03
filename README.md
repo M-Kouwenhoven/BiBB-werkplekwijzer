@@ -52,4 +52,4 @@ Deel deze gegevens nooit in een bestand of bericht; als secret zijn ze afgescher
 
 ## Kaart
 
-Het tabblad *Kaart* toont waar de organisaties zitten, met dezelfde filters als *Ontdek*. De landsgrenzen komen uit Natural Earth (publiek domein) en staan in het bestand zelf, dus er wordt niets van buiten geladen.
+Het tabblad *Kaart* toont waar de organisaties zitten, met dezelfde filters als *Ontdek*. De landsgrenzen, kustlijnen en meren komen uit OpenStreetMap (© OpenStreetMap-bijdragers, licentie ODbL, via het pakket geo-maps). Die bronvermelding staat onder de kaart en moet blijven staan. De gegevens zitten in het bestand zelf, dus er wordt niets van buiten geladen.
