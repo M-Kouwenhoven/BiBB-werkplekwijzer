@@ -1,27 +1,27 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-06T12:08+00:00 (UTC)  
+Laatste run: 2026-12-07T13:45+00:00 (UTC)  
 Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: nu geen vacatures gevonden.
 - OK  Ministerie van Klimaat en Groene Groei: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
-- OK  Ministerie van Economische Zaken: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 7 (werkenvoornederland.nl)
-- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 13 (werkenvoornederland.nl)
+- OK  Ministerie van Economische Zaken: 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 6 (werkenvoornederland.nl)
+- OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 10 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 18 (werkenvoornederland.nl)
-- OK  Ministerie van Financiën: 6 getoond, totaal 7 (werkenvoornederland.nl)
-- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 39 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 17 (werkenvoornederland.nl)
+- OK  Ministerie van Financiën: 6 getoond, totaal 6 (werkenvoornederland.nl)
+- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 34 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Rijkstraineeprogramma: 0 getoond, totaal 0 (werkenvoornederland.nl)
-- OK  Tweede Kamer (ambtelijke organisatie): 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Eerste Kamer: 1 getoond, totaal 1 (werkenvoornederland.nl)
-- OK  RIVM: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  KNMI: 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Tweede Kamer (ambtelijke organisatie): 4 getoond, totaal 4 (werkenvoornederland.nl)
+- OK  Eerste Kamer: 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  RIVM: 6 getoond, totaal 7 (werkenvoornederland.nl)
+- OK  KNMI: 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Planbureau voor de Leefomgeving (PBL): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Centraal Planbureau (CPB): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Centraal Bureau voor de Statistiek (CBS): 2 getoond, totaal 2 (werkenvoornederland.nl)
@@ -40,24 +40,24 @@ Gelukt: 83, mislukt: 0
 - OK  Onderzoeksraad voor Veiligheid: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Autoriteit Consument & Markt (ACM): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS): 4 getoond, totaal 4 (werkenvoornederland.nl)
-- OK  Autoriteit Persoonsgegevens: 3 getoond, totaal 3 (werkenvoornederland.nl)
+- OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Rijksinspectie Digitale Infrastructuur (RDI): 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 28 (werkenvoornederland.nl)
-- OK  Inspectie Leefomgeving en Transport (ILT): 5 getoond, totaal 5 (werkenvoornederland.nl)
+- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 24 (werkenvoornederland.nl)
+- OK  Inspectie Leefomgeving en Transport (ILT): 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 0 getoond, totaal 0 (werkenvoornederland.nl)
 - --  Staatstoezicht op de Mijnen (SodM): nu geen vacatures gevonden.
 - OK  Staatstoezicht op de Mijnen (SodM): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Nederlandse Emissieautoriteit (NEa): 4 getoond, totaal 4 (werkenvoornederland.nl)
-- OK  Rijkswaterstaat: 6 getoond, totaal 23 (werkenvoornederland.nl)
+- OK  Rijkswaterstaat: 6 getoond, totaal 21 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 33 (werkenvoornederland.nl)
 - OK  Nationaal Cyber Security Centrum (NCSC): 2 getoond, totaal 2 (werkenvoornederland.nl)
-- OK  AIVD en MIVD: 6 getoond, totaal 18 (werkenvoornederland.nl)
-- OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 1 getoond, totaal 1 (werkenvoornederland.nl)
+- OK  AIVD en MIVD: 6 getoond, totaal 9 (werkenvoornederland.nl)
+- OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  ZonMw: 2 getoond, totaal 2 (werkenvoornederland.nl)
   - TNO: 44 vacatures gevonden op 30 pagina's.
 - OK  TNO: 6 getoond, totaal 44 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 3 getoond, totaal 3 (www.werkenbijdnb.nl)
-- OK  NWO: 3 getoond, totaal 3 (www.werkenbijnwo.nl)
+- OK  NWO: 5 getoond, totaal 5 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
 - OK  Vereniging van Nederlandse Gemeenten (VNG): 1 getoond, totaal 1 (werkenbij.vng.nl)
 - OK  Sociaal-Economische Raad (SER): 1 getoond, totaal 1 (www.ser.nl)
@@ -67,7 +67,7 @@ Gelukt: 83, mislukt: 0
 - --  Rathenau Instituut: nu geen vacatures gevonden.
 - OK  Rathenau Instituut: 0 getoond, totaal 0 (www.rathenau.nl)
 - OK  TenneT: 6 getoond, totaal onbekend (www.werkenbijtennet.nl)
-- OK  Europese Centrale Bank (ECB): 6 getoond, totaal 13 (talent.ecb.europa.eu)
+- OK  Europese Centrale Bank (ECB): 6 getoond, totaal 16 (talent.ecb.europa.eu)
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
   - Pagina https://jobs.eea.europa.eu/jobs/search niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/jobs/search
   - Pagina https://jobs.eea.europa.eu/ niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/
@@ -75,10 +75,11 @@ Gelukt: 83, mislukt: 0
 - OK  Europees Milieuagentschap (EEA): 0 getoond, totaal 0 (jobs.eea.europa.eu)
 - OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
 - OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal onbekend (jobs.esa.int)
-- OK  Europees Geneesmiddelenbureau (EMA): 1 getoond, totaal 1 (careers.ema.europa.eu)
-- OK  OESO: 6 getoond, totaal 12 (smartrecruiters)
+- --  Europees Geneesmiddelenbureau (EMA): nu geen vacatures gevonden.
+- OK  Europees Geneesmiddelenbureau (EMA): 0 getoond, totaal onbekend (careers.ema.europa.eu)
+- OK  OESO: 6 getoond, totaal 11 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
-- OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 26 (recruitee)
+- OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 25 (recruitee)
 - OK  KNAW: 6 getoond, totaal onbekend (vacatures.knaw.nl)
 - --  Netherlands Space Office (NSO): nu geen vacatures gevonden.
 - OK  Netherlands Space Office (NSO): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
@@ -90,8 +91,8 @@ Gelukt: 83, mislukt: 0
 - OK  ECMWF: 5 getoond, totaal 5 (jobs.ecmwf.int)
 - OK  EUSPA (Europees ruimtevaartprogramma): 6 getoond, totaal 11 (vacancies.euspa.europa.eu)
 - OK  ACER (Europese energietoezichthouders): 5 getoond, totaal 5 (oracle)
-- OK  Europese Commissie: 6 getoond, totaal 55 (eu-careers.europa.eu)
-- OK  Joint Research Centre (JRC): 2 getoond, totaal 2 (eu-careers.europa.eu)
+- OK  Europese Commissie: 6 getoond, totaal 53 (eu-careers.europa.eu)
+- OK  Joint Research Centre (JRC): 1 getoond, totaal 1 (eu-careers.europa.eu)
 - --  EU AI Office (Europese Commissie): nu geen vacatures gevonden.
 - OK  EU AI Office (Europese Commissie): 0 getoond, totaal 0 (eu-careers.europa.eu)
 - --  European Research Council (ERCEA): nu geen vacatures gevonden.
