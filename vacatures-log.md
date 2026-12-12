@@ -1,21 +1,21 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-11T19:47+00:00 (UTC)  
-Gelukt: 83, mislukt: 0
+Laatste run: 2026-12-12T18:29+00:00 (UTC)  
+Gelukt: 82, mislukt: 1
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: nu geen vacatures gevonden.
 - OK  Ministerie van Klimaat en Groene Groei: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Ministerie van Economische Zaken: 4 getoond, totaal 4 (werkenvoornederland.nl)
-- OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 7 (werkenvoornederland.nl)
+- OK  Ministerie van Infrastructuur en Waterstaat: 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 3 getoond, totaal 3 (werkenvoornederland.nl)
-- OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 10 (werkenvoornederland.nl)
+- OK  Ministerie van Volksgezondheid, Welzijn en Sport: 6 getoond, totaal 9 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 6 getoond, totaal 6 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 19 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 34 (werkenvoornederland.nl)
+- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 32 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Rijkstraineeprogramma: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Tweede Kamer (ambtelijke organisatie): 2 getoond, totaal 2 (werkenvoornederland.nl)
@@ -43,21 +43,20 @@ Gelukt: 83, mislukt: 0
 - OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Rijksinspectie Digitale Infrastructuur (RDI): 6 getoond, totaal 7 (werkenvoornederland.nl)
 - OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 27 (werkenvoornederland.nl)
-- OK  Inspectie Leefomgeving en Transport (ILT): 6 getoond, totaal 6 (werkenvoornederland.nl)
+- OK  Inspectie Leefomgeving en Transport (ILT): 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 0 getoond, totaal 0 (werkenvoornederland.nl)
-- --  Staatstoezicht op de Mijnen (SodM): nu geen vacatures gevonden.
-- OK  Staatstoezicht op de Mijnen (SodM): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
+- OK  Staatstoezicht op de Mijnen (SodM): 3 getoond, totaal 3 (werkenvoornederland.nl (zoeken))
 - OK  Nederlandse Emissieautoriteit (NEa): 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Rijkswaterstaat: 6 getoond, totaal 25 (werkenvoornederland.nl)
+- OK  Rijkswaterstaat: 6 getoond, totaal 27 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 36 (werkenvoornederland.nl)
 - OK  Nationaal Cyber Security Centrum (NCSC): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  AIVD en MIVD: 6 getoond, totaal 11 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
-  - TNO: 49 vacatures gevonden op 30 pagina's.
-- OK  TNO: 6 getoond, totaal 49 (tno.nl)
+  - TNO: 50 vacatures gevonden op 30 pagina's.
+- OK  TNO: 6 getoond, totaal 50 (tno.nl)
 - OK  De Nederlandsche Bank (DNB): 2 getoond, totaal 2 (www.werkenbijdnb.nl)
-- OK  NWO: 5 getoond, totaal 5 (www.werkenbijnwo.nl)
+- OK  NWO: 4 getoond, totaal 4 (www.werkenbijnwo.nl)
 - OK  Kadaster: 4 getoond, totaal 4 (werkenbijhetkadaster.nl)
 - OK  Vereniging van Nederlandse Gemeenten (VNG): 1 getoond, totaal 1 (werkenbij.vng.nl)
 - OK  Sociaal-Economische Raad (SER): 2 getoond, totaal 2 (www.ser.nl)
@@ -67,7 +66,7 @@ Gelukt: 83, mislukt: 0
 - --  Rathenau Instituut: nu geen vacatures gevonden.
 - OK  Rathenau Instituut: 0 getoond, totaal 0 (www.rathenau.nl)
 - OK  TenneT: 6 getoond, totaal onbekend (www.werkenbijtennet.nl)
-- OK  Europese Centrale Bank (ECB): 6 getoond, totaal 19 (talent.ecb.europa.eu)
+- OK  Europese Centrale Bank (ECB): 6 getoond, totaal 17 (talent.ecb.europa.eu)
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
   - Pagina https://jobs.eea.europa.eu/jobs/search niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/jobs/search
   - Pagina https://jobs.eea.europa.eu/ niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/
@@ -84,7 +83,7 @@ Gelukt: 83, mislukt: 0
 - --  Netherlands Space Office (NSO): nu geen vacatures gevonden.
 - OK  Netherlands Space Office (NSO): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Permanente Vertegenwoordiging van Nederland bij de EU: 1 getoond, totaal 1 (werkenvoornederland.nl (zoeken))
-- OK  Gasunie: 4 getoond, totaal 4 (werkenbijgasunie.nl)
+- MIS Gasunie: 404 Client Error: Not Found for url: https://www.werkenbijgasunie.nl/api/vacancy/?sort=created&sortDir=DESC. Vorige gegevens blijven staan.
 - OK  Deltares: 2 getoond, totaal 2 (careers.deltares.nl)
 - OK  Wageningen Research: 6 getoond, totaal onbekend (www.wur.nl)
 - OK  Europees Octrooibureau (EPO): 1 getoond, totaal onbekend (jobs.epo.org)
