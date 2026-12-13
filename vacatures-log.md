@@ -1,7 +1,7 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-12T18:29+00:00 (UTC)  
-Gelukt: 82, mislukt: 1
+Laatste run: 2026-12-13T17:57+00:00 (UTC)  
+Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
@@ -18,13 +18,13 @@ Gelukt: 82, mislukt: 1
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 32 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Rijkstraineeprogramma: 0 getoond, totaal 0 (werkenvoornederland.nl)
-- OK  Tweede Kamer (ambtelijke organisatie): 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Tweede Kamer (ambtelijke organisatie): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Eerste Kamer: 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  RIVM: 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  KNMI: 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Planbureau voor de Leefomgeving (PBL): 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Centraal Planbureau (CPB): 1 getoond, totaal 1 (werkenvoornederland.nl)
-- OK  Centraal Bureau voor de Statistiek (CBS): 2 getoond, totaal 2 (werkenvoornederland.nl)
+- OK  Centraal Bureau voor de Statistiek (CBS): 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Nederlands Forensisch Instituut (NFI): 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Wetenschappelijke Raad voor het Regeringsbeleid (WRR): 1 getoond, totaal 1 (werkenvoornederland.nl (zoeken))
 - --  Gezondheidsraad: nu geen vacatures gevonden.
@@ -49,8 +49,8 @@ Gelukt: 82, mislukt: 1
 - OK  Nederlandse Emissieautoriteit (NEa): 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  Rijkswaterstaat: 6 getoond, totaal 27 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 36 (werkenvoornederland.nl)
-- OK  Nationaal Cyber Security Centrum (NCSC): 2 getoond, totaal 2 (werkenvoornederland.nl)
-- OK  AIVD en MIVD: 6 getoond, totaal 11 (werkenvoornederland.nl)
+- OK  Nationaal Cyber Security Centrum (NCSC): 1 getoond, totaal 1 (werkenvoornederland.nl)
+- OK  AIVD en MIVD: 6 getoond, totaal 9 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  ZonMw: 4 getoond, totaal 4 (werkenvoornederland.nl)
   - TNO: 50 vacatures gevonden op 30 pagina's.
@@ -67,6 +67,8 @@ Gelukt: 82, mislukt: 1
 - OK  Rathenau Instituut: 0 getoond, totaal 0 (www.rathenau.nl)
 - OK  TenneT: 6 getoond, totaal onbekend (www.werkenbijtennet.nl)
 - OK  Europese Centrale Bank (ECB): 6 getoond, totaal 17 (talent.ecb.europa.eu)
+  - Vacature https://www.enisa.europa.eu/recruitment/vacancies/administrative-coordinator niet te lezen: 429 Client Error: Too Many Requests for url: https://www.enisa.europa.eu/recruitment/vacancies/administrative-coordinator
+  - Vacature https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator niet te lezen: 429 Client Error: Too Many Requests for url: https://www.enisa.europa.eu/recruitment/vacancies/ict-security-coordinator
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
   - Pagina https://jobs.eea.europa.eu/jobs/search niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/jobs/search
   - Pagina https://jobs.eea.europa.eu/ niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/
@@ -83,7 +85,7 @@ Gelukt: 82, mislukt: 1
 - --  Netherlands Space Office (NSO): nu geen vacatures gevonden.
 - OK  Netherlands Space Office (NSO): 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
 - OK  Permanente Vertegenwoordiging van Nederland bij de EU: 1 getoond, totaal 1 (werkenvoornederland.nl (zoeken))
-- MIS Gasunie: 404 Client Error: Not Found for url: https://www.werkenbijgasunie.nl/api/vacancy/?sort=created&sortDir=DESC. Vorige gegevens blijven staan.
+- OK  Gasunie: 4 getoond, totaal 4 (werkenbijgasunie.nl)
 - OK  Deltares: 2 getoond, totaal 2 (careers.deltares.nl)
 - OK  Wageningen Research: 6 getoond, totaal onbekend (www.wur.nl)
 - OK  Europees Octrooibureau (EPO): 1 getoond, totaal onbekend (jobs.epo.org)
@@ -107,5 +109,4 @@ Gelukt: 82, mislukt: 1
 - OK  Europol: 0 getoond, totaal 0 (eu-careers.europa.eu)
 - --  Europees Agentschap voor chemische stoffen (ECHA): nu geen vacatures gevonden.
 - OK  Europees Agentschap voor chemische stoffen (ECHA): 0 getoond, totaal 0 (eu-careers.europa.eu)
-- --  Fusion for Energy (F4E): nu geen vacatures gevonden.
-- OK  Fusion for Energy (F4E): 0 getoond, totaal 0 (eu-careers.europa.eu)
+- OK  Fusion for Energy (F4E): 1 getoond, totaal 1 (eu-careers.europa.eu)
