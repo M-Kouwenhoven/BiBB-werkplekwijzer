@@ -1,6 +1,6 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-19T09:23+00:00 (UTC)  
+Laatste run: 2026-12-20T09:30+00:00 (UTC)  
 Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
@@ -13,7 +13,7 @@ Gelukt: 83, mislukt: 0
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 6 getoond, totaal 9 (werkenvoornederland.nl)
-- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 24 (werkenvoornederland.nl)
+- OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal 25 (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 8 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 28 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
@@ -39,7 +39,7 @@ Gelukt: 83, mislukt: 0
 - OK  Algemene Rekenkamer: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Adviescollege ICT-toetsing: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Onderzoeksraad voor Veiligheid: 0 getoond, totaal 0 (werkenvoornederland.nl)
-- OK  Autoriteit Consument & Markt (ACM): 4 getoond, totaal 4 (werkenvoornederland.nl)
+- OK  Autoriteit Consument & Markt (ACM): 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS): 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Rijksinspectie Digitale Infrastructuur (RDI): 6 getoond, totaal 10 (werkenvoornederland.nl)
@@ -50,7 +50,7 @@ Gelukt: 83, mislukt: 0
 - OK  Nederlandse Emissieautoriteit (NEa): 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Rijkswaterstaat: 6 getoond, totaal 21 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 36 (werkenvoornederland.nl)
-- OK  Nationaal Cyber Security Centrum (NCSC): 6 getoond, totaal 11 (werkenvoornederland.nl)
+- OK  Nationaal Cyber Security Centrum (NCSC): 6 getoond, totaal 10 (werkenvoornederland.nl)
 - OK  AIVD en MIVD: 6 getoond, totaal 15 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  ZonMw: 6 getoond, totaal 7 (werkenvoornederland.nl)
