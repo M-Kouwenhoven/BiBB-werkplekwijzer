@@ -1,13 +1,13 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-24T10:36+00:00 (UTC)  
+Laatste run: 2026-12-25T10:44+00:00 (UTC)  
 Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: nu geen vacatures gevonden.
 - OK  Ministerie van Klimaat en Groene Groei: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
-- OK  Ministerie van Economische Zaken: 6 getoond, totaal 9 (werkenvoornederland.nl)
+- OK  Ministerie van Economische Zaken: 6 getoond, totaal 10 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 6 getoond, totaal 8 (werkenvoornederland.nl)
 - --  Ministerie van Volksgezondheid, Welzijn en Sport: nu geen vacatures gevonden.
@@ -15,8 +15,8 @@ Gelukt: 83, mislukt: 0
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 6 getoond, totaal 10 (werkenvoornederland.nl)
 - OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal onbekend (werkenvoornederland.nl)
-- OK  Ministerie van Financiën: 6 getoond, totaal 8 (werkenvoornederland.nl)
-- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 26 (werkenvoornederland.nl)
+- OK  Ministerie van Financiën: 6 getoond, totaal 6 (werkenvoornederland.nl)
+- OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 25 (werkenvoornederland.nl)
 - OK  Ministerie van Justitie en Veiligheid (o.a. NCTV): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Rijkstraineeprogramma: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Tweede Kamer (ambtelijke organisatie): 3 getoond, totaal 3 (werkenvoornederland.nl)
@@ -40,15 +40,15 @@ Gelukt: 83, mislukt: 0
 - OK  Adviescollege ICT-toetsing: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Onderzoeksraad voor Veiligheid: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Autoriteit Consument & Markt (ACM): 6 getoond, totaal 11 (werkenvoornederland.nl)
-- OK  Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS): 1 getoond, totaal 1 (werkenvoornederland.nl)
-- OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 6 (werkenvoornederland.nl)
+- OK  Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS): 0 getoond, totaal 0 (werkenvoornederland.nl)
+- OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 9 (werkenvoornederland.nl)
 - OK  Rijksinspectie Digitale Infrastructuur (RDI): 6 getoond, totaal 12 (werkenvoornederland.nl)
-- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 50 (werkenvoornederland.nl)
+- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 51 (werkenvoornederland.nl)
 - OK  Inspectie Leefomgeving en Transport (ILT): 3 getoond, totaal 3 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Staatstoezicht op de Mijnen (SodM): 6 getoond, totaal 6 (werkenvoornederland.nl (zoeken))
 - OK  Nederlandse Emissieautoriteit (NEa): 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Rijkswaterstaat: 6 getoond, totaal 17 (werkenvoornederland.nl)
+- OK  Rijkswaterstaat: 6 getoond, totaal 16 (werkenvoornederland.nl)
 - OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 43 (werkenvoornederland.nl)
 - OK  Nationaal Cyber Security Centrum (NCSC): 6 getoond, totaal 14 (werkenvoornederland.nl)
 - OK  AIVD en MIVD: 6 getoond, totaal 20 (werkenvoornederland.nl)
@@ -69,6 +69,7 @@ Gelukt: 83, mislukt: 0
 - OK  Rathenau Instituut: 0 getoond, totaal 0 (www.rathenau.nl)
 - OK  TenneT: 6 getoond, totaal onbekend (www.werkenbijtennet.nl)
 - OK  Europese Centrale Bank (ECB): 6 getoond, totaal 13 (talent.ecb.europa.eu)
+  - Vacature https://www.enisa.europa.eu/recruitment/vacancies/senior-cybersecurity-expert niet te lezen: 429 Client Error: Too Many Requests for url: https://www.enisa.europa.eu/recruitment/vacancies/senior-cybersecurity-expert
 - OK  ENISA (Europees cybersecurity-agentschap): 6 getoond, totaal onbekend (www.enisa.europa.eu)
   - Pagina https://jobs.eea.europa.eu/jobs/search niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/jobs/search
   - Pagina https://jobs.eea.europa.eu/ niet bereikbaar: 503 Server Error: Service Temporarily Unavailable for url: https://jobs.eea.europa.eu/
@@ -92,7 +93,7 @@ Gelukt: 83, mislukt: 0
 - --  EUSPA (Europees ruimtevaartprogramma): nu geen vacatures gevonden.
 - OK  EUSPA (Europees ruimtevaartprogramma): 0 getoond, totaal 0 (vacancies.euspa.europa.eu)
 - OK  ACER (Europese energietoezichthouders): 5 getoond, totaal 5 (oracle)
-- OK  Europese Commissie: 6 getoond, totaal 47 (eu-careers.europa.eu)
+- OK  Europese Commissie: 6 getoond, totaal 46 (eu-careers.europa.eu)
 - OK  Joint Research Centre (JRC): 1 getoond, totaal 1 (eu-careers.europa.eu)
 - --  EU AI Office (Europese Commissie): nu geen vacatures gevonden.
 - OK  EU AI Office (Europese Commissie): 0 getoond, totaal 0 (eu-careers.europa.eu)
