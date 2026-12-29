@@ -1,18 +1,18 @@
 # Log vacatures ophalen
 
-Laatste run: 2026-12-28T11:47+00:00 (UTC)  
+Laatste run: 2026-12-29T11:16+00:00 (UTC)  
 Gelukt: 83, mislukt: 0
 
 - Geen inloggegevens voor de vacature-API; we gebruiken de openbare zoekresultaten.
 - Werken voor Nederland: 88 werkgevers gevonden.
 - --  Ministerie van Klimaat en Groene Groei: nu geen vacatures gevonden.
 - OK  Ministerie van Klimaat en Groene Groei: 0 getoond, totaal 0 (werkenvoornederland.nl (zoeken))
-- OK  Ministerie van Economische Zaken: 6 getoond, totaal 12 (werkenvoornederland.nl)
+- OK  Ministerie van Economische Zaken: 6 getoond, totaal 11 (werkenvoornederland.nl)
 - OK  Ministerie van Infrastructuur en Waterstaat: 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  Ministerie van Onderwijs, Cultuur en Wetenschap: 6 getoond, totaal 8 (werkenvoornederland.nl)
 - OK  Ministerie van Volksgezondheid, Welzijn en Sport: 1 getoond, totaal 1 (werkenvoornederland.nl)
 - OK  Ministerie van Defensie: 6 getoond, totaal onbekend (werkenvoornederland.nl)
-- OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 6 getoond, totaal 11 (werkenvoornederland.nl)
+- OK  Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur: 6 getoond, totaal 9 (werkenvoornederland.nl)
 - OK  Ministerie van Binnenlandse Zaken (digitale overheid): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  Ministerie van Financiën: 6 getoond, totaal 6 (werkenvoornederland.nl)
 - OK  Ministerie van Buitenlandse Zaken: 6 getoond, totaal 25 (werkenvoornederland.nl)
@@ -20,7 +20,7 @@ Gelukt: 83, mislukt: 0
 - OK  Rijkstraineeprogramma: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Tweede Kamer (ambtelijke organisatie): 3 getoond, totaal 3 (werkenvoornederland.nl)
 - OK  Eerste Kamer: 2 getoond, totaal 2 (werkenvoornederland.nl)
-- OK  RIVM: 6 getoond, totaal 18 (werkenvoornederland.nl)
+- OK  RIVM: 6 getoond, totaal 19 (werkenvoornederland.nl)
 - OK  KNMI: 2 getoond, totaal 2 (werkenvoornederland.nl)
 - OK  Planbureau voor de Leefomgeving (PBL): 5 getoond, totaal 5 (werkenvoornederland.nl)
 - OK  Centraal Planbureau (CPB): 1 getoond, totaal 1 (werkenvoornederland.nl)
@@ -40,17 +40,17 @@ Gelukt: 83, mislukt: 0
 - OK  Onderzoeksraad voor Veiligheid: 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Autoriteit Consument & Markt (ACM): 6 getoond, totaal 11 (werkenvoornederland.nl)
 - OK  Autoriteit Nucleaire Veiligheid en Stralingsbescherming (ANVS): 0 getoond, totaal 0 (werkenvoornederland.nl)
-- OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 10 (werkenvoornederland.nl)
-- OK  Rijksinspectie Digitale Infrastructuur (RDI): 6 getoond, totaal 12 (werkenvoornederland.nl)
-- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 51 (werkenvoornederland.nl)
+- OK  Autoriteit Persoonsgegevens: 6 getoond, totaal 9 (werkenvoornederland.nl)
+- OK  Rijksinspectie Digitale Infrastructuur (RDI): 6 getoond, totaal 11 (werkenvoornederland.nl)
+- OK  Nederlandse Voedsel- en Warenautoriteit (NVWA): 6 getoond, totaal 56 (werkenvoornederland.nl)
 - OK  Inspectie Leefomgeving en Transport (ILT): 4 getoond, totaal 4 (werkenvoornederland.nl)
 - OK  College ter Beoordeling van Geneesmiddelen (CBG): 0 getoond, totaal 0 (werkenvoornederland.nl)
 - OK  Staatstoezicht op de Mijnen (SodM): 6 getoond, totaal 6 (werkenvoornederland.nl (zoeken))
 - OK  Nederlandse Emissieautoriteit (NEa): 5 getoond, totaal 5 (werkenvoornederland.nl)
-- OK  Rijkswaterstaat: 6 getoond, totaal 22 (werkenvoornederland.nl)
-- OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 44 (werkenvoornederland.nl)
+- OK  Rijkswaterstaat: 6 getoond, totaal 20 (werkenvoornederland.nl)
+- OK  Rijksdienst voor Ondernemend Nederland (RVO): 6 getoond, totaal 45 (werkenvoornederland.nl)
 - OK  Nationaal Cyber Security Centrum (NCSC): 6 getoond, totaal 14 (werkenvoornederland.nl)
-- OK  AIVD en MIVD: 6 getoond, totaal 21 (werkenvoornederland.nl)
+- OK  AIVD en MIVD: 6 getoond, totaal 22 (werkenvoornederland.nl)
 - OK  Rijksorganisatie voor Ontwikkeling, Digitalisering en Innovatie (ODI): 6 getoond, totaal onbekend (werkenvoornederland.nl)
 - OK  ZonMw: 6 getoond, totaal 8 (werkenvoornederland.nl)
   - TNO: 68 vacatures gevonden op 30 pagina's.
@@ -63,8 +63,9 @@ Gelukt: 83, mislukt: 0
 - OK  Sociaal-Economische Raad (SER): 0 getoond, totaal 0 (www.ser.nl)
 - --  Universiteiten van Nederland (UNL): nu geen vacatures gevonden.
 - OK  Universiteiten van Nederland (UNL): 0 getoond, totaal 0 (www.universiteitenvannederland.nl)
-  - Vacature https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-vanaf-februari-2027 niet te lezen: 404 Client Error: Not Found for url: https://www.neth-er.eu/nether/nether/vacatures-stage-lopen/stage-vanaf-februari-2027
-- OK  Neth-ER: 1 getoond, totaal 1 (www.neth-er.eu)
+  - Pagina https://www.neth-er.eu/nether/vacatures-stage-lopen niet bereikbaar: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+- --  Neth-ER: nu geen vacatures gevonden.
+- OK  Neth-ER: 0 getoond, totaal 0 (www.neth-er.eu)
 - --  Rathenau Instituut: nu geen vacatures gevonden.
 - OK  Rathenau Instituut: 0 getoond, totaal 0 (www.rathenau.nl)
 - OK  TenneT: 6 getoond, totaal onbekend (www.werkenbijtennet.nl)
@@ -75,8 +76,12 @@ Gelukt: 83, mislukt: 0
 - --  Europees Milieuagentschap (EEA): nu geen vacatures gevonden.
 - OK  Europees Milieuagentschap (EEA): 0 getoond, totaal 0 (jobs.eea.europa.eu)
 - OK  Europese Autoriteit voor Voedselveiligheid (EFSA): 4 getoond, totaal 4 (careers.efsa.europa.eu)
-- OK  European Space Agency (ESA/ESTEC): 6 getoond, totaal onbekend (jobs.esa.int)
-- OK  Europees Geneesmiddelenbureau (EMA): 3 getoond, totaal 3 (careers.ema.europa.eu)
+  - Pagina https://jobs.esa.int/search/?q=&sortColumn=referencedate&sortDirection=desc niet bereikbaar: HTTPSConnectionPool(host='jobs.esa.int', port=443): Max retries exceeded with url: /search/?q=&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.esa.int', port=443) at 0x7f2c31069430>, 'Connection to jobs.esa.int timed out. (connect timeout=30)'))
+- --  European Space Agency (ESA/ESTEC): nu geen vacatures gevonden.
+- OK  European Space Agency (ESA/ESTEC): 0 getoond, totaal onbekend (jobs.esa.int)
+  - Pagina https://careers.ema.europa.eu/search/?q=&sortColumn=referencedate&sortDirection=desc niet bereikbaar: HTTPSConnectionPool(host='careers.ema.europa.eu', port=443): Max retries exceeded with url: /search/?q=&sortColumn=referencedate&sortDirection=desc (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.ema.europa.eu', port=443) at 0x7f2c30f97590>, 'Connection to careers.ema.europa.eu timed out. (connect timeout=30)'))
+- --  Europees Geneesmiddelenbureau (EMA): nu geen vacatures gevonden.
+- OK  Europees Geneesmiddelenbureau (EMA): 0 getoond, totaal onbekend (careers.ema.europa.eu)
 - OK  OESO: 6 getoond, totaal 15 (smartrecruiters)
 - OK  Internationaal Energieagentschap (IEA): 1 getoond, totaal 1 (smartrecruiters)
 - OK  NLR (lucht- en ruimtevaartcentrum): 6 getoond, totaal 27 (recruitee)
@@ -87,7 +92,12 @@ Gelukt: 83, mislukt: 0
 - OK  Gasunie: 6 getoond, totaal 6 (werkenbijgasunie.nl)
 - OK  Deltares: 2 getoond, totaal 2 (careers.deltares.nl)
 - OK  Wageningen Research: 6 getoond, totaal onbekend (www.wur.nl)
-- OK  Europees Octrooibureau (EPO): 4 getoond, totaal onbekend (jobs.epo.org)
+  - Pagina https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc niet bereikbaar: Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigating to "https://jobs.epo.org/search/?q=&sortColumn=referencedate&sortDirection=desc", waiting until "networkidle"
+
+- --  Europees Octrooibureau (EPO): nu geen vacatures gevonden.
+- OK  Europees Octrooibureau (EPO): 0 getoond, totaal onbekend (jobs.epo.org)
 - OK  ECMWF: 5 getoond, totaal 5 (jobs.ecmwf.int)
 - --  EUSPA (Europees ruimtevaartprogramma): nu geen vacatures gevonden.
 - OK  EUSPA (Europees ruimtevaartprogramma): 0 getoond, totaal 0 (vacancies.euspa.europa.eu)
